@@ -3,16 +3,718 @@
   "title": "Biology Quiz Competition",
   "subject": "Competition",
   "description": "Test your deep understanding of biological sciences by competing in this quiz competition to prove your academic strength and win prices.",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 12,
   "settings": {
     "canChangeTime": false,
     "canPracticeMode": false,
-    "canSeeCorrection": true,
+    "canSeeCorrection": false,
     "canRetake": false,
     "passMark": 50,
     "shuffleQuestions": true,
-    "shuffleOptions": true
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 12
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1795885035971.613,
+      "question": "Which organelle is primarily responsible for ATP production during aerobic respiration?",
+      "options": [
+        "Ribosome",
+        "Lysosome",
+        "Mitochondrion",
+        "Golgi body"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<b>Mitochondria</b> are the major sites of aerobic respiration, where energy is released and stored as ATP.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035971.3975,
+      "question": "The selectively permeable structure controlling movement of substances into and out of a cell is the:",
+      "options": [
+        "Cell membrane",
+        "Nuclear membrane",
+        "Cell wall",
+        "Cytoplasm"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The <b>cell membrane</b> regulates the movement of substances between the cell and its environment through selective permeability.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035971.832,
+      "question": "Which cellular structure contains the genetic material responsible for controlling cell activities?",
+      "options": [
+        "Vacuole",
+        "Nucleus",
+        "Ribosome",
+        "Centriole"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The <b>nucleus</b> contains DNA, which carries genetic instructions and regulates cellular activities.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035971.393,
+      "question": "A plant cell placed in a concentrated salt solution undergoes which process?",
+      "options": [
+        "Plasmolysis",
+        "Turgidity",
+        "Cytokinesis",
+        "Germination"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<b>Plasmolysis</b> occurs when water leaves a plant cell by osmosis, causing the cell membrane to pull away from the cell wall.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035971.4224,
+      "question": "Which organelle is directly involved in protein synthesis?",
+      "options": [
+        "Lysosome",
+        "Chloroplast",
+        "Ribosome",
+        "Vacuole"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<b>Ribosomes</b> translate genetic information carried by messenger RNA into proteins.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035971.2136,
+      "question": "The movement of water molecules through a selectively permeable membrane from a dilute solution to a concentrated solution is called:",
+      "options": [
+        "Diffusion",
+        "Active transport",
+        "Filtration",
+        "Osmosis"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<b>Osmosis</b> is the net movement of water across a selectively permeable membrane from higher water potential to lower water potential.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035971.0579,
+      "question": "Which enzyme initiates the digestion of starch in the human mouth?",
+      "options": [
+        "Pepsin",
+        "Salivary amylase",
+        "Trypsin",
+        "Lipase"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<b>Salivary amylase</b> begins carbohydrate digestion by breaking starch into smaller sugars, including maltose.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.5073,
+      "question": "The primary site of nutrient absorption in the human digestive system is the:",
+      "options": [
+        "Stomach",
+        "Large intestine",
+        "Small intestine",
+        "Oesophagus"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The <b>small intestine</b> contains numerous villi and microvilli that provide a large surface area for nutrient absorption.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.5002,
+      "question": "Which mineral is essential for the formation of haemoglobin?",
+      "options": [
+        "Calcium",
+        "Iodine",
+        "Sodium",
+        "Iron"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<b>Iron</b> forms part of the haem group in haemoglobin and enables red blood cells to transport oxygen.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.0398,
+      "question": "The deficiency of vitamin D in children commonly causes:",
+      "options": [
+        "Scurvy",
+        "Rickets",
+        "Beriberi",
+        "Pellagra"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Vitamin D deficiency reduces calcium absorption, resulting in poor bone mineralization and <b>rickets</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.5684,
+      "question": "Which component of food is primarily responsible for tissue growth and repair?",
+      "options": [
+        "Proteins",
+        "Carbohydrates",
+        "Vitamins",
+        "Minerals"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<b>Proteins</b> supply amino acids required for building new tissues, repairing damaged cells and producing enzymes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.0608,
+      "question": "Which blood component is mainly responsible for oxygen transport?",
+      "options": [
+        "Platelets",
+        "Plasma",
+        "Red blood cells",
+        "White blood cells"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<b>Red blood cells</b> contain haemoglobin, which binds oxygen and transports it from the lungs to body tissues.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.826,
+      "question": "Which blood vessels carry blood away from the heart?",
+      "options": [
+        "Veins",
+        "Arteries",
+        "Capillaries",
+        "Venules"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<b>Arteries</b> transport blood away from the heart, usually under relatively high pressure.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.4502,
+      "question": "The natural pacemaker of the human heart is the:",
+      "options": [
+        "AV node",
+        "Bundle of His",
+        "Purkinje fibres",
+        "SA node"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The <b>sinoatrial (SA) node</b> initiates electrical impulses that establish the normal rhythm of the heartbeat.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.84,
+      "question": "Which substance is primarily transported by the xylem in flowering plants?",
+      "options": [
+        "Water and minerals",
+        "Sugars and amino acids",
+        "Hormones and proteins",
+        "Starch and lipids"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<b>Xylem</b> transports water and dissolved mineral salts from the roots to other parts of the plant.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.2551,
+      "question": "The movement of manufactured food from leaves to other plant organs is known as:",
+      "options": [
+        "Transpiration",
+        "Respiration",
+        "Translocation",
+        "Guttation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<b>Translocation</b> is the movement of organic nutrients, mainly sugars, through the phloem to growing and storage tissues.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.8774,
+      "question": "Which gas is released as a major waste product during aerobic respiration?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<b>Carbon dioxide</b> is produced during the breakdown of organic molecules and is removed from the body through exhalation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.0625,
+      "question": "The net ATP yield from glycolysis per molecule of glucose is:",
+      "options": [
+        "2 ATP",
+        "4 ATP",
+        "6 ATP",
+        "8 ATP"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Glycolysis produces four ATP molecules but consumes two, giving a net gain of <b>2 ATP</b> per glucose molecule.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.5552,
+      "question": "Which cellular process occurs in the absence of oxygen?",
+      "options": [
+        "Photosynthesis",
+        "Oxidative phosphorylation",
+        "Anaerobic respiration",
+        "Aerobic respiration"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<b>Anaerobic respiration</b> releases energy from glucose without requiring oxygen.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.2307,
+      "question": "The breakdown of glucose into pyruvate takes place in the:",
+      "options": [
+        "Nucleus",
+        "Mitochondrial matrix",
+        "Chloroplast",
+        "Cytoplasm"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Glycolysis occurs in the <b>cytoplasm</b> and converts one glucose molecule into two pyruvate molecules.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.054,
+      "question": "The basic functional unit of heredity is the:",
+      "options": [
+        "Chromosome",
+        "Gene",
+        "Nucleotide",
+        "Ribosome"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A <b>gene</b> is a segment of DNA that carries information for a functional product and contributes to inherited characteristics.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.0627,
+      "question": "An individual with two identical alleles for a particular gene is described as:",
+      "options": [
+        "Heterozygous",
+        "Hybrid",
+        "Homozygous",
+        "Recessive"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<b>Homozygous</b> individuals possess two identical alleles for a particular gene, such as TT or tt.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.378,
+      "question": "If two heterozygous tall pea plants are crossed, what proportion of their offspring is expected to be short?",
+      "options": [
+        "25%",
+        "50%",
+        "75%",
+        "100%"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Crossing Tt × Tt gives TT, Tt, Tt and tt. Only tt is short, so the expected proportion is 1/4 × 100 = <b>25%</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.817,
+      "question": "Which nitrogenous base is found in RNA but absent in DNA?",
+      "options": [
+        "Adenine",
+        "Cytosine",
+        "Thymine",
+        "Uracil"
+      ],
+      "correctAnswer": 3,
+      "explanation": "RNA contains <b>uracil</b> instead of thymine, which is the corresponding base found in DNA.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.9858,
+      "question": "The process by which DNA makes an identical copy of itself is called:",
+      "options": [
+        "Translation",
+        "Replication",
+        "Transcription",
+        "Mutation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "DNA <b>replication</b> produces two DNA molecules with the same genetic information before cell division.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.4526,
+      "question": "Which scientist is widely recognized as the father of genetics?",
+      "options": [
+        "Charles Darwin",
+        "Louis Pasteur",
+        "Gregor Mendel",
+        "Robert Hooke"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<b>Gregor Mendel</b> established fundamental principles of inheritance through experiments involving garden pea plants.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.24,
+      "question": "Which type of cell division produces two genetically identical daughter cells?",
+      "options": [
+        "Meiosis",
+        "Fertilization",
+        "Budding",
+        "Mitosis"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<b>Mitosis</b> produces two daughter cells with the same chromosome number and, normally, identical genetic information as the parent cell.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.6577,
+      "question": "The number of chromosomes in a normal human somatic cell is:",
+      "options": [
+        "23",
+        "46",
+        "44",
+        "48"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Human somatic cells are diploid and contain <b>46 chromosomes</b> arranged in 23 pairs.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.6162,
+      "question": "Fertilization in humans normally occurs in the:",
+      "options": [
+        "Uterus",
+        "Cervix",
+        "Oviduct",
+        "Vagina"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Fertilization normally takes place in the ampulla of the fallopian tube (the <b>oviduct</b>), where the sperm meets the ovum.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.592,
+      "question": "Which hormone is primarily responsible for ovulation in human females?",
+      "options": [
+        "Progesterone",
+        "Oestrogen",
+        "Prolactin",
+        "Luteinizing hormone"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A surge in <b>luteinizing hormone</b> triggers the release of a mature egg from the ovarian follicle.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.8064,
+      "question": "The structure that connects a developing foetus to the placenta is the:",
+      "options": [
+        "Amnion",
+        "Umbilical cord",
+        "Endometrium",
+        "Fallopian tube"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The <b>umbilical cord</b> contains blood vessels that transport oxygen and nutrients to the foetus and carry waste products away.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.7,
+      "question": "Which taxonomic category is the largest among the following?",
+      "options": [
+        "Species",
+        "Genus",
+        "Family",
+        "Kingdom"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<b>Kingdom</b> is a broader taxonomic category than family, genus and species in the traditional classification hierarchy.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.0574,
+      "question": "The scientific naming system involving two names was introduced by:",
+      "options": [
+        "Carolus Linnaeus",
+        "Charles Darwin",
+        "Gregor Mendel",
+        "Aristotle"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<b>Carolus Linnaeus</b> developed binomial nomenclature, which assigns each organism a genus name and a specific epithet.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.1584,
+      "question": "Which group of organisms lacks a true membrane-bound nucleus?",
+      "options": [
+        "Fungi",
+        "Plants",
+        "Bacteria",
+        "Animals"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<b>Bacteria</b> are prokaryotes whose genetic material is not enclosed within a membrane-bound nucleus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.505,
+      "question": "Fungi obtain nutrients mainly through:",
+      "options": [
+        "Photosynthesis",
+        "Absorption",
+        "Ingestion",
+        "Chemosynthesis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Fungi secrete digestive enzymes onto organic materials and <b>absorb</b> the soluble products of digestion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.3345,
+      "question": "Which feature distinguishes mammals from other vertebrate groups?",
+      "options": [
+        "Scales",
+        "Feathers",
+        "Gills",
+        "Mammary glands"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<b>Mammary glands</b> produce milk for nourishing young ones and are a defining characteristic of mammals.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.2324,
+      "question": "Organisms that manufacture their own food using inorganic substances are called:",
+      "options": [
+        "Consumers",
+        "Decomposers",
+        "Producers",
+        "Parasites"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<b>Producers</b>, such as green plants, manufacture organic food using light or chemical energy and form the base of many food chains.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.2083,
+      "question": "Which ecological relationship benefits one organism while harming the other?",
+      "options": [
+        "Mutualism",
+        "Parasitism",
+        "Commensalism",
+        "Neutralism"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In <b>parasitism</b>, the parasite benefits by obtaining resources from its host, which suffers harm.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.5007,
+      "question": "The ultimate source of energy for most ecosystems is the:",
+      "options": [
+        "Soil",
+        "Wind",
+        "Water",
+        "Sun"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<b>Sunlight</b> provides the energy captured by photosynthetic organisms and transferred through most food chains.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.9358,
+      "question": "Which organisms play the major role in recycling nutrients through decomposition?",
+      "options": [
+        "Green plants",
+        "Herbivores",
+        "Fungi and bacteria",
+        "Carnivores"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<b>Fungi and bacteria</b> break down dead organisms and organic wastes, releasing nutrients back into the environment.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.707,
+      "question": "The gradual replacement of one biological community by another in an ecosystem is known as:",
+      "options": [
+        "Evolution",
+        "Succession",
+        "Migration",
+        "Adaptation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Ecological <b>succession</b> is the gradual change in species composition and community structure over time.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.2585,
+      "question": "Which organ is primarily responsible for filtering blood and producing urine?",
+      "options": [
+        "Liver",
+        "Pancreas",
+        "Kidney",
+        "Spleen"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The <b>kidneys</b> filter blood, remove metabolic wastes and regulate water and electrolyte balance through urine formation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.2537,
+      "question": "Which hormone lowers blood glucose concentration?",
+      "options": [
+        "Glucagon",
+        "Insulin",
+        "Adrenaline",
+        "Thyroxine"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<b>Insulin</b> promotes glucose uptake by body cells and encourages glycogen formation, thereby reducing blood glucose levels.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.0923,
+      "question": "The functional unit of the human kidney is the:",
+      "options": [
+        "Neuron",
+        "Alveolus",
+        "Nephron",
+        "Villus"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The <b>nephron</b> is the structural and functional unit responsible for filtration, reabsorption and secretion during urine formation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.76,
+      "question": "Which part of the brain controls breathing and heartbeat?",
+      "options": [
+        "Cerebrum",
+        "Cerebellum",
+        "Hypothalamus",
+        "Medulla oblongata"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The <b>medulla oblongata</b> contains vital autonomic centres that regulate breathing, heart rate and other involuntary activities.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.6248,
+      "question": "The exchange of oxygen and carbon dioxide in human lungs occurs mainly in the:",
+      "options": [
+        "Bronchi",
+        "Trachea",
+        "Alveoli",
+        "Larynx"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<b>Alveoli</b> have thin walls and extensive capillary networks that allow efficient gaseous exchange by diffusion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.6204,
+      "question": "Which microorganism is responsible for tuberculosis?",
+      "options": [
+        "Plasmodium falciparum",
+        "Mycobacterium tuberculosis",
+        "Vibrio cholerae",
+        "Salmonella typhi"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<b>Mycobacterium tuberculosis</b> is a bacterium that primarily affects the lungs and causes tuberculosis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.2412,
+      "question": "Which blood cells are primarily responsible for producing antibodies?",
+      "options": [
+        "Erythrocytes",
+        "Platelets",
+        "Neutrophils",
+        "B lymphocytes"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<b>B lymphocytes</b> differentiate into plasma cells, which produce antibodies that recognize specific antigens.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.7952,
+      "question": "The infectious agent responsible for malaria belongs to which group?",
+      "options": [
+        "Bacteria",
+        "Fungi",
+        "Protozoa",
+        "Viruses"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Malaria is caused by Plasmodium species, which are <b>protozoan</b> parasites transmitted through infected female Anopheles mosquitoes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1795885035972.7998,
+      "question": "Which type of immunity develops after vaccination?",
+      "options": [
+        "Artificial active immunity",
+        "Natural passive immunity",
+        "Artificial passive immunity",
+        "Innate immunity"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Vaccination stimulates the immune system to produce its own antibodies and memory cells, resulting in <b>artificial active immunity</b>.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
