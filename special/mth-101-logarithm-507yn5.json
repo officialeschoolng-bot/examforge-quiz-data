@@ -3,7 +3,7 @@
   "title": "MTH 101: LOGARITHM",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 0,
+  "totalQuestions": 30,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -15,5 +15,425 @@
     "shuffleOptions": true,
     "defaultTimePerQuestion": 60
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796070100215.4094,
+      "question": "Evaluate: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>2</span> 8</b>",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "correctAnswer": 1,
+      "explanation": "To evaluate log<span style='vertical-align: sub; font-size: 0.75em;'>2</span> 8, we ask: to what power must the base 2 be raised to get 8?<br><br>Since 2<span style='vertical-align: super; font-size: 0.75em;'>3</span> = 8, the answer is <b>3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.8567,
+      "question": "Simplify: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 1000</b>",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "100"
+      ],
+      "correctAnswer": 2,
+      "explanation": "To evaluate log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 1000, we ask: to what power must 10 be raised to get 1000?<br><br>Since 10<span style='vertical-align: super; font-size: 0.75em;'>3</span> = 1000, the answer is <b>3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.918,
+      "question": "If <b>log<span style='vertical-align: sub; font-size: 0.75em;'>x</span> 81 = 4</b>, find the value of x",
+      "options": [
+        "4",
+        "3",
+        "9",
+        "27"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The equation log<span style='vertical-align: sub; font-size: 0.75em;'>x</span> 81 = 4 means that x<span style='vertical-align: super; font-size: 0.75em;'>4</span> = 81.<br><br>To find x, we take the fourth root of 81.<br>x = 4&radic;81 = <b>3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.2922,
+      "question": "Evaluate: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>3</span> (<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>27</span></span>)</b>",
+      "options": [
+        "3",
+        "&minus;3",
+        "9",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "We ask: to what power must 3 be raised to get 1/27?<br><br>We know that 3<span style='vertical-align: super; font-size: 0.75em;'>3</span> = 27, so 3<span style='vertical-align: super; font-size: 0.75em;'>&minus;3</span> = 1/27.<br>Therefore, log<span style='vertical-align: sub; font-size: 0.75em;'>3</span>(1/27) = <b>&minus;3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.2522,
+      "question": "Simplify: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>5</span> 1</b>",
+      "options": [
+        "1",
+        "5",
+        "0",
+        "&minus;1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The logarithm of 1 to any valid base is always <b>0</b>, because any non-zero number raised to the power of 0 is 1.<br>(5<span style='vertical-align: super; font-size: 0.75em;'>0</span> = 1).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.5586,
+      "question": "Simplify: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 6 + log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2 &minus; log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 3</b>",
+      "options": [
+        "log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 4",
+        "log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 5",
+        "log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 11",
+        "1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Using the laws of logarithms:<br>log A + log B = log(A &times; B)<br>log A &minus; log B = log(A / B)<br><br>So, log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 6 + log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2 = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> (6 &times; 2) = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 12.<br>Then, log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 12 &minus; log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 3 = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> (12 / 3) = <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 4</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.8362,
+      "question": "Express as a single logarithm: <b>2log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 3 + log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2</b>",
+      "options": [
+        "log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 8",
+        "log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 12",
+        "log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 18",
+        "log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 36"
+      ],
+      "correctAnswer": 2,
+      "explanation": "First, use the power rule (k log A = log A<span style='vertical-align: super; font-size: 0.75em;'>k</span>):<br>2log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 3 = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> (3<span style='vertical-align: super; font-size: 0.75em;'>2</span>) = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 9.<br><br>Then, use the product rule:<br>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 9 + log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2 = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> (9 &times; 2) = <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 18</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.3137,
+      "question": "Evaluate: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>2</span> 16 + log<span style='vertical-align: sub; font-size: 0.75em;'>2</span> 4</b>",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "64"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Evaluate each term separately:<br>log<span style='vertical-align: sub; font-size: 0.75em;'>2</span> 16 = 4 (since 2<span style='vertical-align: super; font-size: 0.75em;'>4</span> = 16)<br>log<span style='vertical-align: sub; font-size: 0.75em;'>2</span> 4 = 2 (since 2<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 4)<br><br>Add them together: 4 + 2 = <b>6</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.4507,
+      "question": "Simplify: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>a</span> 9 &minus; log<span style='vertical-align: sub; font-size: 0.75em;'>a</span> 3</b>",
+      "options": [
+        "log<span style='vertical-align: sub; font-size: 0.75em;'>a</span> 3",
+        "log<span style='vertical-align: sub; font-size: 0.75em;'>a</span> 6",
+        "3",
+        "log<span style='vertical-align: sub; font-size: 0.75em;'>a</span> 27"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Using the quotient rule for logarithms (log A &minus; log B = log(A/B)):<br><br>log<span style='vertical-align: sub; font-size: 0.75em;'>a</span> 9 &minus; log<span style='vertical-align: sub; font-size: 0.75em;'>a</span> 3 = log<span style='vertical-align: sub; font-size: 0.75em;'>a</span> (9 / 3) = <b>log<span style='vertical-align: sub; font-size: 0.75em;'>a</span> 3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.3076,
+      "question": "Evaluate: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>4</span> &radic;16</b>",
+      "options": [
+        "0.5",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "First, simplify the argument: &radic;16 = 4.<br><br>Now evaluate: log<span style='vertical-align: sub; font-size: 0.75em;'>4</span> 4.<br>Since 4<span style='vertical-align: super; font-size: 0.75em;'>1</span> = 4, the answer is <b>1</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.2124,
+      "question": "Evaluate: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>4</span> 8</b>",
+      "options": [
+        "1.5",
+        "2",
+        "2.5",
+        "3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Let log<span style='vertical-align: sub; font-size: 0.75em;'>4</span> 8 = x. Then 4<span style='vertical-align: super; font-size: 0.75em;'>x</span> = 8.<br><br>Express both sides with the same base (2):<br>(2<span style='vertical-align: super; font-size: 0.75em;'>2</span>)<span style='vertical-align: super; font-size: 0.75em;'>x</span> = 2<span style='vertical-align: super; font-size: 0.75em;'>3</span><br>2<span style='vertical-align: super; font-size: 0.75em;'>2x</span> = 2<span style='vertical-align: super; font-size: 0.75em;'>3</span><br>2x = 3<br>x = 3/2 = <b>1.5</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.1995,
+      "question": "Express <b>log<span style='vertical-align: sub; font-size: 0.75em;'>2</span> 5</b> in terms of common logarithms (base 10)",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>log 2</span><span style='display:block;padding:0 .35em;'>log 5</span></span>",
+        "log 5 &minus; log 2",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>log 5</span><span style='display:block;padding:0 .35em;'>log 2</span></span>",
+        "log 5 &times; log 2"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Using the change-of-base formula: log<span style='vertical-align: sub; font-size: 0.75em;'>a</span> M = (log<span style='vertical-align: sub; font-size: 0.75em;'>b</span> M) / (log<span style='vertical-align: sub; font-size: 0.75em;'>b</span> a).<br><br>To change to base 10:<br>log<span style='vertical-align: sub; font-size: 0.75em;'>2</span> 5 = <b>(log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 5) / (log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2)</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.9258,
+      "question": "Given that <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2 = 0.3010</b>, evaluate <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 8</b>",
+      "options": [
+        "0.6020",
+        "0.9030",
+        "1.2040",
+        "2.4080"
+      ],
+      "correctAnswer": 1,
+      "explanation": "We know that 8 = 2<span style='vertical-align: super; font-size: 0.75em;'>3</span>.<br><br>Using the power rule:<br>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 8 = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> (2<span style='vertical-align: super; font-size: 0.75em;'>3</span>) = 3 &times; log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2<br>= 3 &times; 0.3010 = <b>0.9030</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.8237,
+      "question": "If <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2 = x</b>, express <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 32</b> in terms of x",
+      "options": [
+        "2x",
+        "4x",
+        "5x",
+        "x<span style='vertical-align: super; font-size: 0.75em;'>5</span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "We know that 32 = 2<span style='vertical-align: super; font-size: 0.75em;'>5</span>.<br><br>Using the power rule:<br>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 32 = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> (2<span style='vertical-align: super; font-size: 0.75em;'>5</span>) = 5 &times; log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2.<br><br>Since log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2 = x, the answer is <b>5x</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.835,
+      "question": "Given <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 3 = 0.4771</b> and <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2 = 0.3010</b>, find <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 1.5</b>",
+      "options": [
+        "0.1761",
+        "0.7781",
+        "1.4771",
+        "0.1432"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Express 1.5 as a fraction: 1.5 = 3/2.<br><br>Using the quotient rule:<br>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 1.5 = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> (3/2) = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 3 &minus; log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2<br>= 0.4771 &minus; 0.3010 = <b>0.1761</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.2441,
+      "question": "Solve for x: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> x = 2</b>",
+      "options": [
+        "20",
+        "100",
+        "1000",
+        "2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "By the definition of logarithms, log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> x = 2 means:<br>10<span style='vertical-align: super; font-size: 0.75em;'>2</span> = x<br>x = <b>100</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.1516,
+      "question": "Solve for x: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>(x + 1) = 3</b>",
+      "options": [
+        "4",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Convert the logarithmic equation to an exponential equation:<br>2<span style='vertical-align: super; font-size: 0.75em;'>3</span> = x + 1<br>8 = x + 1<br>x = 8 &minus; 1 = <b>7</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.229,
+      "question": "Solve for x: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>3</span> x + log<span style='vertical-align: sub; font-size: 0.75em;'>3</span> 4 = 2</b>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>9</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "6",
+        "8",
+        "36"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Use the product rule to combine the left side:<br>log<span style='vertical-align: sub; font-size: 0.75em;'>3</span>(4x) = 2<br><br>Convert to exponential form:<br>3<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 4x<br>9 = 4x<br>x = <b>9/4</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.1387,
+      "question": "If <b>log<span style='vertical-align: sub; font-size: 0.75em;'>2</span> x = 4</b>, find the value of <b>&radic;x</b>",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "correctAnswer": 1,
+      "explanation": "First, solve for x:<br>log<span style='vertical-align: sub; font-size: 0.75em;'>2</span> x = 4 &rarr; 2<span style='vertical-align: super; font-size: 0.75em;'>4</span> = x &rarr; x = 16.<br><br>Now find &radic;x:<br>&radic;16 = <b>4</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.002,
+      "question": "Find the value of x if <b>log<span style='vertical-align: sub; font-size: 0.75em;'>x</span> 64 = 3</b>",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Convert the logarithmic equation to an exponential equation:<br>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> = 64<br><br>Take the cube root of both sides:<br>x = &sup3;&radic;64<br>x = <b>4</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.6372,
+      "question": "Simplify: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 25 + log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 4</b>",
+      "options": [
+        "1",
+        "2",
+        "10",
+        "log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 29"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Use the product rule:<br>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 25 + log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 4 = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> (25 &times; 4)<br>= log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 100<br><br>Since 10<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 100, the answer is <b>2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.718,
+      "question": "Evaluate: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>b</span> b<span style='vertical-align: super; font-size: 0.75em;'>3</span></b>",
+      "options": [
+        "b<span style='vertical-align: super; font-size: 0.75em;'>3</span>",
+        "1",
+        "3",
+        "0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "By the fundamental property of logarithms, log<span style='vertical-align: sub; font-size: 0.75em;'>b</span>(b<span style='vertical-align: super; font-size: 0.75em;'>x</span>) = x.<br><br>Therefore, log<span style='vertical-align: sub; font-size: 0.75em;'>b</span> b<span style='vertical-align: super; font-size: 0.75em;'>3</span> = <b>3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.4436,
+      "question": "Evaluate: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>5</span> (<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>125</span></span>)</b>",
+      "options": [
+        "&minus;3",
+        "3",
+        "&minus;<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "We ask: to what power must 5 be raised to get 1/125?<br><br>We know 5<span style='vertical-align: super; font-size: 0.75em;'>3</span> = 125, so 5<span style='vertical-align: super; font-size: 0.75em;'>&minus;3</span> = 1/125.<br>Therefore, the answer is <b>&minus;3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.0974,
+      "question": "Simplify: <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 27</span><span style='display:block;padding:0 .35em;'>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 3</span></span></b>",
+      "options": [
+        "9",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "3",
+        "2"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Using the change-of-base formula, (log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 27) / (log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 3) = log<span style='vertical-align: sub; font-size: 0.75em;'>3</span> 27.<br><br>Now evaluate log<span style='vertical-align: sub; font-size: 0.75em;'>3</span> 27.<br>Since 3<span style='vertical-align: super; font-size: 0.75em;'>3</span> = 27, the answer is <b>3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.997,
+      "question": "Evaluate: <b>10<span style='vertical-align: super; font-size: 0.75em;'>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 7</span></b>",
+      "options": [
+        "1",
+        "10",
+        "70",
+        "7"
+      ],
+      "correctAnswer": 3,
+      "explanation": "By the inverse property of logarithms and exponents, a<span style='vertical-align: super; font-size: 0.75em;'>log<span style='vertical-align: sub; font-size: 0.75em;'>a</span> x</span> = x.<br><br>Therefore, 10<span style='vertical-align: super; font-size: 0.75em;'>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 7</span> = <b>7</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.7751,
+      "question": "If <b>log<span style='vertical-align: sub; font-size: 0.75em;'>a</span> 2 = 0.5</b>, find the value of a",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Convert the logarithmic equation to an exponential equation:<br>a<span style='vertical-align: super; font-size: 0.75em;'>0.5</span> = 2<br><br>Recall that a<span style='vertical-align: super; font-size: 0.75em;'>0.5</span> is the same as &radic;a.<br>&radic;a = 2<br>Square both sides: a = 2<span style='vertical-align: super; font-size: 0.75em;'>2</span> = <b>4</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.4797,
+      "question": "Evaluate: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>9</span> 81</b>",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "9"
+      ],
+      "correctAnswer": 0,
+      "explanation": "We ask: to what power must 9 be raised to get 81?<br><br>Since 9<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 81, the answer is <b>2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.947,
+      "question": "Simplify: <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 50 + log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2</b>",
+      "options": [
+        "2",
+        "10",
+        "52",
+        "log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 100"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Use the product rule:<br>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 50 + log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2 = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> (50 &times; 2)<br>= log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 100<br><br>Since 10<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 100, the answer is <b>2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.2275,
+      "question": "Given that <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 5 = 0.6990</b>, find the value of <b>log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 20</b>",
+      "options": [
+        "1.3010",
+        "1.6990",
+        "2.3010",
+        "1.3015"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Express 20 as a product: 20 = 10 &times; 2.<br>So, log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 20 = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> (10 &times; 2) = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 10 + log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2<br>= 1 + log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2.<br><br>We can find log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2 because log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 2 = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> (10/5) = log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 10 &minus; log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 5 = 1 &minus; 0.6990 = 0.3010.<br><br>Therefore, log<span style='vertical-align: sub; font-size: 0.75em;'>10</span> 20 = 1 + 0.3010 = <b>1.3010</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796070100215.804,
+      "question": "Solve for x if <b>log<span style='vertical-align: sub; font-size: 0.75em;'>4</span> x = 0</b>",
+      "options": [
+        "0",
+        "1",
+        "4"
+      ],
+      "correctAnswer": 0,
+      "explanation": "",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
