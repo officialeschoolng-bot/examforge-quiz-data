@@ -3,16 +3,718 @@
   "title": "MTH 101 ( UNINIGER ) : COMPLEX NUMBERS",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 42,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 42
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796064713635.6086,
+      "question": "The imaginary unit i is defined as which expression?",
+      "options": [
+        "−1",
+        "√1",
+        "√−1",
+        "1 − i"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The imaginary unit is defined by i = √−1; squaring gives i² = −1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.6123,
+      "question": "Squaring both sides of i = √−1 gives which result?",
+      "options": [
+        "1",
+        "−1",
+        "i",
+        "−i"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Squaring i = √−1 yields i² = −1, a key identity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.8008,
+      "question": "Which expression equals √−9?",
+      "options": [
+        "9i",
+        "−3i",
+        "i√3",
+        "3i"
+      ],
+      "correctAnswer": 3,
+      "explanation": "√−9 = √9√−1 = 3i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.0396,
+      "question": "Which expression equals √−100?",
+      "options": [
+        "10i",
+        "100i",
+        "−10i",
+        "i√10"
+      ],
+      "correctAnswer": 0,
+      "explanation": "√−100 = √100√−1 = 10i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.2827,
+      "question": "Which expression equals √−5?",
+      "options": [
+        "5i",
+        "−5i",
+        "i√5",
+        "−i√5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "√−5 = √5√−1 = i√5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.518,
+      "question": "Which expression equals √−290?",
+      "options": [
+        "290i",
+        "−290i",
+        "i√2900",
+        "i√290"
+      ],
+      "correctAnswer": 3,
+      "explanation": "√−290 = √290√−1 = i√290.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.6956,
+      "question": "The standard form of a complex number is which expression?",
+      "options": [
+        "a − bi",
+        "a + bi",
+        "ab + i",
+        "a + b + i"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The standard form is a + bi, where a is the real part and b is the imaginary part.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.25,
+      "question": "In a + bi, the real part is which term?",
+      "options": [
+        "b",
+        "i",
+        "a",
+        "bi"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In a + bi, a is the real part.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.7656,
+      "question": "In a + bi, the imaginary part is which term?",
+      "options": [
+        "b",
+        "a",
+        "i",
+        "a + b"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In a + bi, b is the imaginary part.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.869,
+      "question": "A complex number with real part zero is called which type?",
+      "options": [
+        "real",
+        "conjugate",
+        "complex conjugate",
+        "imaginary"
+      ],
+      "correctAnswer": 3,
+      "explanation": "When the real part is zero, the complex number is purely imaginary.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.3918,
+      "question": "When the imaginary part is zero, the complex number is which kind?",
+      "options": [
+        "purely imaginary",
+        "real number",
+        "conjugate",
+        "radical"
+      ],
+      "correctAnswer": 1,
+      "explanation": "When b = 0 in a + bi, the result is the real number a.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.9502,
+      "question": "The real numbers are a subset of which set?",
+      "options": [
+        "complex numbers",
+        "natural numbers",
+        "negative numbers",
+        "irrational numbers"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Every real number can be written as a + 0i, so real numbers are a subset of complex numbers.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.0803,
+      "question": "The conjugate of 5 + 3i is which expression?",
+      "options": [
+        "5 + 3i",
+        "−5 + 3i",
+        "5 − 3i",
+        "−5 − 3i"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The conjugate changes the sign of the imaginary part, so 5 + 3i becomes 5 − 3i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.502,
+      "question": "The conjugate of 12 − 1/2 i is which expression?",
+      "options": [
+        "12 + 1/2 i",
+        "12 − 1/2 i",
+        "−12 + 1/2 i",
+        "−12 − 1/2 i"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The conjugate changes −1/2 i to +1/2 i, giving 12 + 1/2 i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.6382,
+      "question": "The conjugate of 7i is which expression?",
+      "options": [
+        "7i",
+        "0 + 7i",
+        "7",
+        "−7i"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Writing 7i as 0 + 7i, its conjugate is 0 − 7i, or −7i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.7495,
+      "question": "The conjugate of 59 is which expression?",
+      "options": [
+        "−59",
+        "59",
+        "59i",
+        "−59i"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The conjugate of a real number is the same real number.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.704,
+      "question": "The conjugate of a real number is which value?",
+      "options": [
+        "negative",
+        "imaginary",
+        "itself",
+        "zero"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A real number has no imaginary part to change sign, so its conjugate is itself.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.5095,
+      "question": "Which example is a purely imaginary number?",
+      "options": [
+        "4 + 7i",
+        "120",
+        "3/4 + i",
+        "12i"
+      ],
+      "correctAnswer": 3,
+      "explanation": "12i has real part zero, so it is purely imaginary.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.8708,
+      "question": "Addition of complex numbers is best treated like addition of which objects?",
+      "options": [
+        "fractions",
+        "polynomials",
+        "radicals",
+        "matrices and vectors"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Complex numbers are added by combining like terms, just as polynomials are added.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.6887,
+      "question": "The sum of −4 + 7i and 5 − 10i is which expression?",
+      "options": [
+        "1 − 3i",
+        "1 + 3i",
+        "−1 − 3i",
+        "9 + 17i"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Real parts give −4 + 5 = 1, and imaginary parts give 7i − 10i = −3i, so the sum is 1 − 3i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.1055,
+      "question": "The result of 4 + 12i minus 3 − 15i is which expression?",
+      "options": [
+        "1 − 27i",
+        "−1 + 27i",
+        "1 + 27i",
+        "7 − 3i"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Subtract real parts: 4 − 3 = 1; subtract imaginary parts: 12i − (−15i) = 27i, so the result is 1 + 27i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.0095,
+      "question": "The result of 5i minus −9 + i is which expression?",
+      "options": [
+        "−9 + 4i",
+        "9 − 4i",
+        "−9 − 6i",
+        "9 + 4i"
+      ],
+      "correctAnswer": 3,
+      "explanation": "5i − (−9 + i) = 5i + 9 − i = 9 + 4i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.7373,
+      "question": "The sum of 5 − 6i and 3 + 4i is which expression?",
+      "options": [
+        "8 + 2i",
+        "8 − 2i",
+        "2 − 10i",
+        "2 + 10i"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Real parts give 5 + 3 = 8, and imaginary parts give −6i + 4i = −2i, so the sum is 8 − 2i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.8445,
+      "question": "The sum of 2 + i and 3 − 2i is which expression?",
+      "options": [
+        "5 + i",
+        "−1 + 3i",
+        "5 − i",
+        "1 − i"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Real parts give 2 + 3 = 5, and imaginary parts give i − 2i = −i, so the sum is 5 − i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.4805,
+      "question": "The result of 45 − 22i minus 10 − 7i is which expression?",
+      "options": [
+        "35 − 15i",
+        "35 + 15i",
+        "−35 − 15i",
+        "−35 + 15i"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Real parts give 45 − 10 = 35, and imaginary parts give −22i − (−7i) = −15i, so the result is 35 − 15i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.057,
+      "question": "The result of 17 minus 1 − i is which expression?",
+      "options": [
+        "16 − i",
+        "18 + i",
+        "18 − i",
+        "16 + i"
+      ],
+      "correctAnswer": 3,
+      "explanation": "17 − (1 − i) = 17 − 1 + i = 16 + i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.5908,
+      "question": "The result of 0 minus 11 + 13i is which expression?",
+      "options": [
+        "−11 + 13i",
+        "−11 − 13i",
+        "11 − 13i",
+        "11 + 13i"
+      ],
+      "correctAnswer": 1,
+      "explanation": "0 − (11 + 13i) = −11 − 13i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713635.665,
+      "question": "Multiplication of complex numbers is first performed like multiplication of which objects?",
+      "options": [
+        "fractions",
+        "radicals",
+        "polynomials",
+        "matrices and vectors"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Complex numbers are multiplied by distributing terms as with polynomials, then simplifying i².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.4988,
+      "question": "The product 7i times −5 + 2i is which expression?",
+      "options": [
+        "−14 − 35i",
+        "−14 + 35i",
+        "14 − 35i",
+        "14 + 35i"
+      ],
+      "correctAnswer": 0,
+      "explanation": "7i(−5 + 2i) = −35i + 14i² = −35i − 14 = −14 − 35i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.1663,
+      "question": "The product 1 − 5i times −9 + 2i is which expression?",
+      "options": [
+        "1 − 47i",
+        "−19 + 47i",
+        "−19 − 47i",
+        "1 + 47i"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Multiply to get −9 + 2i + 45i − 10i² = −9 + 47i + 10 = 1 + 47i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.391,
+      "question": "The product 4 + i times 2 + 3i is which expression?",
+      "options": [
+        "5 − 14i",
+        "5 + 14i",
+        "11 + 14i",
+        "11 − 14i"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Multiply to get 8 + 12i + 2i + 3i² = 8 + 14i − 3 = 5 + 14i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.9368,
+      "question": "The product 1 − 8i times 1 + 8i is which value?",
+      "options": [
+        "63",
+        "1",
+        "65",
+        "−63"
+      ],
+      "correctAnswer": 2,
+      "explanation": "1 − 8i and 1 + 8i are conjugates, so their product is 1² + 8² = 1 + 64 = 65.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.4585,
+      "question": "The product a + bi times a − bi equals which expression?",
+      "options": [
+        "a² + b²",
+        "a² − b²",
+        "a + b",
+        "a² + b²i"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Multiplying conjugates gives a² − abi + abi − b²i² = a² + b².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.9368,
+      "question": "To remove i from a denominator, multiply numerator and denominator by which expression?",
+      "options": [
+        "numerator",
+        "denominator",
+        "denominator squared",
+        "conjugate"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Multiplying by the conjugate of the denominator makes the denominator real.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.9814,
+      "question": "The quotient 3 − i over 2 + 7i is which expression?",
+      "options": [
+        "−1/53 + 23/53 i",
+        "−1/53 − 23/53 i",
+        "1/53 − 23/53 i",
+        "1/53 + 23/53 i"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Multiply by 2 − 7i to get 6 − 23i + 7i² over 4 + 49, which simplifies to −1 − 23i over 53.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.6443,
+      "question": "The quotient 3 over 9 − i is which expression?",
+      "options": [
+        "27/82 + 3/82 i",
+        "27/82 − 3/82 i",
+        "3/82 + 27/82 i",
+        "3/82 − 27/82 i"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Multiply by 9 + i to get 27 + 3i over 81 + 1, which is 27/82 + 3/82 i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.7063,
+      "question": "The quotient 8i over 1 + 2i is which expression?",
+      "options": [
+        "16/5 − 8/5 i",
+        "8/5 + 16/5 i",
+        "16/5 + 8/5 i",
+        "8/5 − 16/5 i"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Multiply by 1 − 2i to get 8i − 16i² over 1 + 4, which simplifies to 16 + 8i over 5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.7068,
+      "question": "The quotient 6 − 9i over 2i is which expression?",
+      "options": [
+        "−9/2 + 3i",
+        "9/2 − 3i",
+        "9/2 + 3i",
+        "−9/2 − 3i"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Split into 6/2i − 9i/2i = 3/i − 9/2, and since 3/i = −3i, the result is −9/2 − 3i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.9426,
+      "question": "The value of i¹ is which expression?",
+      "options": [
+        "−1",
+        "i",
+        "1",
+        "−i"
+      ],
+      "correctAnswer": 1,
+      "explanation": "By definition, i¹ = i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.827,
+      "question": "The value of i² is which expression?",
+      "options": [
+        "−1",
+        "1",
+        "i",
+        "−i"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Since i = √−1, squaring gives i² = −1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.6716,
+      "question": "The value of i³ is which expression?",
+      "options": [
+        "−1",
+        "i",
+        "−i",
+        "1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "i³ = i times i² = i times −1 = −i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.8328,
+      "question": "The value of i⁴ is which expression?",
+      "options": [
+        "−1",
+        "i",
+        "−i",
+        "1"
+      ],
+      "correctAnswer": 3,
+      "explanation": "i⁴ = i² times i² = (−1)(−1) = 1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.7095,
+      "question": "Powers of i repeat every how many powers?",
+      "options": [
+        "four",
+        "two",
+        "three",
+        "five"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The values of powers of i repeat in the cycle i, −1, −i, 1, so the period is four.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.4268,
+      "question": "The value of i⁵ is which expression?",
+      "options": [
+        "−1",
+        "i",
+        "−i",
+        "1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "i⁵ = i times i⁴ = i times 1 = i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.4785,
+      "question": "The value of i⁷ is which expression?",
+      "options": [
+        "−1",
+        "i",
+        "−i",
+        "1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "i⁷ = i³ times i⁴ = −i times 1 = −i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.7332,
+      "question": "If a and b are positive, √a√b equals which expression?",
+      "options": [
+        "√a + √b",
+        "a + b",
+        "a√b",
+        "√ab"
+      ],
+      "correctAnswer": 3,
+      "explanation": "For positive a and b, the product of square roots is the square root of the product.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.7378,
+      "question": "If a and b are positive, √−a√b equals which expression?",
+      "options": [
+        "√−ab",
+        "√ab",
+        "−√ab",
+        "√a√b"
+      ],
+      "correctAnswer": 0,
+      "explanation": "One negative under the radical gives √−a√b = √−ab.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.0234,
+      "question": "If a and b are positive, √−a√−b equals which expression?",
+      "options": [
+        "√ab",
+        "−√ab",
+        "√−ab",
+        "√a√b"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Both radicals negative give i√a times i√b = i²√ab = −√ab.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.9224,
+      "question": "When faced with square roots of negative numbers, first convert them to which form?",
+      "options": [
+        "decimal form",
+        "fraction form",
+        "complex form",
+        "absolute value form"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Converting negative square roots to complex numbers avoids incorrect radical combination.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796064713636.9448,
+      "question": "The product of 2 − √−100 and 1 + √−36 is which expression?",
+      "options": [
+        "62 − 2i",
+        "−58 + 2i",
+        "−58 − 2i",
+        "62 + 2i"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Convert to 2 − 10i and 1 + 6i, then multiply: 2 + 12i − 10i − 60i² = 62 + 2i.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
