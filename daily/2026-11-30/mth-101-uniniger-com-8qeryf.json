@@ -3,16 +3,718 @@
   "title": "MTH 101 ( UNINIGER) : COMPLEX NUMBERS",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 42,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 42
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796051189050.3147,
+      "question": "The imaginary unit i is defined as the square root of which number?",
+      "options": [
+        "-1",
+        "1",
+        "0",
+        "-9"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The text states that i is defined as the square root of -1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.187,
+      "question": "Squaring the imaginary unit results in which value?",
+      "options": [
+        "1",
+        "i",
+        "-1",
+        "-i"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Squaring both sides of the definition gives i^2 = -1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.0908,
+      "question": "The standard form of a complex number is expressed in which format?",
+      "options": [
+        "a + bi",
+        "a - bi",
+        "a * bi",
+        "a / bi"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The standard form of a complex number is a + bi.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.3848,
+      "question": "In standard form, the part represented by the variable a is called which of the following?",
+      "options": [
+        "Real part",
+        "Complex unit",
+        "Imaginary part",
+        "Rational part"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The variable a represents the real part of the complex number.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.8489,
+      "question": "When the real part of a complex number is zero, the number is described as which type?",
+      "options": [
+        "Purely real",
+        "Purely imaginary",
+        "Completely complex",
+        "Totally imaginary"
+      ],
+      "correctAnswer": 1,
+      "explanation": "When the real part is zero, it is called a purely imaginary number.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.8516,
+      "question": "The conjugate of the complex number a + bi is represented by which expression?",
+      "options": [
+        "-a + bi",
+        "a - bi",
+        "-a - bi",
+        "a + bi"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The conjugate is formed by changing the sign on the imaginary part.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.3953,
+      "question": "The conjugate of a real number is equivalent to which value?",
+      "options": [
+        "One",
+        "Zero",
+        "Negative one",
+        "Itself"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The conjugate of a real number is just itself with no changes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.9426,
+      "question": "When adding complex numbers, we combine like terms just as we do with which type of expression?",
+      "options": [
+        "Trigonometric functions",
+        "Linear equations",
+        "Polynomials",
+        "Quadratic formulas"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The easiest way to add complex numbers is to treat them as polynomials.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.9402,
+      "question": "Multiplying a complex number by its conjugate results in which type of number?",
+      "options": [
+        "Complex",
+        "Imaginary",
+        "Irrational",
+        "Real"
+      ],
+      "correctAnswer": 3,
+      "explanation": "When you multiply a complex number by its conjugate, the result is a real number.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.5605,
+      "question": "To write a division of complex numbers in standard form, the numerator and denominator are multiplied by which expression?",
+      "options": [
+        "The real part",
+        "The conjugate",
+        "The imaginary unit",
+        "The opposite value"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Multiplying by the conjugate eliminates the i from the denominator.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.5823,
+      "question": "Standard form for complex numbers does not allow which element in the denominator?",
+      "options": [
+        "a",
+        "b",
+        "0",
+        "i"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Standard form does not allow any imaginary units in the denominator.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.7644,
+      "question": "The powers of the imaginary unit repeat in a cycle of how many values?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correctAnswer": 2,
+      "explanation": "All powers of i can be reduced to one of four answers and repeat every four powers.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.3328,
+      "question": "Evaluating the cube of the imaginary unit results in which value?",
+      "options": [
+        "1",
+        "i",
+        "-i",
+        "-1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "i^3 = i * i^2 = i * -1 = -i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.796,
+      "question": "Evaluating the fourth power of the imaginary unit results in which value?",
+      "options": [
+        "-1",
+        "1",
+        "i",
+        "-i"
+      ],
+      "correctAnswer": 1,
+      "explanation": "i^4 = i^2 * i^2 = -1 * -1 = 1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.6553,
+      "question": "When dealing with square roots of negative numbers, the first step is to convert them into which form?",
+      "options": [
+        "Decimals",
+        "Fractions",
+        "Complex",
+        "Radicals"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The rule of thumb is to convert square roots of negative numbers to complex numbers first.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.9404,
+      "question": "If both numbers under a square root are negative, the rule for separating them into two distinct roots does which action?",
+      "options": [
+        "Always works",
+        "Fails",
+        "Gets reversed",
+        "Remains valid"
+      ],
+      "correctAnswer": 1,
+      "explanation": "If both numbers are negative, separating the roots into a product of square roots does not work.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.9883,
+      "question": "For the square root of a negative number, which option is always chosen for the value?",
+      "options": [
+        "Negative",
+        "Positive",
+        "Zero",
+        "Imaginary"
+      ],
+      "correctAnswer": 1,
+      "explanation": "We will always take the positive number for the value of the square root.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.7336,
+      "question": "The square root of -9 simplifies to which expression?",
+      "options": [
+        "-3i",
+        "9i",
+        "-9i",
+        "3i"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The square root of -9 is equal to the square root of 9 times the square root of -1, which is 3i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.192,
+      "question": "A complex number is formed by combining a real number and which other component?",
+      "options": [
+        "A rational fraction",
+        "A repeating decimal",
+        "An imaginary part",
+        "A square root radical"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A complex number consists of a real part and an imaginary part.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.9238,
+      "question": "The equation i^2 = -1 shows that the imaginary unit is the only number that can be squared to produce which outcome?",
+      "options": [
+        "A zero value",
+        "A positive value",
+        "A negative value",
+        "An imaginary value"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The text states i is the only number we can square and get a negative value.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.9958,
+      "question": "The complex number 12i has a real part equal to which value?",
+      "options": [
+        "One",
+        "Zero",
+        "Twelve",
+        "Negative one"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In 12i, the real part is zero.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.9875,
+      "question": "A complex number with an imaginary part equal to zero is actually which type of number?",
+      "options": [
+        "Real",
+        "Complex",
+        "Rational",
+        "Irrational"
+      ],
+      "correctAnswer": 0,
+      "explanation": "When the imaginary part is zero, we actually have a real number.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.9707,
+      "question": "Real numbers are considered a subset of which larger group?",
+      "options": [
+        "Fractions",
+        "Integers",
+        "Complex numbers",
+        "Rational numbers"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The real numbers are simply a subset of the complex numbers.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.685,
+      "question": "The conjugate of the complex number 7i is represented by which expression?",
+      "options": [
+        "Positive seven",
+        "Negative seven",
+        "Minus seven i",
+        "Plus seven i"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The conjugate changes the sign of the imaginary part.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.838,
+      "question": "The conjugate of the real number 59 is equal to which value?",
+      "options": [
+        "-59",
+        "0",
+        "59i",
+        "59"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The conjugate of a real number is just itself.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.4873,
+      "question": "When adding the complex numbers -4 + 7i and 5 - 10i, the real part of the result is which value?",
+      "options": [
+        "-4",
+        "5",
+        "7",
+        "1"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The real parts -4 and 5 add up to 1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.4463,
+      "question": "When subtracting 3 - 15i from 4 + 12i, the imaginary part of the result is which value?",
+      "options": [
+        "27",
+        "-27",
+        "3",
+        "12"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Subtracting gives 1 + 27i, so the imaginary part is 27.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.2285,
+      "question": "When multiplying complex numbers, the value i^2 must be replaced by which number?",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "i"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The standard form does not contain i^2, and we recall that i^2 = -1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.3496,
+      "question": "Multiplying the complex number a + bi by its conjugate a - bi results in which expression?",
+      "options": [
+        "a^2 + b^2",
+        "a^2 - b^2",
+        "2a + 2bi",
+        "2a - 2bi"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The product of a complex number and its conjugate is a^2 + b^2.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.764,
+      "question": "The product of 1 - 8i and 1 + 8i evaluates to which value?",
+      "options": [
+        "1",
+        "-1",
+        "65",
+        "64"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The product of conjugates is 1^2 + 8^2 = 1 + 64 = 65.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.8276,
+      "question": "When dividing by a pure imaginary number like 2i, a simpler method involves multiplying the numerator and denominator of the first term by which expression?",
+      "options": [
+        "2i",
+        "-i",
+        "-1",
+        "i"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Multiplying by i over i eliminates the imaginary unit from the denominator.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.7034,
+      "question": "Evaluating the fifth power of the imaginary unit results in which value?",
+      "options": [
+        "1",
+        "i",
+        "-1",
+        "-i"
+      ],
+      "correctAnswer": 1,
+      "explanation": "i^5 = i * i^4 = i * 1 = i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.3557,
+      "question": "Evaluating the sixth power of the imaginary unit results in which value?",
+      "options": [
+        "1",
+        "i",
+        "-1",
+        "-i"
+      ],
+      "correctAnswer": 2,
+      "explanation": "i^6 = i^2 * i^4 = -1 * 1 = -1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.8198,
+      "question": "Evaluating the seventh power of the imaginary unit results in which value?",
+      "options": [
+        "1",
+        "i",
+        "-i",
+        "-1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "i^7 = i * i^6 = i * -1 = -i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.568,
+      "question": "Evaluating the eighth power of the imaginary unit results in which value?",
+      "options": [
+        "1",
+        "i",
+        "-1",
+        "-i"
+      ],
+      "correctAnswer": 0,
+      "explanation": "i^8 = i^4 * i^4 = 1 * 1 = 1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.2595,
+      "question": "If a and b are both positive numbers, the product of their square roots is equal to which expression?",
+      "options": [
+        "The square root of -ab",
+        "The sum of their roots",
+        "The product of their squares",
+        "The square root of ab"
+      ],
+      "correctAnswer": 3,
+      "explanation": "For positive a and b, the square root of a times the square root of b equals the square root of ab.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.3362,
+      "question": "If a is negative and b is positive, the product of their square roots is equal to which expression?",
+      "options": [
+        "The square root of ab",
+        "The square root of -ab",
+        "The square root of -a + b",
+        "The square root of a * -b"
+      ],
+      "correctAnswer": 1,
+      "explanation": "If a is negative and b is positive, the product of their roots equals the square root of -ab.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.157,
+      "question": "Evaluating the product of the square roots of -4 and -9 directly yields which value?",
+      "options": [
+        "6",
+        "6i",
+        "-6i",
+        "-6"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The product of the roots of two negative numbers is negative, so 2i * 3i = 6i^2 = -6.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.075,
+      "question": "The expression 6i is equivalent to the square root of which number?",
+      "options": [
+        "36",
+        "-6",
+        "6",
+        "-36"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The square root of -36 is equal to the square root of 36 times i, which is 6i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.897,
+      "question": "When multiplying an expression like 2 - sqrt(-100), the first step is to rewrite the negative root as which form?",
+      "options": [
+        "An imaginary unit",
+        "A complex number",
+        "A real positive value",
+        "A rational fraction"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The rule of thumb is to convert square roots of negative numbers to complex numbers first.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189050.6965,
+      "question": "The product of 2 - sqrt(-100) and 1 + sqrt(-36) evaluated in standard form results in which expression?",
+      "options": [
+        "62 - 2i",
+        "62 + 2i",
+        "-62 + 2i",
+        "-62 - 2i"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Converting to complex numbers gives 2 - 10i and 1 + 6i, which multiply to 62 + 2i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189051.6887,
+      "question": "When taking the square root of a negative number, how many numbers can be squared to get the original value?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correctAnswer": 1,
+      "explanation": "There are two numbers that can be squared to get the original negative number.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189051.303,
+      "question": "Squaring the expression 3i results in which value?",
+      "options": [
+        "9",
+        "6i",
+        "-6i",
+        "-9"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Squaring 3i gives 9i^2, which equals -9.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189051.364,
+      "question": "Squaring the expression -3i results in which value?",
+      "options": [
+        "9",
+        "-9",
+        "6i",
+        "-6i"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Squaring -3i gives 9i^2, which equals -9.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189051.9116,
+      "question": "To simplify a division problem where the denominator is 9 - i, you multiply the numerator and denominator by which expression?",
+      "options": [
+        "9 + i",
+        "9 - i",
+        "i",
+        "-i"
+      ],
+      "correctAnswer": 0,
+      "explanation": "You multiply by the conjugate of the denominator, which is 9 + i.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189051.1968,
+      "question": "The values of a and b in the standard form of a complex number are restricted to which set of numbers?",
+      "options": [
+        "Integers only",
+        "Fractions only",
+        "Real numbers",
+        "Decimals only"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The text states a and b are real numbers that can be positive, negative, zero, integers, fractions, or decimals.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189051.9614,
+      "question": "Which of the following is an example of a purely imaginary number?",
+      "options": [
+        "12",
+        "12i",
+        "4 + 7i",
+        "-5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "12i has a real part of zero, making it purely imaginary.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189051.2256,
+      "question": "The conjugate of the complex number 5 - i is represented by which expression?",
+      "options": [
+        "5 + i",
+        "5 - i",
+        "-5 - i",
+        "-5 + i"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The conjugate changes the sign of the imaginary part.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189051.5203,
+      "question": "When adding the complex numbers 5i and -9 + i, the real part of the result is which value?",
+      "options": [
+        "9",
+        "-9",
+        "5",
+        "1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Adding gives 9 + 4i, so the real part is 9.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796051189051.021,
+      "question": "All powers of i can be reduced down to one of how many possible answers?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correctAnswer": 2,
+      "explanation": "All powers of i can be reduced to one of four possible answers and they repeat every four powers.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
