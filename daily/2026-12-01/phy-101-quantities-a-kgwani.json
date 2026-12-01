@@ -3,16 +3,718 @@
   "title": "PHY 101 : QUANTITIES AND UNITS",
   "subject": "PHY 101",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 42,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 42
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796156943706.218,
+      "question": "Which of the following sets consists entirely of fundamental quantities?",
+      "options": [
+        "Length, mass, velocity",
+        "Force, time, mass",
+        "Length, mass, time",
+        "Area, volume, density"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Length, mass, and time are independent basic quantities from which others are derived.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943715.1855,
+      "question": "Derived quantities can be obtained by combining which type of quantities?",
+      "options": [
+        "Fundamental quantities",
+        "Scalar quantities only",
+        "Vector quantities only",
+        "Dimensionless quantities"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Derived quantities are formed by combining one or more fundamental quantities.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943715.652,
+      "question": "The seven fundamental quantities include luminous intensity and which other quantity?",
+      "options": [
+        "Density",
+        "Electric current",
+        "Velocity",
+        "Pressure"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Electric current is one of the seven fundamental quantities in the SI system.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943715.927,
+      "question": "Which of the following is an example of a derived quantity?",
+      "options": [
+        "Mass",
+        "Time",
+        "Force",
+        "Temperature"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Force is derived from mass and acceleration, unlike mass and time which are fundamental.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943715.5715,
+      "question": "Thermodynamic temperature is classified as which type of quantity?",
+      "options": [
+        "Derived",
+        "Fundamental",
+        "Scalar product",
+        "Dimensionless"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Thermodynamic temperature is one of the seven independent fundamental quantities.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943715.124,
+      "question": "Standards used for expressing physical quantities are known as which of the following?",
+      "options": [
+        "Dimensions",
+        "Units",
+        "Magnitudes",
+        "Vectors"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Units are the accepted standards used to express and distinguish physical quantities.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943715.525,
+      "question": "A physical quantity cannot be added to another quantity that differs in which aspect?",
+      "options": [
+        "Magnitude",
+        "Unit",
+        "Value",
+        "Direction"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Quantities of different natures, such as length and time, cannot be added together.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943715.186,
+      "question": "Units are broadly classified into which two categories?",
+      "options": [
+        "Scalar and vector",
+        "Fundamental and derived",
+        "Base and scalar",
+        "Metric and imperial"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Units are classified as fundamental or derived based on whether they are basic or combined.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943715.1199,
+      "question": "Fundamental units possess which characteristic?",
+      "options": [
+        "They are formed from base units",
+        "They cannot be obtained by combining other units",
+        "They depend on derived units",
+        "They are dimensionless"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Fundamental units are independent basic units not formed by combining other units.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943715.0476,
+      "question": "The MKS system measures length, mass, and time in which respective units?",
+      "options": [
+        "Centimetre, gram, second",
+        "Metre, kilogram, second",
+        "Metre, gram, hour",
+        "Centimetre, kilogram, minute"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The MKS system uses metre, kilogram, and second as its base units.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.019,
+      "question": "The CGS system is an obsolete method of measurement where mass is measured in which unit?",
+      "options": [
+        "Kilogram",
+        "Gramme",
+        "Metre",
+        "Second"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In the CGS system, mass is measured in grammes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.3623,
+      "question": "Derived units are formed through which process?",
+      "options": [
+        "Combining fundamental units",
+        "Isolating base units",
+        "Subtracting base units",
+        "Multiplying physical constants"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Derived units emanate from the combination of one or more fundamental units.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.5708,
+      "question": "The unit for measuring momentum is expressed as which of the following?",
+      "options": [
+        "kg m/s",
+        "kg m²/s²",
+        "kg/s",
+        "kg m²/s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Momentum is mass times velocity, giving the unit kilogram metre per second.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.8628,
+      "question": "Area is measured in which derived unit?",
+      "options": [
+        "Metre cubed",
+        "Metre squared",
+        "Metre per second",
+        "Kilogram metre"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Area is a derived quantity measured in metre-squared.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.9297,
+      "question": "The abbreviation SI originates from which French phrase?",
+      "options": [
+        "Systeme international d'unites",
+        "Standard international unite",
+        "Systeme imperial unifie",
+        "Societe internationale unite"
+      ],
+      "correctAnswer": 0,
+      "explanation": "SI is obtained from the French translation systeme international d'unites.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.613,
+      "question": "In the SI system of measurement, mass is measured in which unit?",
+      "options": [
+        "Gramme",
+        "Pound",
+        "Kilogram",
+        "Mole"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The SI system measures mass in kilograms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.6128,
+      "question": "The SI system is described as which type of standard for measuring physical quantities?",
+      "options": [
+        "Universally accepted",
+        "Regionally restricted",
+        "Historically obsolete",
+        "Experimentally optional"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The SI system is the widely or universally accepted standard for measurement.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.4607,
+      "question": "Dimension is used to express which relationship in physics?",
+      "options": [
+        "The numerical value of quantities",
+        "The relation between physical quantities",
+        "The size of measurement tools",
+        "The temperature of a system"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Dimension expresses how physical quantities are related to the fundamental quantities.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.2734,
+      "question": "One advantage of dimensional analysis is which of the following?",
+      "options": [
+        "Measuring exact values",
+        "Verifying if an equation is correct",
+        "Calculating temperature directly",
+        "Determining mass accurately"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Dimensional analysis is used to check whether an equation is dimensionally correct.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.6357,
+      "question": "The symbols used to specify the dimensions of length, mass, and time are which of the following?",
+      "options": [
+        "L, M, T",
+        "X, Y, Z",
+        "A, B, C",
+        "I, J, K"
+      ],
+      "correctAnswer": 0,
+      "explanation": "L, M, and T represent the dimensions of length, mass, and time respectively.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.1719,
+      "question": "Brackets are often used in dimensional analysis to denote which of the following?",
+      "options": [
+        "The dimension of a quantity",
+        "The value of a constant",
+        "The unit of measurement",
+        "The magnitude of a vector"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Square brackets are used to denote the dimension of a physical quantity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.0745,
+      "question": "Adding masses to lengths in an equation makes it dimensionally incorrect because quantities can only be added if they share which property?",
+      "options": [
+        "Same magnitude",
+        "Same dimensions",
+        "Same units",
+        "Same direction"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Quantities can only be added or subtracted if they have the same dimensions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.7878,
+      "question": "Trigonometric functions and exponential functions are dimensionally characterized as which of the following?",
+      "options": [
+        "Dimensionless",
+        "Derived",
+        "Fundamental",
+        "Vectorial"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The arguments of trigonometric and exponential functions are dimensionless.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.268,
+      "question": "Checking an equation using dimensional analysis ensures that the left-hand side and right-hand side possess which characteristic?",
+      "options": [
+        "Same numerical value",
+        "Same dimensions",
+        "Same units",
+        "Same signs"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An equation is dimensionally correct when both sides have exactly the same dimensions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943716.131,
+      "question": "Dimensional analysis cannot guarantee the correctness of an equation based on dimensions alone because it fails to verify which aspect?",
+      "options": [
+        "Numerical constants",
+        "Physical relationships",
+        "Dimensional consistency",
+        "Measurement units"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Dimensional analysis cannot determine dimensionless numerical constants in an equation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.3127,
+      "question": "What is the dimension of velocity?",
+      "options": [
+        "LT⁻¹",
+        "LT⁻²",
+        "L²T⁻¹",
+        "LT"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Velocity is displacement divided by time, yielding the dimension LT⁻¹.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.2424,
+      "question": "What is the dimension of acceleration?",
+      "options": [
+        "LT⁻¹",
+        "LT⁻²",
+        "L²T⁻²",
+        "MLT⁻²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Acceleration is velocity divided by time, giving LT⁻¹ divided by T, which is LT⁻².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.045,
+      "question": "What is the dimension of force?",
+      "options": [
+        "MLT⁻¹",
+        "MLT⁻²",
+        "ML²T⁻²",
+        "ML⁻¹T⁻²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Force is mass times acceleration, yielding the dimension MLT⁻².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.9226,
+      "question": "What is the dimension of power?",
+      "options": [
+        "ML²T⁻²",
+        "ML²T⁻³",
+        "MLT⁻²",
+        "MLT⁻³"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Power is energy divided by time, yielding ML²T⁻² divided by T, which gives ML²T⁻³.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.9385,
+      "question": "The dimensions of pressure are which of the following?",
+      "options": [
+        "MLT⁻²",
+        "ML⁻¹T⁻²",
+        "ML²T⁻²",
+        "ML⁻²T⁻²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Pressure is force divided by area, giving MLT⁻² divided by L², resulting in ML⁻¹T⁻².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.703,
+      "question": "When verifying the equation v² = u² + 2as using dimensions, what is the dimension of the term as?",
+      "options": [
+        "LT⁻¹",
+        "LT⁻²",
+        "L²T⁻²",
+        "L²T⁻¹"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Acceleration a has dimension LT⁻² and displacement s has dimension L, so their product is L²T⁻².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.2754,
+      "question": "The equation v² = u² + 2as is dimensionally correct because all terms share which dimension?",
+      "options": [
+        "LT⁻¹",
+        "L²T⁻²",
+        "LT⁻²",
+        "L²T⁻¹"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Velocity squared has the dimension L²T⁻², which matches the dimensions of the other terms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.2559,
+      "question": "Using dimensional analysis, the equation v² = u + at² is deemed incorrect because the terms lack which property?",
+      "options": [
+        "Same dimensions",
+        "Same signs",
+        "Same magnitudes",
+        "Same units"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The term v² has dimension L²T⁻² while u has LT⁻¹, so the terms have different dimensions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.588,
+      "question": "For the simple pendulum, the period T is proportional to length L, mass M, and acceleration g. What is the value of the exponent of length L?",
+      "options": [
+        "0",
+        "1/2",
+        "1",
+        "-1/2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Dimensional analysis yields T = k L¹/² M⁰ g⁻¹/², so the exponent of L is 1/2.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.0466,
+      "question": "In the derivation for the simple pendulum period, what is the value of the exponent of mass M?",
+      "options": [
+        "1",
+        "1/2",
+        "0",
+        "-1/2"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Equating dimensions gives b = 0, meaning the period is independent of mass.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.8657,
+      "question": "If S = At³ + Bt² + Ct, and S is distance while t is time, what is the dimension of the constant A?",
+      "options": [
+        "LT⁻³",
+        "LT⁻²",
+        "LT⁻¹",
+        "L"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The term At³ must have dimension L, so A has dimension L divided by T³, yielding LT⁻³.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.526,
+      "question": "In the expression S = At³ + Bt² + Ct, what is the dimension of the constant B?",
+      "options": [
+        "LT⁻³",
+        "LT⁻²",
+        "LT⁻¹",
+        "L"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The term Bt² must have dimension L, so B has dimension L divided by T², yielding LT⁻².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.9,
+      "question": "In the expression S = At³ + Bt² + Ct, what is the dimension of the constant C?",
+      "options": [
+        "LT⁻³",
+        "LT⁻²",
+        "LT⁻¹",
+        "L"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The term Ct must have dimension L, so C has dimension L divided by T, yielding LT⁻¹.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.2175,
+      "question": "For the plane wave x = Msin(At + Bx), what is the dimension of the constant B?",
+      "options": [
+        "L",
+        "T",
+        "L⁻¹",
+        "T⁻¹"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The argument Bx must be dimensionless, so B has the dimension L⁻¹.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.7095,
+      "question": "For the plane wave x = Msin(At + Bx), what is the dimension of the constant A?",
+      "options": [
+        "L⁻¹",
+        "T⁻¹",
+        "L",
+        "T"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The argument At must be dimensionless, so A has the dimension T⁻¹.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.2017,
+      "question": "The gravitational force is F = Gm₁m₂/r². What is the dimension of the gravitational constant G?",
+      "options": [
+        "M⁻¹L³T⁻²",
+        "M⁻¹L²T⁻²",
+        "ML³T⁻²",
+        "M⁻²L³T⁻²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Rearranging gives G = Fr²/m₁m₂, yielding dimensions MLT⁻² times L² divided by M², which simplifies to M⁻¹L³T⁻².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.7546,
+      "question": "The coefficient of viscosity η relates force F, area A, and velocity gradient dv/dx. What is the dimension of η?",
+      "options": [
+        "ML⁻¹T⁻¹",
+        "ML⁻¹T⁻²",
+        "MLT⁻¹",
+        "M⁻¹LT⁻¹"
+      ],
+      "correctAnswer": 0,
+      "explanation": "From F = ηA(dv/dx), η = F/(A(dv/dx)). The dimensions are (MLT⁻²) divided by (L² × T⁻¹) giving ML⁻¹T⁻¹.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.4749,
+      "question": "A water pipe equation gives P = (n/V)e^(-ms/kθ). What is the dimension of n?",
+      "options": [
+        "ML²T⁻²",
+        "ML²T⁻¹",
+        "MLT⁻²",
+        "M⁻¹L²T⁻²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The exponential term is dimensionless, so P = n/V. Thus n = PV, giving pressure times volume dimensions: MLT⁻² × L³ = ML²T⁻².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.011,
+      "question": "The dimension of impulse is which of the following?",
+      "options": [
+        "MLT⁻¹",
+        "MLT⁻²",
+        "ML²T⁻¹",
+        "ML²T⁻²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Impulse is force times time, giving MLT⁻² × T = MLT⁻¹.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.4473,
+      "question": "The dimension of torque is which of the following?",
+      "options": [
+        "MLT⁻²",
+        "ML²T⁻²",
+        "ML²T⁻¹",
+        "MLT⁻¹"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Torque is force times distance, giving MLT⁻² × L = ML²T⁻².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.2188,
+      "question": "The dimension of work done is which of the following?",
+      "options": [
+        "MLT⁻²",
+        "ML²T⁻²",
+        "ML²T⁻¹",
+        "MLT⁻¹"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Work is force times distance, giving MLT⁻² × L = ML²T⁻².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.7056,
+      "question": "The dimension of surface tension is which of the following?",
+      "options": [
+        "MT⁻²",
+        "MLT⁻²",
+        "ML⁻¹T⁻²",
+        "MT⁻¹"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Surface tension is force per unit length, giving MLT⁻² divided by L = MT⁻².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.6572,
+      "question": "The dimension of momentum is which of the following?",
+      "options": [
+        "MLT⁻¹",
+        "MLT⁻²",
+        "ML²T⁻¹",
+        "ML²T⁻²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Momentum is mass times velocity, giving M × LT⁻¹ = MLT⁻¹.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.4348,
+      "question": "The unit of density in the SI system is expressed as which of the following?",
+      "options": [
+        "kg/m³",
+        "kg/m²",
+        "g/cm³",
+        "kg·m³"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Density is mass divided by volume, so the SI unit is kilograms per cubic metre.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796156943722.5645,
+      "question": "In the expression P = (n/V)e^(-ms/kθ), the term ms/kθ must be dimensionally characterized as which of the following?",
+      "options": [
+        "Dimensionless",
+        "ML²T⁻²",
+        "MLT⁻²",
+        "M⁻¹L²T⁻²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The argument of an exponential function must be dimensionless for the equation to be valid.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
