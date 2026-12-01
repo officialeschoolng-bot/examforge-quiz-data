@@ -3,16 +3,718 @@
   "title": "ANA 201 : BACK OF BODY AND SCAPULAR REGION",
   "subject": "ANA 201",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 24,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
     "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 24
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796168514350.0142,
+      "question": "What is the most important surface landmark on the back of the body?",
+      "options": [
+        "Twelfth rib",
+        "Scapula",
+        "Iliac crest",
+        "C7 spine"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The text explicitly identifies the scapula as the most important surface landmark on the back.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.1824,
+      "question": "Vertically, the scapula extends from which rib to which rib?",
+      "options": [
+        "2nd to 7th rib",
+        "3rd to 8th rib",
+        "4th to 9th rib",
+        "1st to 6th rib"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The scapula is placed at a tangent on the posterolateral rib cage, extending vertically from the 2nd to 7th rib.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.2522,
+      "question": "The superior angle of the scapula lies opposite the spine of which vertebra?",
+      "options": [
+        "T1",
+        "T2",
+        "T3",
+        "T7"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The text notes that the superior angle of the scapula lies opposite the spine of the T2 vertebra.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.8455,
+      "question": "The root of the spine of the scapula lies at the level of which vertebra?",
+      "options": [
+        "T2",
+        "T3",
+        "T4",
+        "T7"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The root of the spine lies at the level of the T3 vertebra.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.1755,
+      "question": "The inferior angle of the scapula lies at the level of which vertebra?",
+      "options": [
+        "T5",
+        "T6",
+        "T7",
+        "T8"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The inferior angle of the scapula lies at the level of the T7 vertebra.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.4792,
+      "question": "Which rib is palpable immediately inferior to the inferior angle of the scapula?",
+      "options": [
+        "6th rib",
+        "7th rib",
+        "8th rib",
+        "9th rib"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The eighth rib is palpable immediately inferior to the inferior angle of the scapula and is used to count the lower ribs.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.3113,
+      "question": "The twelfth rib can be palpated about how far above the iliac crest?",
+      "options": [
+        "1 cm",
+        "2 cm",
+        "3 cm",
+        "4 cm"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The twelfth rib is palpated if it projects beyond the lateral margin of the erector spinae muscle, about 3 cm above the iliac crest.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.7598,
+      "question": "The posterior superior iliac spine is felt in a shallow dimple about how far from the median line?",
+      "options": [
+        "3 cm",
+        "5 cm",
+        "7 cm",
+        "9 cm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The text states the posterior superior iliac spine is felt in a shallow dimple about 5 cm from the median line.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.751,
+      "question": "Which vertebra is called the vertebra prominens and is readily felt at the root of the neck?",
+      "options": [
+        "C5",
+        "C6",
+        "C7",
+        "T1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The spine of C7 is called the vertebra prominens and is readily felt at the root of the neck.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.2969,
+      "question": "Which structure demarcates the junction between the head and neck posteriorly?",
+      "options": [
+        "Ligamentum nuchae",
+        "External occipital protuberance and superior nuchal lines",
+        "Nuchal groove furrow",
+        "C7 spine"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The external occipital protuberance and superior nuchal lines are bony features that demarcate the junction between the head and neck posteriorly.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.8135,
+      "question": "The cutaneous nerves on the back are derived from which rami of the spinal nerves?",
+      "options": [
+        "Anterior rami",
+        "Posterior rami",
+        "Medial rami",
+        "Lateral rami"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The cutaneous nerves on the back are derived from the posterior rami of the spinal nerves.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.3074,
+      "question": "Above T6, the cutaneous innervation of the back is provided by which branches?",
+      "options": [
+        "Lateral branches",
+        "Medial branches",
+        "Anterior branches",
+        "Posterior branches"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Above T6, the cutaneous innervation is provided by medial branches, which emerge close to the median plane.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.8772,
+      "question": "Below T6, the cutaneous innervation of the back is provided by which branches?",
+      "options": [
+        "Medial branches",
+        "Lateral branches",
+        "Anterior branches",
+        "Posterior branches"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Below T6, the cutaneous innervation is provided by lateral branches, emerging in line with the lateral edge of the erector spinae.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.1716,
+      "question": "Which of the following posterior rami do NOT give any cutaneous branches?",
+      "options": [
+        "T1, T2, T3",
+        "C1, C7, C8, L4, and L5",
+        "C3, C4, C5",
+        "T10, T11, T12"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The posterior rami of C1, C7, C8, L4, and L5 do not give any cutaneous branches.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.4194,
+      "question": "The cutaneous arteries on the back are dorsal branches of which arteries?",
+      "options": [
+        "Subclavian and axillary arteries",
+        "Posterior intercostal and lumbar arteries",
+        "Internal thoracic and intercostal arteries",
+        "Vertebral and cervical arteries"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The cutaneous arteries are dorsal branches of the posterior intercostal and lumbar arteries.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.1946,
+      "question": "How are the posterior axio-appendicular muscles arranged?",
+      "options": [
+        "In three layers",
+        "In two layers",
+        "In four layers",
+        "In a single layer"
+      ],
+      "correctAnswer": 1,
+      "explanation": "They are arranged in two layers: superficial (Trapezius, Latissimus dorsi) and deep (Levator scapulae, Rhomboideus major, Rhomboideus minor).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.6797,
+      "question": "The trapezius muscle forms what shape with its counterpart on the opposite side?",
+      "options": [
+        "Circular shape",
+        "Diamond shape",
+        "Oval shape",
+        "Triangular shape"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The muscles of the two sides lie side by side in the midline and together form a diamond shape.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.6667,
+      "question": "What is the nerve supply of the trapezius muscle?",
+      "options": [
+        "Thoraco-dorsal nerve",
+        "Spinal part of the accessory nerve and ventral rami of C3 and C4",
+        "Dorsal scapular nerve",
+        "Axillary nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The trapezius is supplied by the spinal part of the accessory nerve (motor) and ventral rami of C3 and C4 (proprioception).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.4685,
+      "question": "Which part of the trapezius elevates the scapula?",
+      "options": [
+        "Upper fibers",
+        "Middle fibers",
+        "Lower fibers",
+        "All fibers"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The upper fibers of the trapezius elevate the scapula as in shrugging.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.3074,
+      "question": "Which part of the trapezius depresses the scapula?",
+      "options": [
+        "Upper fibers",
+        "Middle fibers",
+        "Lower fibers",
+        "All fibers"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The lower fibers of the trapezius depress the medial part of the spine of the scapula.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.1592,
+      "question": "The latissimus dorsi forms the posterior axillary fold along with which muscle?",
+      "options": [
+        "Teres minor",
+        "Teres major",
+        "Pectoralis major",
+        "Subscapularis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The latissimus dorsi and teres major together form the posterior axillary fold.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.7683,
+      "question": "The latissimus dorsi is supplied by which nerve?",
+      "options": [
+        "Dorsal scapular nerve",
+        "Thoraco-dorsal nerve",
+        "Axillary nerve",
+        "Suprascapular nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The latissimus dorsi is supplied by the thoraco-dorsal nerve from the posterior cord of the brachial plexus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.883,
+      "question": "What action does the latissimus dorsi perform during climbing?",
+      "options": [
+        "Pushes the trunk down",
+        "Pulls the trunk up",
+        "Rotates the head",
+        "Flexes the wrist"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It pulls the trunk up during climbing, in conjunction with the pectoralis major muscle.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.949,
+      "question": "The latissimus dorsi is supplied by a single dominant vascular pedicle formed by which artery?",
+      "options": [
+        "Thoraco-dorsal artery",
+        "Circumflex scapular artery",
+        "Subscapular artery",
+        "Axillary artery"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It is supplied by a single dominant vascular pedicle formed by the thoraco-dorsal artery.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.464,
+      "question": "What can the latissimus dorsi be conditioned to act as?",
+      "options": [
+        "A sensory organ",
+        "A cardiac muscle",
+        "A bone",
+        "A ligament"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The latissimus dorsi can be conditioned with electrical impulses to act as a non-fatigable cardiac muscle autotransplant.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.144,
+      "question": "The levator scapulae arises from the transverse processes of which vertebrae?",
+      "options": [
+        "C1 and C2 only",
+        "C1 and C2, and posterior tubercles of C3 and C4",
+        "C5 and C6",
+        "T1 and T2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It arises from the transverse processes of C1 and C2, and posterior tubercles of C3 and C4.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.652,
+      "question": "The levator scapulae is supplied by direct branches of which nerves?",
+      "options": [
+        "C5 and C6",
+        "C3 and C4, and C5 via dorsal scapular nerve",
+        "C6 and C7",
+        "C8 and T1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is supplied by direct branches of C3 and C4, and C5 through the dorsal scapular nerve.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.5544,
+      "question": "The rhomboideus minor arises from which structures?",
+      "options": [
+        "Spines of T2-T5",
+        "Lower ligamentum nuchae and spines of C7 and T1",
+        "Transverse processes of C1-C4",
+        "Spines of T1-T4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It arises from the lower part of the ligamentum nuchae and spines of C7 and T1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.632,
+      "question": "Both the rhomboideus major and minor are supplied by which nerve?",
+      "options": [
+        "Thoraco-dorsal nerve",
+        "Dorsal scapular nerve",
+        "Axillary nerve",
+        "Suprascapular nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Both major and minor are supplied by the dorsal scapular nerve (C5).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514352.4536,
+      "question": "What is the action of the rhomboids?",
+      "options": [
+        "Protract the scapula",
+        "Retract the scapula",
+        "Depress the scapula",
+        "Rotate the humerus"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Both the rhomboideus major and minor retract the scapula.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.4016,
+      "question": "The triangle of auscultation is bounded by the latissimus dorsi, trapezius, and which structure?",
+      "options": [
+        "Clavicle",
+        "Medial border of the scapula",
+        "Spine of the scapula",
+        "Humerus"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Its boundaries are the latissimus dorsi, medial border of the scapula, and trapezius.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.4355,
+      "question": "The floor of the triangle of auscultation is formed by which ribs?",
+      "options": [
+        "4th and 5th ribs",
+        "6th and 7th ribs",
+        "8th and 9th ribs",
+        "10th and 11th ribs"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The floor is formed by the 6th and 7th ribs and the 6th intercostal space.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.2815,
+      "question": "Why is the triangle of auscultation clinically significant?",
+      "options": [
+        "It is a site for injections",
+        "It facilitates auscultation of lung sounds",
+        "It is a site for pulse checking",
+        "It is where bones are most fragile"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The lower lobe of the lung lies deep here, and it enlarges when the arm is folded across the chest and trunk flexed, facilitating auscultation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.4019,
+      "question": "How many scapulohumeral muscles are there?",
+      "options": [
+        "Four",
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "correctAnswer": 2,
+      "explanation": "There are six scapulohumeral muscles: Deltoid, Supraspinatus, Infraspinatus, Teres minor, Teres major, and Subscapularis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.23,
+      "question": "The deltoid is divided into how many parts?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is divided into three parts: anterior unipennate, posterior unipennate, and middle multipennate.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.841,
+      "question": "What is the nerve supply of the deltoid?",
+      "options": [
+        "Suprascapular nerve",
+        "Axillary nerve",
+        "Dorsal scapular nerve",
+        "Lower subscapular nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The deltoid is supplied by the axillary nerve (C5 and C6).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.5356,
+      "question": "Which fibers of the deltoid abduct the arm?",
+      "options": [
+        "Anterior fibers",
+        "Middle fibers",
+        "Posterior fibers",
+        "All fibers"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The middle fibers of the deltoid abduct the arm from 15 to 90 degrees.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.1672,
+      "question": "Intramuscular injections are commonly given in which part of the deltoid?",
+      "options": [
+        "Upper inner quadrant",
+        "Lower half or upper outer quadrant",
+        "Lower inner quadrant",
+        "Tip of the shoulder"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Injections are given in the lower half or upper outer quadrant to avoid injury to the axillary nerve.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.1292,
+      "question": "Supraspinatus initiates abduction of the shoulder for the first how many degrees?",
+      "options": [
+        "5 degrees",
+        "10 degrees",
+        "15 degrees",
+        "30 degrees"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Supraspinatus initiates abduction, responsible for the first 15 degrees.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.011,
+      "question": "Rupture of the supraspinatus tendon causes patients to do what?",
+      "options": [
+        "Lift their arm normally",
+        "Tilt their body or use the healthy arm to initiate abduction",
+        "Experience pain only at night",
+        "Lose all sensation in the arm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The patient will tilt their body or use the healthy arm to initiate abduction due to the loss of supraspinatus function.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.0808,
+      "question": "Which muscle is the lateral rotator of the humerus and is supplied by the suprascapular nerve?",
+      "options": [
+        "Teres major",
+        "Infraspinatus",
+        "Subscapularis",
+        "Deltoid"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Infraspinatus acts as a lateral rotator and is supplied by the suprascapular nerve.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.6,
+      "question": "Teres minor acts as a lateral rotator and is supplied by which nerve?",
+      "options": [
+        "Suprascapular nerve",
+        "Axillary nerve",
+        "Lower subscapular nerve",
+        "Thoraco-dorsal nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Teres minor is supplied by a branch of the axillary nerve.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.7815,
+      "question": "Teres major acts as which type of rotator of the arm?",
+      "options": [
+        "Lateral rotator",
+        "Medial rotator",
+        "Abductor",
+        "Flexor"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Teres major acts as a medial rotator of the arm.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.0215,
+      "question": "The subscapularis is supplied by which nerves?",
+      "options": [
+        "Upper and lower subscapular nerves",
+        "Axillary nerve",
+        "Suprascapular nerve",
+        "Dorsal scapular nerve"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The subscapularis is supplied by the upper and lower subscapular nerves (C5, C6).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.6914,
+      "question": "Which four muscles make up the rotator cuff (SITS)?",
+      "options": [
+        "Deltoid, Trapezius, Teres major, Subscapularis",
+        "Supraspinatus, Infraspinatus, Teres minor, Subscapularis",
+        "Supraspinatus, Infraspinatus, Teres major, Deltoid",
+        "Levator scapulae, Rhomboids, Trapezius, Latissimus dorsi"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The SITS muscles are Supraspinatus, Infraspinatus, Teres minor, and Subscapularis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.4712,
+      "question": "Which movement of the scapula is produced by the middle fibers of the trapezius and rhomboids?",
+      "options": [
+        "Protraction",
+        "Retraction",
+        "Elevation",
+        "Depression"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Retraction is produced by the middle fibres of trapezius and rhomboids.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.0813,
+      "question": "The quadrangular space transmits which nerve?",
+      "options": [
+        "Radial nerve",
+        "Axillary nerve",
+        "Median nerve",
+        "Ulnar nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The quadrangular space transmits the axillary nerve and posterior circumflex humeral vessels.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.1616,
+      "question": "The upper triangular space transmits which artery?",
+      "options": [
+        "Circumflex scapular artery",
+        "Posterior circumflex humeral artery",
+        "Profunda brachii artery",
+        "Subscapular artery"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The upper triangular space transmits the circumflex scapular artery.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.3472,
+      "question": "The lower triangular space transmits which nerve and vessels?",
+      "options": [
+        "Axillary nerve and posterior circumflex vessels",
+        "Radial nerve and profunda brachii vessels",
+        "Median nerve and brachial vessels",
+        "Ulnar nerve and superior ulnar collateral vessels"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The lower triangular space transmits the radial nerve and profunda brachii vessels.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796168514353.2766,
+      "question": "Injury to the axillary nerve results in loss of sensation over which area?",
+      "options": [
+        "Upper half of the deltoid",
+        "Lower half of the deltoid",
+        "Entire arm",
+        "Posterior forearm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Injury results in loss of sensations over the lower half of the deltoid (regimental badge area) due to involvement of the upper lateral cutaneous nerve.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
