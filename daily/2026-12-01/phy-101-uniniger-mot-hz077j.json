@@ -3,16 +3,718 @@
   "title": "PHY 101 ( UNINIGER ) : MOTION IN TWO DIMENSIONS",
   "subject": "PHY 101",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 42,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 42
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796148458692.7295,
+      "question": "A projectile's trajectory through the air typically follows which path?",
+      "options": [
+        "Circular path",
+        "Parabolic path",
+        "Straight line",
+        "Elliptical path"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The combination of constant horizontal velocity and uniform vertical acceleration produces a parabolic path.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.353,
+      "question": "Which force primarily acts on a projectile after it is launched?",
+      "options": [
+        "Tension",
+        "Friction",
+        "Gravity",
+        "Normal force"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Once released, gravity is the only significant force acting on a projectile when air resistance is neglected.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.312,
+      "question": "Neglecting air resistance, a projectile's horizontal velocity is described as which property?",
+      "options": [
+        "Constant",
+        "Increasing",
+        "Decreasing",
+        "Zero"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Since there is no horizontal force acting on the projectile, its horizontal velocity remains constant.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.8474,
+      "question": "The vertical acceleration of a falling object near Earth is approximately which value?",
+      "options": [
+        "5.0 m/s²",
+        "2.5 m/s²",
+        "12.5 m/s²",
+        "9.8 m/s²"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Gravity produces a constant downward vertical acceleration of approximately 9.8 m/s² near the Earth's surface.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.2527,
+      "question": "Which motion involves a continuous change in the direction of motion?",
+      "options": [
+        "Linear motion",
+        "Circular motion",
+        "Projectile motion",
+        "Uniform motion"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Circular motion involves moving around a circular path, which continuously changes the direction of the velocity vector.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.8948,
+      "question": "The path followed by a projectile through the air is known by which term?",
+      "options": [
+        "Arc",
+        "Orbit",
+        "Trajectory",
+        "Vector"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The curved path traced by a projectile through the air is called its trajectory.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.463,
+      "question": "The only link between the horizontal and vertical components of projectile motion is which variable?",
+      "options": [
+        "Time",
+        "Distance",
+        "Velocity",
+        "Acceleration"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The horizontal and vertical motions are independent, but they both occur over the same time interval.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.6467,
+      "question": "The initial horizontal component of velocity is given by which expression?",
+      "options": [
+        "u sin θ",
+        "u tan θ",
+        "u / cos θ",
+        "u cos θ"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The horizontal component of velocity is found by multiplying the initial velocity by the cosine of the projection angle.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.2808,
+      "question": "The initial vertical component of velocity is given by which expression?",
+      "options": [
+        "u cos θ",
+        "u sin θ",
+        "u tan θ",
+        "u / sin θ"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The vertical component of velocity is found by multiplying the initial velocity by the sine of the projection angle.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.0137,
+      "question": "The general equation of the trajectory of a projectile is given by which expression?",
+      "options": [
+        "y = x tan θ + (g x²) / (2 u² cos² θ)",
+        "y = x sin θ - (g x) / (u² cos θ)",
+        "y = x tan θ - (g x²) / (2 u² cos² θ)",
+        "y = x cos θ - (g x²) / (2 u² sin² θ)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Eliminating time from the horizontal and vertical equations yields the parabolic trajectory equation y = x tan θ - (g x²) / (2 u² cos² θ).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.0542,
+      "question": "Which term describes the total time a projectile remains in the air?",
+      "options": [
+        "Time of flight",
+        "Time of ascent",
+        "Time of descent",
+        "Period"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The time of flight is defined as the total time the projectile remains airborne before returning to its initial vertical level.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.864,
+      "question": "The formula for the time of flight of a projectile is given by which expression?",
+      "options": [
+        "(u sin θ) / g",
+        "(2 u cos θ) / g",
+        "(u cos θ) / g",
+        "(2 u sin θ) / g"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The time of flight is calculated using the vertical motion equation, yielding T = (2 u sin θ) / g.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.5237,
+      "question": "The maximum height of a projectile is given by which expression?",
+      "options": [
+        "(u² cos² θ) / 2g",
+        "(u² sin² θ) / 2g",
+        "(u² sin 2θ) / g",
+        "(u² sin θ) / g"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Using the vertical velocity equation at the highest point where v_y = 0 gives H = (u² sin² θ) / 2g.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.9656,
+      "question": "The horizontal range of a projectile is given by which expression?",
+      "options": [
+        "(u² sin² θ) / 2g",
+        "(2 u² sin θ) / g",
+        "(u² sin 2θ) / g",
+        "(u² cos 2θ) / g"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The horizontal range is the product of constant horizontal velocity and time of flight, which simplifies to R = (u² sin 2θ) / g.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.4958,
+      "question": "A projectile achieves its maximum horizontal range at which projection angle?",
+      "options": [
+        "45°",
+        "30°",
+        "60°",
+        "90°"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The sine function reaches its maximum value of 1 at 90°, so sin 2θ = 1 when θ is 45°.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.4504,
+      "question": "The maximum horizontal range of a projectile is given by which expression?",
+      "options": [
+        "u² / 2g",
+        "2u² / g",
+        "u² sin θ / g",
+        "u² / g"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Substituting θ = 45° into the range formula gives the maximum range R_max = u² / g.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.0144,
+      "question": "For a projectile landing at the same level, how does the time of ascent compare to the time of descent?",
+      "options": [
+        "It is double",
+        "They are equal",
+        "It is half",
+        "It is zero"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Due to the symmetry of the parabolic path, the time taken to reach the maximum height equals the time taken to fall back down.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.7327,
+      "question": "The path of a projectile is a parabola because the horizontal motion is uniform and the vertical motion is which type?",
+      "options": [
+        "Uniformly decelerated",
+        "Constant velocity",
+        "Uniformly accelerated",
+        "Zero"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A parabolic path results from combining constant horizontal velocity with constant vertical acceleration due to gravity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.8987,
+      "question": "A football kicked across a field is an example of which type of motion?",
+      "options": [
+        "Projectile motion",
+        "Circular motion",
+        "Rotational motion",
+        "Linear motion"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A kicked football moves through the air under the influence of gravity alone, making it a projectile.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458692.1104,
+      "question": "Which application is directly related to the study of projectile motion?",
+      "options": [
+        "Simple harmonic motion",
+        "Fluid dynamics",
+        "Optics",
+        "Missile trajectory analysis"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Understanding projectile motion is essential for calculating and analyzing the trajectories of missiles and other launched objects.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.9084,
+      "question": "Which term describes motion along a circular path at a constant speed?",
+      "options": [
+        "Projectile motion",
+        "Uniform circular motion",
+        "Linear motion",
+        "Oscillatory motion"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Uniform circular motion occurs when an object travels around a circular path at a constant speed.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.576,
+      "question": "Which type of acceleration is directed toward the center of a circular path?",
+      "options": [
+        "Tangential acceleration",
+        "Gravitational acceleration",
+        "Centripetal acceleration",
+        "Angular acceleration"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Centripetal acceleration is the acceleration directed toward the center that keeps an object in circular motion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.26,
+      "question": "The centripetal acceleration of an object is given by which expression?",
+      "options": [
+        "v² / r",
+        "m v² / r",
+        "ω r",
+        "v r"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The magnitude of centripetal acceleration is the square of the linear speed divided by the radius of the circular path.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.959,
+      "question": "The centripetal force on an object is given by which expression?",
+      "options": [
+        "m v r",
+        "m ω r",
+        "m v² / r²",
+        "m v² / r"
+      ],
+      "correctAnswer": 3,
+      "explanation": "According to Newton's second law, the centripetal force is the mass times the centripetal acceleration, F_c = m v² / r.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.0361,
+      "question": "A stone whirled at the end of a string is an example of which type of motion?",
+      "options": [
+        "Projectile motion",
+        "Uniform circular motion",
+        "Linear motion",
+        "Oscillatory motion"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The stone moves in a circular path at a constant speed, which is uniform circular motion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.358,
+      "question": "Which force is the outward pull exerted by a stone on a string a reaction to?",
+      "options": [
+        "Tension force",
+        "Gravitational force",
+        "Centripetal force",
+        "Frictional force"
+      ],
+      "correctAnswer": 2,
+      "explanation": "According to Newton's third law, the outward pull on the string is the reaction to the inward centripetal force exerted by the string.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.5713,
+      "question": "Which type of force is experienced as an outward push in a rotating frame of reference?",
+      "options": [
+        "Centrifugal force",
+        "Centripetal force",
+        "Tension force",
+        "Gravitational force"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Centrifugal force is an apparent or fictitious outward force experienced in a non-inertial, rotating reference frame.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.1,
+      "question": "A fictitious force that arises due to the acceleration of a rotating frame is called which term?",
+      "options": [
+        "Centripetal force",
+        "Tension force",
+        "Gravitational force",
+        "Centrifugal force"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Centrifugal force is a fictitious force that helps explain the outward sensation in a rotating frame of reference.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.16,
+      "question": "Angular speed is defined as the rate of change of which quantity?",
+      "options": [
+        "Linear velocity",
+        "Angular displacement",
+        "Linear displacement",
+        "Centripetal force"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Angular speed is defined as the angle swept through by the radius per unit time.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.7512,
+      "question": "The angular speed of an object is given by which expression?",
+      "options": [
+        "r / t",
+        "v / t",
+        "θ / t",
+        "s / t"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The angular speed ω is the ratio of angular displacement θ to the time taken t.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.5503,
+      "question": "The relationship between linear velocity and angular velocity is given by which expression?",
+      "options": [
+        "v = ωr",
+        "v = ω / r",
+        "v = r / ω",
+        "v = ωr²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Linear velocity is the product of the angular velocity and the radius of the circular path.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.854,
+      "question": "The SI unit of angular speed is which unit?",
+      "options": [
+        "m/s",
+        "m/s²",
+        "rad",
+        "rad/s"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Angular speed is measured in radians per second, which is the standard SI unit.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.6885,
+      "question": "The relationship between arc length and angular displacement is given by which expression?",
+      "options": [
+        "s = r / θ",
+        "s = rθ",
+        "s = θ / r",
+        "s = r²θ"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The arc length s of a circular sector is equal to the radius r multiplied by the angular displacement θ in radians.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.621,
+      "question": "Angular speed can also be expressed in terms of the period T as which expression?",
+      "options": [
+        "T / 2π",
+        "2πT",
+        "2π / T",
+        "π / T"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Since one revolution is 2π radians and takes time T, the angular speed is 2π divided by T.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.7397,
+      "question": "Which term describes the time taken for one complete revolution?",
+      "options": [
+        "Period",
+        "Frequency",
+        "Angular speed",
+        "Angular displacement"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The period is defined as the time it takes for an object to complete one full cycle of motion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.8384,
+      "question": "Tangential acceleration is caused by a change in the magnitude of which quantity?",
+      "options": [
+        "Angular displacement",
+        "Velocity",
+        "Mass",
+        "Radius"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Tangential acceleration occurs when the speed or magnitude of the velocity changes along the circular path.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.5625,
+      "question": "The tangential acceleration of an object is given by which expression?",
+      "options": [
+        "v² / r",
+        "ω²r",
+        "rα",
+        "v / r"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Tangential acceleration is the product of the radius and the angular acceleration, a_t = rα.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.6042,
+      "question": "Radial acceleration is caused by a continuous change in the direction of which quantity?",
+      "options": [
+        "Position",
+        "Mass",
+        "Radius",
+        "Velocity"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Radial or centripetal acceleration arises from the constant change in the direction of the velocity vector.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.7942,
+      "question": "The radial acceleration of an object can be expressed as which expression?",
+      "options": [
+        "ω²r",
+        "rα",
+        "v / r",
+        "α / r"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The radial acceleration can be written in terms of angular velocity as a_r = ω²r.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.742,
+      "question": "The resultant acceleration of an object in circular motion is given by which expression?",
+      "options": [
+        "a_t + a_r",
+        "√(a_t² + a_r²)",
+        "a_t - a_r",
+        "√(a_t - a_r)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Since tangential and radial accelerations are perpendicular, the resultant is found using the Pythagorean theorem.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.0876,
+      "question": "In non-uniform circular motion, which two types of acceleration exist simultaneously?",
+      "options": [
+        "Linear and angular",
+        "Gravitational and frictional",
+        "Tangential and radial",
+        "Centrifugal and centripetal"
+      ],
+      "correctAnswer": 2,
+      "explanation": "When speed changes along a circular path, both the magnitude and direction of velocity change, producing tangential and radial accelerations.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.634,
+      "question": "Tangential acceleration is mathematically defined as the derivative of which quantity?",
+      "options": [
+        "Angular displacement",
+        "Radius",
+        "Angle",
+        "Velocity"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Tangential acceleration is the rate of change of linear velocity with respect to time.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.7373,
+      "question": "Which term describes motion along a circular path where the speed changes with time?",
+      "options": [
+        "Non-uniform circular motion",
+        "Uniform circular motion",
+        "Linear motion",
+        "Projectile motion"
+      ],
+      "correctAnswer": 0,
+      "explanation": "When an object moves along a circular path with a changing speed, the motion is non-uniform.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.6758,
+      "question": "In non-uniform circular motion, the total acceleration is given by which expression?",
+      "options": [
+        "rα + ω²r",
+        "√((rα)² + (ω²r)²)",
+        "rα - ω²r",
+        "√(v² + r²)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The total acceleration combines the tangential and radial components using the Pythagorean theorem.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.292,
+      "question": "A wheel spinning and speeding up exhibits which type of motion?",
+      "options": [
+        "Uniform circular motion",
+        "Projectile motion",
+        "Non-uniform circular motion",
+        "Linear motion"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The wheel experiences angular acceleration as it speeds up, meaning its tangential acceleration is non-zero.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.707,
+      "question": "A car rounding a curve and accelerating exhibits which type of motion?",
+      "options": [
+        "Uniform circular motion",
+        "Linear motion",
+        "Projectile motion",
+        "Non-uniform circular motion"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The car's changing speed along the curved path means it has both radial and tangential acceleration.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.9946,
+      "question": "A projectile is fired at 100 m/s at 30° to the horizontal. Calculate its time of flight. (Take g = 10 m/s²)",
+      "options": [
+        "10 s",
+        "5 s",
+        "20 s",
+        "15 s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "T = (2 u sin θ) / g = (2 × 100 × sin 30°) / 10 = (200 × 0.5) / 10 = 10 s.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.3948,
+      "question": "A projectile is fired at 100 m/s at 30° to the horizontal. Calculate its maximum height. (Take g = 10 m/s²)",
+      "options": [
+        "100 m",
+        "125 m",
+        "250 m",
+        "150 m"
+      ],
+      "correctAnswer": 1,
+      "explanation": "H = (u² sin² θ) / 2g = (100² × sin² 30°) / (2 × 10) = (10000 × 0.25) / 20 = 125 m.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.8352,
+      "question": "A projectile is fired at 100 m/s at 30° to the horizontal. Calculate its horizontal range. (Take g = 10 m/s²)",
+      "options": [
+        "750 m",
+        "1000 m",
+        "866 m",
+        "500 m"
+      ],
+      "correctAnswer": 2,
+      "explanation": "R = (u² sin 2θ) / g = (100² × sin 60°) / 10 = (10000 × 0.866) / 10 = 866 m.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796148458693.8137,
+      "question": "An object moves in a circle of radius 8 m with a uniform speed of 32 m/s. Calculate its centripetal force if its mass is 4 kg.",
+      "options": [
+        "400 N",
+        "256 N",
+        "640 N",
+        "512 N"
+      ],
+      "correctAnswer": 3,
+      "explanation": "F_c = m v² / r = (4 × 32²) / 8 = (4 × 1024) / 8 = 4096 / 8 = 512 N.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
