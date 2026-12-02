@@ -3,16 +3,718 @@
   "title": "CHM 101 ( UNIZIK ) : GRAVIMETRIC LAWS",
   "subject": "CHM 101",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 24,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 24
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796232530842.756,
+      "question": "Gravimetry is an analytical method that involves which type of measurement?",
+      "options": [
+        "Volume",
+        "Weight",
+        "Temperature",
+        "Pressure"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Gravimetric laws involve weight measurement as a way of determining the constituents of any substance.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.826,
+      "question": "Which of the following is one of the two basic gravimetric laws?",
+      "options": [
+        "Law of multiple proportion",
+        "Law of conservation of mass",
+        "Law of chemical combination",
+        "Law of gaseous volumes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The two basic gravimetric laws generally applied are the law of conservation of mass and the law of definite proportion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.7937,
+      "question": "The basic gravimetric laws are applied during which type of techniques?",
+      "options": [
+        "Volumetric",
+        "Colorimetric",
+        "Gravimetric",
+        "Spectroscopic"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The law of conservation of mass and the law of definite proportion are generally applied during gravimetric techniques.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.2842,
+      "question": "The laws of chemical reaction enable scientists to interpret chemical reactions well and formed the basis of which theory?",
+      "options": [
+        "Kinetic Theory",
+        "Atomic Theory",
+        "Quantum Theory",
+        "Molecular Theory"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Laws of chemical reaction formed the basis of the Dalton Atomic Theory.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.658,
+      "question": "Which of the following is a law of chemical combination?",
+      "options": [
+        "Law of volume",
+        "Law of mass",
+        "Law of multiple proportion",
+        "Law of energy"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The laws of chemical combination include the law of conservation of mass, law of constant composition, and law of multiple proportion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.7856,
+      "question": "Lavoisier's experiment on combustion showed that the total mass of reactants equals the total mass of products when the reaction is carried out in which system?",
+      "options": [
+        "Open system",
+        "Enclosed system",
+        "Vacuum system",
+        "Isolated system"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Lavoisier pointed out that in an enclosed system, the total mass of reactants equals the total mass of products.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.2734,
+      "question": "The law of conservation of mass states that matter can be neither created nor destroyed but can be transformed in which manner?",
+      "options": [
+        "Into energy",
+        "Into gas",
+        "From one form to another",
+        "Into heat"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The law states matter cannot be created nor destroyed but can be transformed from one form to another.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.2827,
+      "question": "In the reaction H₂ + Cl₂ → 2HCl, the total mass of the reactants is which value?",
+      "options": [
+        "71 g",
+        "73 g",
+        "2 g",
+        "36.5 g"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Adding the masses of the reactants (2 g of H₂ + 71 g of Cl₂) gives a total of 73 g, which equals the mass of the products.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.4226,
+      "question": "The law of conservation of mass is useful in balancing chemical equations and finding which property of the molecules?",
+      "options": [
+        "Number of moles",
+        "Volume",
+        "Density",
+        "Temperature"
+      ],
+      "correctAnswer": 0,
+      "explanation": "This law is useful in balancing chemical equations and hence finding the number of moles and mass of the reactant molecules.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.7178,
+      "question": "When 2 g of hydrogen reacts with 71 g of chlorine, the total mass of the product remains the same as the total mass of which items?",
+      "options": [
+        "The catalyst",
+        "The reactants",
+        "The container",
+        "The products"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The total mass on the reactant side remains the same as the total mass of the product.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.3223,
+      "question": "The law of constant composition is also known as which law?",
+      "options": [
+        "Law of conservation",
+        "Law of definite proportion",
+        "Law of multiple proportion",
+        "Law of chemical combination"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The law of constant composition is also referred to as the law of definite proportion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.0874,
+      "question": "The law of constant composition states that all pure samples of a chemical compound contain elements combined in what manner?",
+      "options": [
+        "Random proportion by mass",
+        "Same proportion by mass",
+        "Variable proportion by volume",
+        "Equal moles"
+      ],
+      "correctAnswer": 1,
+      "explanation": "All pure samples of a particular compound contain similar elements combined in the same proportion by mass.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.8801,
+      "question": "A pure substance such as water will always have the same ratio of hydrogen to oxygen irrespective of which factor?",
+      "options": [
+        "Temperature",
+        "Method of preparation",
+        "Pressure",
+        "Volume"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The law implies that a pure substance like water will always have the same ratio of elements irrespective of its method of preparation or source.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.2188,
+      "question": "Which scientists' work prompted other scientists to investigate the quantitative aspect of chemical reactions?",
+      "options": [
+        "Dalton",
+        "Lavoisier",
+        "Proust",
+        "Einstein"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The work of Lavoisier prompted many scientists to investigate the quantitative aspects of chemical reactions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.481,
+      "question": "In some chemical reactions, energy absorbed or evolved leads to which phenomenon?",
+      "options": [
+        "Mass destruction",
+        "Volume expansion",
+        "Temperature drop",
+        "Phase change"
+      ],
+      "correctAnswer": 0,
+      "explanation": "When energy is absorbed or evolved, it will lead to mass destruction or creation, showing the inexactness of the law of conservation of mass.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.9585,
+      "question": "The mass that is created or destroyed during energy evolution or absorption is calculated using which equation?",
+      "options": [
+        "F = ma",
+        "E = hf",
+        "E = Δmc²",
+        "P = mv"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The mass created or destroyed is calculated using Einstein's relativity equation, E = Δmc².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.597,
+      "question": "In the equation E = Δmc², the symbol c represents which quantity?",
+      "options": [
+        "Specific heat",
+        "Speed of light",
+        "Concentration",
+        "Speed of sound"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In the equation E = Δmc², c represents the velocity of electromagnetic radiation (speed of light).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.469,
+      "question": "The law of conservation of mass has been invalidated by metals with variable oxidation states such as which pair?",
+      "options": [
+        "NaCl and KCl",
+        "Cu₂O and CuO",
+        "CaO and MgO",
+        "H₂O and CO₂"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Metals with variable oxidation states like Cu₂O and CuO, as well as others such as FeS and Fe₂O₃, invalidate the law.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.691,
+      "question": "The implication of the law of definite proportion is that if one of the constituents is given as mass, the other constituents can be derived in what way?",
+      "options": [
+        "By subtraction",
+        "From their unit factors",
+        "Through division",
+        "By addition"
+      ],
+      "correctAnswer": 1,
+      "explanation": "If one constituent is given as mass or percentage, the other constituents can be derived from their mass ratio or unit factors.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.3105,
+      "question": "In any sample of CO₂, the ratio of carbon to oxygen in percentage is given by which expression?",
+      "options": [
+        "27.3 / 72.7",
+        "72.7 / 27.3",
+        "12 / 32",
+        "32 / 44"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The percentage composition of CO₂ is 27.3% carbon and 72.7% oxygen, making the ratio 27.3 / 72.7.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.5564,
+      "question": "If a sample of carbon dioxide contains 26.0 g of carbon, the mass of oxygen in the sample is which value?",
+      "options": [
+        "32.00 g",
+        "44.00 g",
+        "69.33 g",
+        "95.33 g"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Mass of oxygen = mass of carbon × unit factor (O/C) = 26.0 g × (32/12) = 69.33 g.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.2942,
+      "question": "The law of multiple proportions states that the masses of one element that combine with a fixed mass of the other are in a ratio of which type?",
+      "options": [
+        "Decimal numbers",
+        "Small whole numbers",
+        "Large integers",
+        "Fractions"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The masses combine in a small whole number ratio, according to the law of multiple proportions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.8018,
+      "question": "Which of the following pairs of compounds are examples used to illustrate the law of multiple proportion?",
+      "options": [
+        "CO₂ and CO",
+        "H₂O and H₂O₂",
+        "NaCl and KCl",
+        "CH₄ and C₂H₆"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The text lists CO₂ and CO, as well as SO₂ and SO₃, as examples of compounds containing the same elements in different proportions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.1672,
+      "question": "For the compound SO₂, the ratio of oxygen to sulfur by mass is approximately which value?",
+      "options": [
+        "0.500",
+        "0.996",
+        "1.490",
+        "2.000"
+      ],
+      "correctAnswer": 1,
+      "explanation": "For SO₂, the percentage of oxygen is 49.9% and sulfur is 50.1%, giving a ratio (O/S) of 0.996.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.3691,
+      "question": "The term stoichiometry is derived from which Greek words?",
+      "options": [
+        "Stoichion and metron",
+        "Stoma and metron",
+        "Stoichion and logos",
+        "Statos and metron"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Stoichiometry is derived from the Greek words \"stoichion\" (first principle or element) and \"matron\" (measure).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.7334,
+      "question": "Composition stoichiometry deals with mass relationships among elements that make up which entities?",
+      "options": [
+        "Molecules",
+        "Atoms",
+        "Compounds",
+        "Mixtures"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Composition stoichiometry deals with mass relationships among elements that make up compounds.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.8066,
+      "question": "Atomic weight of elements refers to the relative atomic mass of those elements based on which standard atom?",
+      "options": [
+        "Hydrogen-1",
+        "Oxygen-16",
+        "Carbon-12",
+        "Nitrogen-14"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Atomic weight is a relative scale that compares the average mass of an element to a standard atom, the carbon-12 isotope.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.4878,
+      "question": "The atomic mass unit (amu) is defined as what fraction of the mass of a carbon-12 isotope?",
+      "options": [
+        "1/10",
+        "1/12",
+        "1/14",
+        "1/16"
+      ],
+      "correctAnswer": 1,
+      "explanation": "One atomic mass unit (amu) is defined as 1/12 of the mass of an atom of the carbon-12 isotope.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.7212,
+      "question": "The atomic weight of an element is determined by the average mass of its atoms in amu, considering which factor?",
+      "options": [
+        "Valency",
+        "Natural abundance",
+        "Density",
+        "Reactivity"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The atomic weight of an element refers to the average mass of its naturally occurring isotopes, considering their percentage abundance.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.223,
+      "question": "Silicon has three isotopes with different natural abundances. Which isotope of silicon has the highest percentage abundance?",
+      "options": [
+        "²⁸Si",
+        "²⁹Si",
+        "³⁰Si",
+        "³¹Si"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The text states that ²⁸Si has a percentage abundance of 92.21%, the highest among the three isotopes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.5469,
+      "question": "Using the isotopic data provided for silicon, its average atomic weight is calculated as which value?",
+      "options": [
+        "27.98 amu",
+        "28.09 amu",
+        "28.98 amu",
+        "29.97 amu"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The weighted average is (0.9221 × 27.97693) + (0.047 × 28.97649) + (0.0309 × 29.97376) = 28.09 amu.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.181,
+      "question": "The number of atoms or molecules in one mole of a substance is known by which term?",
+      "options": [
+        "Planck's constant",
+        "Avogadro's number",
+        "Faraday's constant",
+        "Gas constant"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The mole contains an amount of particles called Avogadro's number (N_A).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.8284,
+      "question": "What is the approximate value of Avogadro's number?",
+      "options": [
+        "6.022 × 10²³",
+        "3.00 × 10⁸",
+        "1.60 × 10⁻¹⁹",
+        "6.626 × 10⁻³⁴"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Avogadro's number is approximately 6.022 × 10²³ atoms/mole.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.8325,
+      "question": "The mole is defined as the amount of a substance that contains as many elemental entities as there are in 12 g of which isotope?",
+      "options": [
+        "Carbon-14",
+        "Carbon-12",
+        "Oxygen-16",
+        "Hydrogen-1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The mole is defined as the amount of substance containing as many entities as there are in 12g (or 0.012kg) of the carbon-12 isotope.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.0579,
+      "question": "Formula weight is the sum of the atomic masses of the elements in the formula, each taken the number of times it occurs. This is used to describe mass of which substances?",
+      "options": [
+        "Ionic substances",
+        "Gases",
+        "Liquids",
+        "Covalent molecules"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Formula mass is used to describe the mass of ionic substances, which exist as a combination of ions rather than discrete molecules.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.1904,
+      "question": "What is the formula weight of NaOH?",
+      "options": [
+        "40 g",
+        "58.5 g",
+        "60 g",
+        "23 g"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Formula weight of NaOH = 23 + 16 + 1 = 40 g.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.952,
+      "question": "Molecular weight refers to the sum of atomic masses for which type of substances?",
+      "options": [
+        "Ionic salts",
+        "Metals",
+        "Discrete molecules",
+        "Network solids"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Molecular weight/mass refers to molecular substances that exist as discrete molecules, such as methane or oxygen.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.0693,
+      "question": "The molecular mass of Oxalic acid (COOH)₂ is calculated as which value?",
+      "options": [
+        "45 g",
+        "90 g",
+        "60 g",
+        "120 g"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Molecular mass = (12 × 1) + (16 × 2 × 2) + (1 × 2) = 12 + 64 + 2 = 90 g.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.685,
+      "question": "The molecular formula of a compound gives a lot of information to the chemist, including which fundamental value?",
+      "options": [
+        "Boiling point",
+        "Empirical mass",
+        "Molecular mass",
+        "Oxidation state"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The molecular formula provides information about the molecular mass and the mass percentage of each element in the compound.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.1902,
+      "question": "Methane has the molecular formula CH₄. What is the percentage of carbon by mass in methane?",
+      "options": [
+        "25%",
+        "75%",
+        "50%",
+        "80%"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Total mass = 16g/mole. % carbon = (12 / 16) × 100 = 75%.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.5725,
+      "question": "Aspirin has the molecular formula C₉H₈O₄. What is the ratio of C:H:O in aspirin?",
+      "options": [
+        "9:8:4",
+        "9:4:8",
+        "8:9:4",
+        "4:8:9"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The molecular formula C₉H₈O₄ indicates that the ratio of C:H:O is 9:8:4.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.2808,
+      "question": "If a sample of starch (C₆H₁₂O₅) contains 12.65 g of carbon, what is the mass of hydrogen in the sample?",
+      "options": [
+        "12.65 g",
+        "25.3 g",
+        "10.54 g",
+        "6.32 g"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Mass of Hydrogen = mass of Carbon × unit factor (H/C) = 12.65 g × (12/6) = 25.3 g.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.9731,
+      "question": "The empirical formula of a compound represents the ratio of different atoms that make up the compound in which form?",
+      "options": [
+        "Percentage",
+        "Simplest formula",
+        "Molecular mass",
+        "Actual number"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The empirical formula is the simplest formula representing the molar ratio of different atoms making up the compound.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.0762,
+      "question": "A hydrocarbon with the empirical formula (CH₃)ₙ has a molecular mass of 58 g. What is the molecular formula of the compound?",
+      "options": [
+        "C₄H₁₂",
+        "C₂H₆",
+        "C₃H₉",
+        "CH₃"
+      ],
+      "correctAnswer": 0,
+      "explanation": "(CH₃)ₙ = 58 g, so (12 + 3)n = 58, which gives 15n = 58 and n ≈ 4, making the formula C₄H₁₂.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.1929,
+      "question": "The simplest formula of a hydrocarbon is CH₃. The actual compound can only be determined if which value is known?",
+      "options": [
+        "Molecular mass",
+        "Empirical mass",
+        "Density",
+        "Volume"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The actual compound represented by a general formula can only be determined if the molecular mass is known.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.7188,
+      "question": "From elemental analysis, the masses of Carbon, Hydrogen, and Oxygen are determined using which process?",
+      "options": [
+        "Combustion",
+        "Filtration",
+        "Distillation",
+        "Sublimation"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The masses of C, H, and O are determined by burning the sample in a furnace, a process known as combustion analysis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.443,
+      "question": "During combustion analysis, the organic sample is burned in a stream of which gas?",
+      "options": [
+        "Nitrogen",
+        "Hydrogen",
+        "Oxygen",
+        "Carbon dioxide"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The sample is burned in a furnace in a stream of oxygen to convert all carbon to carbon dioxide and all hydrogen to water.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.3936,
+      "question": "In a combustion analysis, the mass of carbon in the sample is obtained from the mass of which product?",
+      "options": [
+        "H₂O",
+        "CO₂",
+        "O₂",
+        "CO"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The increase in mass of the CO₂ absorber is used to determine the mass of carbon in the original sample.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.1572,
+      "question": "If combustion analysis produces 240.0 g of CO₂, what is the mass of carbon in the original sample?",
+      "options": [
+        "65.45 g",
+        "12.00 g",
+        "44.00 g",
+        "28.33 g"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Mass of carbon = (240 g CO₂ / 44 g/mol) × 12 g/mol = 65.45 g.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232530842.9175,
+      "question": "To find the empirical formula from combustion data, the masses of the elements are converted to moles and then divided by which value?",
+      "options": [
+        "The largest mole value",
+        "The smallest mole value",
+        "The total mass",
+        "Avogadro's number"
+      ],
+      "correctAnswer": 1,
+      "explanation": "To get the simplest formula, the masses are converted to moles and each mole value is divided by the smallest mole value obtained.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
