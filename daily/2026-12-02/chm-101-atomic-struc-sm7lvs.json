@@ -3,16 +3,718 @@
   "title": "CHM 101 : ATOMIC STRUCTURE",
   "subject": "CHM 101",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 24,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 24
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796232690383.2505,
+      "question": "Chemistry involves the study of the compositions, structure, and properties of which entity?",
+      "options": [
+        "Energy",
+        "Matter",
+        "Radiation",
+        "Gravity"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Chemistry deals with the study of matter, including its composition, structure, and properties.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.7686,
+      "question": "Matter exists mainly in how many states?",
+      "options": [
+        "Two",
+        "Four",
+        "Three",
+        "Five"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Matter mainly exists in three states, namely solid, liquid, and gases.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.7043,
+      "question": "Matter is composed of discrete particles called which of the following?",
+      "options": [
+        "Ions",
+        "Molecules",
+        "Atoms",
+        "Electrons"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Matter is composed of discrete particles called atoms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.7205,
+      "question": "In the composition of matter, a pure substance can be further divided into which two categories?",
+      "options": [
+        "Mixtures and compounds",
+        "Elements and compounds",
+        "Homogeneous and heterogeneous",
+        "Metals and non-metals"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Pure substances are divided into elements and compounds, while mixtures are divided into homogeneous and heterogeneous.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.2986,
+      "question": "An element is a pure homogeneous substance made up of only one type of which particle?",
+      "options": [
+        "Molecule",
+        "Atom",
+        "Ion",
+        "Electron"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An element is defined as a pure homogeneous substance made up of only one type of atom.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.0042,
+      "question": "Based on physical and chemical properties, elements are classified into metals, non-metals, and which other category?",
+      "options": [
+        "Gases",
+        "Solids",
+        "Metalloids",
+        "Liquids"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Elements are classified as metals, non-metals, or metalloids based on their properties.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.7578,
+      "question": "The names of various chemical elements come from many sources, including properties, colors, and which other source?",
+      "options": [
+        "Mythology",
+        "Geography",
+        "Mathematics",
+        "Astronomy"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Element names are derived from various sources including mythological concepts, properties, and places.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.736,
+      "question": "The honour of discovering an element has often been incorrectly attributed to the person who discovered which of the following?",
+      "options": [
+        "The electron",
+        "The pure metal",
+        "The original mineral",
+        "The chemical formula"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Honour is often given to the person who discovered the original mineral itself, even if the ore was impure.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.1018,
+      "question": "The basic structural unit of an element that retains its chemical properties is known as which of the following?",
+      "options": [
+        "Molecule",
+        "Compound",
+        "Atom",
+        "Ion"
+      ],
+      "correctAnswer": 2,
+      "explanation": "An atom is the smallest unit of an element that retains the chemical properties of that element.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.1467,
+      "question": "Atoms consist of three fundamental particles: protons, neutrons, and which other particle?",
+      "options": [
+        "Gluons",
+        "Electrons",
+        "Quarks",
+        "Neutrinos"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The three fundamental particles considered are protons, neutrons, and electrons.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.1562,
+      "question": "The chemical properties of a particular element are determined by the number of protons, neutrons, and which other particles?",
+      "options": [
+        "Electrons",
+        "Gluons",
+        "Quarks",
+        "Neutrinos"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The number of protons, neutrons, and electrons in any given atom determines its chemical properties.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.4763,
+      "question": "An atom is made up of two distinct regions, which are the nucleus and which other area?",
+      "options": [
+        "The orbital",
+        "The electron cloud",
+        "The surrounding region",
+        "The shell"
+      ],
+      "correctAnswer": 2,
+      "explanation": "An atom consists of the nucleus and the region surrounding the nucleus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.35,
+      "question": "The nucleus of an atom is made up of positively charged protons and which other uncharged particles?",
+      "options": [
+        "Electrons",
+        "Neutrons",
+        "Quarks",
+        "Gluons"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The nucleus is made up of positively charged protons and uncharged neutrons.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.959,
+      "question": "One atomic mass unit (amu) is equivalent to which value?",
+      "options": [
+        "1.67 × 10⁻²⁴ g",
+        "1.67 × 10⁻²⁷ g",
+        "9.11 × 10⁻²⁸ g",
+        "6.02 × 10⁻²³ g"
+      ],
+      "correctAnswer": 0,
+      "explanation": "One atomic mass unit (amu) is equivalent to 1.67 × 10⁻²⁴ grams.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.8496,
+      "question": "The atomic number (Z) of an atom is equal to the number of which particles in the atom?",
+      "options": [
+        "Neutrons",
+        "Protons",
+        "Electrons",
+        "Nucleons"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The atomic number (Z) is equal to the number of protons in the atom.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.2146,
+      "question": "The mass number (A) of an atom is the sum of which two particles?",
+      "options": [
+        "Protons and electrons",
+        "Neutrons and electrons",
+        "Protons and neutrons",
+        "Nucleons and electrons"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The mass number is the sum of protons and neutrons (nucleons) in an atom.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.8638,
+      "question": "An atom is said to be electrically neutral when the number of protons is equal to the number of which particles?",
+      "options": [
+        "Neutrons",
+        "Electrons",
+        "Nucleons",
+        "Isotopes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An atom is electrically neutral when its number of protons equals its number of electrons.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.9824,
+      "question": "A compound is formed by the chemical combination of two or more elements in which manner?",
+      "options": [
+        "Variable proportion by mass",
+        "Fixed proportion by mass",
+        "Random proportion by volume",
+        "Equal moles"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A compound is formed by the chemical combination of two or more elements in a fixed proportion by mass.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.8071,
+      "question": "The smallest unit of a compound that can possess all the chemical properties of the compound is known as which of the following?",
+      "options": [
+        "Atom",
+        "Ion",
+        "Element",
+        "Molecule"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A molecule is the smallest unit of a compound that can possess all its chemical properties.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.9229,
+      "question": "Isotopes of an element have the same atomic number but a different number of which particle?",
+      "options": [
+        "Protons",
+        "Electrons",
+        "Neutrons",
+        "Nucleons"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Isotopes have the same atomic number (protons) but different numbers of neutrons.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.885,
+      "question": "The discovery of isotopes was first made by which scientist in 1913?",
+      "options": [
+        "J. J. Thomson",
+        "Ernest Rutherford",
+        "Neils Bohr",
+        "James Chadwick"
+      ],
+      "correctAnswer": 0,
+      "explanation": "J. J. Thomson showed that the element neon consisted of a mixture of atoms of mass 20 and 22.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.4246,
+      "question": "The standard for the chemical atomic weight scale is based on which carbon isotope?",
+      "options": [
+        "Carbon-12",
+        "Carbon-13",
+        "Carbon-14",
+        "Carbon-11"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The atomic weight scale is based on the carbon-12 isotope having an exact mass of 12.000.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.4072,
+      "question": "Hydrogen exhibits three isotopes: protium, deuterium, and which third isotope?",
+      "options": [
+        "Tritium",
+        "Hydronium",
+        "Helium",
+        "Actinium"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The three isotopes of hydrogen are protium (¹H), deuterium (²H), and tritium (³H).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.4016,
+      "question": "Carbon is made up of 1.1% by mass of ¹³C and 98.9% by mass of ¹²C. What is the relative atomic mass of carbon?",
+      "options": [
+        "12.01",
+        "12.50",
+        "13.00",
+        "12.99"
+      ],
+      "correctAnswer": 0,
+      "explanation": "(1/100) (1.1 × 13 + 98.9 × 12) = (14.3 + 1186.8) / 100 = 1201.1 / 100 = 12.01.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.6533,
+      "question": "Chlorine consists of two isotopes with mass numbers 35 and 37 in the ratio 3:1 respectively. What is the relative atomic mass of chlorine?",
+      "options": [
+        "35.0",
+        "35.5",
+        "36.0",
+        "36.5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Isotope 35 contributes 35 × 3 = 105. Isotope 37 contributes 37 × 1 = 37. Total = 142. Weighted mean = 142 / 4 = 35.5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.6106,
+      "question": "Which of the following neutron-to-proton ratios characterizes a stable atom for light atoms?",
+      "options": [
+        "0.5",
+        "1.0",
+        "1.5",
+        "2.0"
+      ],
+      "correctAnswer": 1,
+      "explanation": "For light atoms, a neutron/proton ratio of 1 characterizes a stable atom.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.1165,
+      "question": "Nuclei with a large number of protons greater than which value are unstable?",
+      "options": [
+        "50",
+        "82",
+        "126",
+        "92"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Nuclei with a large number of protons greater than 82 are unstable.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.2278,
+      "question": "Isotopes containing protons or neutrons in which specific numbers are considered stable, known as magic numbers?",
+      "options": [
+        "2, 8, 20, 28, 50, 82, 126",
+        "2, 8, 18, 32, 50, 82, 126",
+        "1, 2, 3, 4, 5, 6, 7",
+        "10, 20, 30, 40, 50, 60, 70"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The text states isotopes with 2, 8, 20, 28, 50, 82, or 126 protons or neutrons are stable.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.227,
+      "question": "When a neutron turns into a proton, the nucleus emits which type of particle?",
+      "options": [
+        "Alpha particle",
+        "Beta particle",
+        "Gamma ray",
+        "Proton"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In beta decay, a neutron turns into a proton and an electron (beta particle) is emitted.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.925,
+      "question": "If an alpha particle is emitted, the mass number of the nucleus goes down by which value?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correctAnswer": 3,
+      "explanation": "An alpha particle consists of 2 protons and 2 neutrons, so the mass number decreases by 4.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.0212,
+      "question": "The mass spectrograph is an instrument used to identify isotopes based on which principle?",
+      "options": [
+        "Positively charged rays",
+        "Negatively charged rays",
+        "Neutral rays",
+        "X-rays"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The mass spectrograph is based on the principle of positive rays.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.7307,
+      "question": "In a mass spectrograph, which particles are deflected the most by the magnetic field?",
+      "options": [
+        "The heaviest particles",
+        "The neutral particles",
+        "The lightest particles",
+        "The positively charged particles"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The lightest particles are deflected most, while the heaviest are deflected least.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.296,
+      "question": "Gaseous diffusion separation of isotopes relies on which scientist's finding?",
+      "options": [
+        "Aston",
+        "Rutherford",
+        "Graham",
+        "Dalton"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Graham studied the rates of diffusion and found they are inversely proportional to the square roots of their densities.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.706,
+      "question": "In thermal diffusion, lighter molecules tend to diffuse toward which part of the tube?",
+      "options": [
+        "The colder parts",
+        "The hotter parts",
+        "The center",
+        "The walls"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Lighter molecules tend to diffuse to the hotter parts of the tube while heavier molecules remain in colder parts.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.3657,
+      "question": "Fractional distillation separates water containing D₂O and H₂O based on which difference?",
+      "options": [
+        "Density",
+        "Boiling point",
+        "Mass",
+        "Freezing point"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Fractional distillation depends on the difference in the boiling points of the components (H₂O boils at 100°C, D₂O at 101.4°C).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.0854,
+      "question": "In centrifugation, the heavier isotope is forced to settle where by the centrifugal force?",
+      "options": [
+        "At the top of the tube",
+        "In the center of the tube",
+        "At the edge of the tube",
+        "At the bottom of the tube"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The heavier isotope is forced to settle at the edge of the containing tube by centrifugal force.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.7734,
+      "question": "Ions are electrically charged particles that result from the loss or gain of which particle?",
+      "options": [
+        "Protons",
+        "Neutrons",
+        "Electrons",
+        "Nucleons"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Ions result from the gain or loss of one or more electrons by the parent atom.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.5105,
+      "question": "Positively charged ions which are formed by the loss of electrons are called which of the following?",
+      "options": [
+        "Anions",
+        "Cations",
+        "Isotopes",
+        "Isobars"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Cations are positively charged ions formed by the loss of electrons.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.7725,
+      "question": "The existence of two or more species with the same electron configuration is termed which of the following?",
+      "options": [
+        "Isotopic",
+        "Isobaric",
+        "Isoelectronic",
+        "Isotonic"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Species with the same number of electrons are termed isoelectronic.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.973,
+      "question": "Isotopes of different elements having the same nucleon number are known as which of the following?",
+      "options": [
+        "Isotones",
+        "Isobars",
+        "Isotopes",
+        "Isoelectronic"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Isobars are isotopes of different elements having the same nucleon number.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.4128,
+      "question": "Elements with the same number of neutrons but different nucleon numbers are called which of the following?",
+      "options": [
+        "Isotopes",
+        "Isobars",
+        "Isotones",
+        "Isoelectronic"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Isotones are elements with the same number of neutrons but different nucleon numbers.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.486,
+      "question": "Elements with atomic numbers 43 and 61 cannot be easily detected in nature and are known as which elements?",
+      "options": [
+        "Technetium and Promethium",
+        "Uranium and Plutonium",
+        "Radium and Radon",
+        "Francium and Astatine"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Technetium (43) and Promethium (61) are elements that cannot be easily detected in nature.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.8486,
+      "question": "Nuclei with even numbers of protons or neutrons are generally more stable than those with which property?",
+      "options": [
+        "Odd numbers",
+        "Large mass",
+        "Small mass",
+        "High charge"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Isotopes with even numbers of protons or neutrons are more stable than those with odd numbers.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.386,
+      "question": "Mass defect is the difference between which two values?",
+      "options": [
+        "Calculated mass and actual mass",
+        "Mass number and atomic number",
+        "Proton mass and neutron mass",
+        "Actual mass and electron mass"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Mass defect is the difference between the observed (actual mass) and the calculated mass of the nucleus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.0396,
+      "question": "The mass defect accounts for the conversion of matter to energy, expressed by which Einstein relationship?",
+      "options": [
+        "E = mc²",
+        "E = hf",
+        "F = ma",
+        "P = mv"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Inter-conversion of mass and energy is expressed by Einstein's equation E = Δmc².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.8533,
+      "question": "For an atom with mass number 20, the calculated mass is 20.1729 and the observed mass is 20.183. What is the mass defect?",
+      "options": [
+        "0.9899",
+        "0.0101",
+        "0.10",
+        "1.01"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Δm = calculated mass - actual mass = 20.1729 - 20.183 = -0.0101. The magnitude is 0.0101.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.0698,
+      "question": "Binding energy is the energy required to do which of the following?",
+      "options": [
+        "Split a nucleus",
+        "Ionize an atom",
+        "Excite an electron",
+        "Break a chemical bond"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Binding energy is the energy required to break or separate a nucleus into its constituent nucleons.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.1482,
+      "question": "The binding energy per nucleon is calculated by dividing the mass defect by which value?",
+      "options": [
+        "Atomic number",
+        "Number of protons",
+        "Mass number",
+        "Number of electrons"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Binding energy per nucleon is the energy equivalent of a mass defect divided by the number of nucleons (mass number).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.8552,
+      "question": "Packing fraction is the relative difference between the actual nuclear mass and which other mass?",
+      "options": [
+        "Rounded-off nuclear mass",
+        "Electron mass",
+        "Mass defect",
+        "Proton mass"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Packing fraction is defined as the relative difference between the actual nuclear mass and the rounded-off nuclear mass.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796232690383.1665,
+      "question": "The ability of protons to pack closely together in the nucleus is accounted for by additional factors, as like charges do which of the following?",
+      "options": [
+        "Attract",
+        "Repel",
+        "Neutralize",
+        "Form bonds"
+      ],
+      "correctAnswer": 1,
+      "explanation": "As like charges repel, additional factors such as packing fraction account for the ability of protons to pack closely in the nucleus.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
