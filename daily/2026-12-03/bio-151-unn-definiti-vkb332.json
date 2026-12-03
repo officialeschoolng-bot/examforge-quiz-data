@@ -3,16 +3,718 @@
   "title": "BIO 151 ( UNN ) : DEFINITION OF BIOLOGY",
   "subject": "BIO 151",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 24,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 24
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796318395536.2083,
+      "question": "The word biology is derived from which Greek root words?",
+      "options": [
+        "Bios and logos",
+        "Geo and metron",
+        "Cell and logy",
+        "Phyto and zoon"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Biology comes from the Greek words 'Bios' meaning 'life' and 'logos' meaning 'study'.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395537.2915,
+      "question": "In the context of biology, the Greek word 'Bios' translates to which term?",
+      "options": [
+        "Study",
+        "Life",
+        "Nature",
+        "Science"
+      ],
+      "correctAnswer": 1,
+      "explanation": "'Bios' translates to 'life'.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395537.7083,
+      "question": "Biology is defined as the scientific study of which entities?",
+      "options": [
+        "Non-living things",
+        "Rocks and soil",
+        "Living things",
+        "Chemical elements"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Biology is the scientific study of living things, including plants, animals, and microorganisms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395537.643,
+      "question": "The complex organization of living things begins with which basic unit?",
+      "options": [
+        "Tissue",
+        "Cell",
+        "Organ",
+        "Atom"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The complex organization begins with the cell, which is the basic unit of life.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.9978,
+      "question": "In multicellular organisms, similar cells combine to form which structure?",
+      "options": [
+        "Organs",
+        "Systems",
+        "Tissues",
+        "Molecules"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Similar cells combine to form a tissue.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.468,
+      "question": "All organisms of one type in a particular area form which level of organization?",
+      "options": [
+        "Community",
+        "Ecosystem",
+        "Population",
+        "Biosphere"
+      ],
+      "correctAnswer": 2,
+      "explanation": "All organisms of one type in a particular area form a population.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.0308,
+      "question": "A community interacting with its physical environment forms which ecological unit?",
+      "options": [
+        "Population",
+        "Ecosystem",
+        "Organ system",
+        "Tissue"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Different populations in a community interacting with their physical environment form an ecosystem.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.6309,
+      "question": "Living things acquire nutrients and energy to carry out their life activities through which two processes?",
+      "options": [
+        "Respiration and nutrition",
+        "Excretion and reproduction",
+        "Movement and adaptation",
+        "Transport and synthesis"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Living things acquire nutrients and energy through the processes of nutrition and respiration.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.5422,
+      "question": "Parent living organisms produce new offspring of their kind through which process?",
+      "options": [
+        "Excretion",
+        "Adaptation",
+        "Reproduction",
+        "Respiration"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Reproduction is the process where parent organisms produce new offspring to ensure continuity of life.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.2458,
+      "question": "The ability of plants to show growth movements towards or away from a stimulus is an example of which characteristic?",
+      "options": [
+        "Responses to stimuli",
+        "Morphological changes",
+        "Waste product removal",
+        "Continuous growth"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Living things respond to stimuli; plants show this through growth movements.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.042,
+      "question": "Changes in morphology and behavior to suit environmental conditions are known as which process?",
+      "options": [
+        "Excretion",
+        "Adaptation",
+        "Growth",
+        "Reproduction"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Adaptation allows living things to make changes to suit the conditions in their environment.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.3623,
+      "question": "The removal of waste products of metabolism from the body is called which process?",
+      "options": [
+        "Nutrition",
+        "Respiration",
+        "Excretion",
+        "Adaptation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Excretion is the process of removing metabolic waste products from the body.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.279,
+      "question": "Growth in living things is defined as an irreversible increase in which specific property?",
+      "options": [
+        "The total volume",
+        "The wet mass",
+        "The dry weight",
+        "The total height"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Growth is defined as an irreversible increase in the dry weight of an organism.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.6538,
+      "question": "Science helps us understand the natural world and is concerned with information gained by which two methods?",
+      "options": [
+        "Guessing and believing",
+        "Observation and testing",
+        "Feeling and intuiting",
+        "Reading and writing"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Scientific observations and conclusions are gained through observation and testing.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.558,
+      "question": "Scientific observations are objective rather than subjective, meaning they are not influenced by which factor?",
+      "options": [
+        "Data",
+        "Testing",
+        "Prejudice",
+        "Logic"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Scientific observations are objective, meaning they are not influenced by prejudice.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.132,
+      "question": "A tentative guess or suggestion put forward to explain a natural phenomenon is known as which term?",
+      "options": [
+        "Theory",
+        "Law",
+        "Hypothesis",
+        "Correlation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A hypothesis is a guess tentatively put forward to explain a natural phenomenon.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.525,
+      "question": "A hypothesis may become a theory when confirmatory evidence builds up and it is verified by whom?",
+      "options": [
+        "The general public",
+        "Various scientists",
+        "A single researcher",
+        "A local committee"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A hypothesis becomes a theory when it has been verified by different scientists and is reliable to a considerable extent.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.4648,
+      "question": "A theory that has been tested by almost all scientists and accepted universally for a long time becomes a what?",
+      "options": [
+        "Hypothesis",
+        "Law",
+        "Guess",
+        "Fact"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A theory universally confirmed and accepted for a reasonably long time becomes a law.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.709,
+      "question": "The accepted Mendel's laws of heredity serve as an example of which scientific concept?",
+      "options": [
+        "Hypothesis",
+        "Theory",
+        "Law",
+        "Data"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Mendel's laws of heredity are an example of a universally accepted scientific law.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.6716,
+      "question": "Which step immediately follows the formulation of a hypothesis in the scientific method diagram?",
+      "options": [
+        "The collection of all raw data",
+        "Universal confirmation by everyone",
+        "Observation and experimentation",
+        "The formulation of a final law"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Formulation of a hypothesis is followed by observation and experimentation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.9553,
+      "question": "In the scientific method, what is the final stage after universal confirmation and acceptance?",
+      "options": [
+        "Theory",
+        "Law",
+        "Hypothesis",
+        "New Data"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The final stage of the scientific method is universal confirmation and acceptance resulting in a law.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.9612,
+      "question": "Which term describes the systematic approach for collecting and analyzing information to understand the natural world?",
+      "options": [
+        "The scientific method",
+        "The biological approach",
+        "The observational study",
+        "The experimental design"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The scientific method is the systematic approach for collecting and analyzing information.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.83,
+      "question": "A hypothesis subjected to further observation and experimentation may become popular and widely accepted and ranked as a what?",
+      "options": [
+        "Theory",
+        "Law",
+        "Guess",
+        "Fact"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A verified hypothesis may become popular and widely accepted and ranked as a theory.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.2158,
+      "question": "According to the levels of organization, what forms when different populations interact with each other and their physical environment?",
+      "options": [
+        "Organ system",
+        "Ecosystem",
+        "Community",
+        "Biosphere"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The interaction of different populations with their physical environment forms an ecosystem.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.168,
+      "question": "Which of the following best describes an ecosystem?",
+      "options": [
+        "A single independent living organism",
+        "All organisms of one particular type",
+        "Communities plus their environment",
+        "A collective group of similar cells"
+      ],
+      "correctAnswer": 2,
+      "explanation": "An ecosystem is formed by different populations in a community interacting among themselves and with their physical environment.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.7673,
+      "question": "All the organisms of one type in a particular area form a:",
+      "options": [
+        "A biological community",
+        "A living ecosystem",
+        "A specific population",
+        "The whole biosphere"
+      ],
+      "correctAnswer": 2,
+      "explanation": "All organisms of one type in a particular area form a population.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.484,
+      "question": "Various populations of animals and plants in a forest make up a:",
+      "options": [
+        "Population",
+        "Ecosystem",
+        "Community",
+        "Biosphere"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A community is made up of populations of various animals and plants in a particular area.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.8445,
+      "question": "At which level of biological organization do similar cells combine?",
+      "options": [
+        "Tissue",
+        "Organ",
+        "System",
+        "Molecule"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Similar cells combine to form a tissue.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.211,
+      "question": "Organs working together form which higher level of organization?",
+      "options": [
+        "Tissues",
+        "Systems",
+        "Organisms",
+        "Communities"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Tissues make up organs, and organs work together to form systems.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.7068,
+      "question": "The scientific method begins with which element?",
+      "options": [
+        "Formulated hypothesis",
+        "Accumulated scientific data",
+        "Established scientific theory",
+        "Universal scientific law"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The scientific method begins with accumulated scientific data.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.8154,
+      "question": "Which of the following is NOT a characteristic of living things?",
+      "options": [
+        "Organization",
+        "Reproduction",
+        "Crystallization",
+        "Adaptation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Crystallization is not listed as a characteristic of living things.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.2424,
+      "question": "Living things respond to stimuli. In plants, this response is often shown through what?",
+      "options": [
+        "Movement of leaves",
+        "Growth movements",
+        "Vocal sounds",
+        "Rapid running"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Plants show responses to stimuli through growth movements towards or away from the stimulus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.103,
+      "question": "Scientific conclusions are subject to change because new studies might use what?",
+      "options": [
+        "New techniques",
+        "Old theories",
+        "Ancient books",
+        "Simple guesses"
+      ],
+      "correctAnswer": 0,
+      "explanation": "New studies which make use of new techniques might reveal that previous conclusions need to be modified.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.648,
+      "question": "The word biology is the scientific study of which subjects?",
+      "options": [
+        "Plants and animals",
+        "Living things",
+        "Non-living things",
+        "Microorganisms only"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Biology is the scientific study of living things.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.9521,
+      "question": "A cell is made up of molecules that contain atoms, which are the smallest units of matter that can enter into what?",
+      "options": [
+        "Chemical combinations",
+        "Physical changes",
+        "Nuclear fission",
+        "Biological growth"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Atoms are the smallest units of matter that can enter into chemical combinations.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.5833,
+      "question": "Which Greek word means 'study'?",
+      "options": [
+        "Bios",
+        "Logos",
+        "Zoon",
+        "Phyto"
+      ],
+      "correctAnswer": 1,
+      "explanation": "'Logos' means 'study'.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.14,
+      "question": "To ensure continuity of life, what process do living organisms carry out?",
+      "options": [
+        "Respiration",
+        "Adaptation",
+        "Reproduction",
+        "Excretion"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Parent living organisms produce new offspring to ensure continuity of life through reproduction.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.2905,
+      "question": "In animals, responding to stimuli often involves:",
+      "options": [
+        "Growing taller",
+        "Changing color",
+        "Shedding leaves",
+        "Moving towards or away"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Animals respond by moving towards or away from the stimulus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.825,
+      "question": "The ability of living things to make changes in their morphology and behavior is called what?",
+      "options": [
+        "Adaptation",
+        "Reproduction",
+        "Excretion",
+        "Respiration"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Living things show adaptation by making changes in morphology and behavior to suit their environment.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.4434,
+      "question": "The irreversible increase in the dry weight of an organism is known as what?",
+      "options": [
+        "Metabolism",
+        "Development",
+        "Growth",
+        "Respiration"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Growth is defined as an irreversible increase in the dry weight of an organism.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.111,
+      "question": "Which of the following is an example of a living thing?",
+      "options": [
+        "A solid rock",
+        "Liquid water",
+        "A microorganism",
+        "A grain of soil"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Living things consist of plants, animals, and microorganisms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.7742,
+      "question": "The removal of metabolic waste products from the body is called what?",
+      "options": [
+        "Secretion",
+        "Excretion",
+        "Defecation",
+        "Digestion"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Excretion is the process of removing waste products of metabolism from the body.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.9236,
+      "question": "In the scientific method, a hypothesis is subjected to further observation and what else?",
+      "options": [
+        "Imagination",
+        "Publication",
+        "Experimentation",
+        "Hypothesis testing"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A hypothesis is subjected to further observation and experimentation to prove or disprove it.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.847,
+      "question": "A theory that is universally confirmed and accepted for a long time is called a what?",
+      "options": [
+        "Fact",
+        "Hypothesis",
+        "Data point",
+        "Law"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A theory accepted universally for a reasonably long time becomes a law.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.1646,
+      "question": "Who is the author of the chapter 'Biology - Definition, Living and Non-living Things'?",
+      "options": [
+        "Dr A. B. Smith",
+        "Prof. J. Doe",
+        "Dr C. N. Eze",
+        "Dr M. O. Adeyemi"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The author of the chapter is Dr C. N. Eze.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.2256,
+      "question": "According to the text, biological organization extends beyond the individual organism to include what?",
+      "options": [
+        "Only single cells",
+        "Populations and ecosystems",
+        "Just atoms and molecules",
+        "Non-living environmental matter"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Biological organization extends beyond the individual organism to include populations, communities, and ecosystems.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.8962,
+      "question": "The conclusion reached after scientific observations must be what?",
+      "options": [
+        "Subjective",
+        "Biased",
+        "Secret",
+        "Objective"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Scientific conclusions reached after observations must also be objective.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.0715,
+      "question": "Which characteristic of living things involves the removal of waste?",
+      "options": [
+        "Excretion",
+        "Nutrition",
+        "Respiration",
+        "Growth"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Living things remove waste products of metabolism through excretion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.6929,
+      "question": "A hypothesis is a guess put forward to explain a:",
+      "options": [
+        "Mathematical problem",
+        "Historical event",
+        "Chemical formula",
+        "Natural phenomenon"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A hypothesis is a guess tentatively put forward to explain a natural phenomenon.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318395538.0593,
+      "question": "A theory is considered a hypothesis that has been verified by different scientists and is reliable to which degree?",
+      "options": [
+        "A highly certain extent",
+        "Considerable extent",
+        "A minor extent",
+        "A small extent"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A theory is a hypothesis that has been verified and has worked reliably to a considerable extent.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
