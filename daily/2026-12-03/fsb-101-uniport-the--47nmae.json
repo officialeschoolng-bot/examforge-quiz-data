@@ -3,16 +3,718 @@
   "title": "FSB 101 ( UNIPORT ) : THE CHEMISTRY OF LIFE",
   "subject": "FSB 101",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 24,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 24
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796318445654.4653,
+      "question": "Which set of elements are the most frequently occurring chemical elements in living things?",
+      "options": [
+        "Carbon, hydrogen, oxygen, and nitrogen",
+        "Sulphur, calcium, phosphorus, and iron",
+        "Carbon, sodium, potassium, and chlorine",
+        "Hydrogen, helium, lithium, and beryllium"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The text states that carbon, hydrogen, oxygen, and nitrogen are the most frequently occurring elements in living things.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.4644,
+      "question": "The Greek philosopher who first used the word \"atomos\" to describe basic units of matter was which individual?",
+      "options": [
+        "Aristotle",
+        "Democritus",
+        "Socrates",
+        "Plato"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Democritus used the word \"atomos,\" meaning indivisible, to describe the basic units of matter.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.0566,
+      "question": "Atoms are composed of three main subatomic particles which include protons, neutrons, and which other particle?",
+      "options": [
+        "Electrons",
+        "Photons",
+        "Quarks",
+        "Positrons"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Atoms are composed of protons, neutrons, and electrons.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.04,
+      "question": "Electrons possess a mass that is approximately what fraction of the mass of a proton?",
+      "options": [
+        "1/2",
+        "1/1840",
+        "1/100",
+        "1/10"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Electrons have about 1/1840 of the mass of a proton.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.834,
+      "question": "The maximum number of electrons that the second energy level shell can hold is which value?",
+      "options": [
+        "2",
+        "8",
+        "18",
+        "32"
+      ],
+      "correctAnswer": 1,
+      "explanation": "According to the table, the maximum number of electrons for energy level 2 is 8.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.356,
+      "question": "According to the octet rule, atoms combine to form compounds in order to reach how many electrons in their outer energy level?",
+      "options": [
+        "Two",
+        "Four",
+        "Eight",
+        "Eighteen"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The octet rule states that atoms will combine to form compounds in order to reach eight electrons in their outer energy level.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.8926,
+      "question": "The atomic number of an element represents which specific value?",
+      "options": [
+        "The number of neutrons",
+        "The number of protons",
+        "The number of electrons and neutrons",
+        "The mass of the atom"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The atomic number is indeed the number of protons in an element.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.8271,
+      "question": "Forms of an atom that have the same atomic numbers but different mass numbers are called which term?",
+      "options": [
+        "Ions",
+        "Isotopes",
+        "Molecules",
+        "Compounds"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Isotopes have the same atomic number but different mass numbers while retaining chemical properties.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.71,
+      "question": "Ionic bonds typically form when electrons are transferred between atoms, resulting in the formation of which items?",
+      "options": [
+        "Neutrons",
+        "Isotopes",
+        "Ions",
+        "Molecules"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Atoms with a net charge due to gaining or losing electrons become ions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.0803,
+      "question": "Covalent bonds are formed when a pair of electrons is shared between which entities?",
+      "options": [
+        "Two ions",
+        "Two atoms",
+        "Two molecules",
+        "Two neutrons"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Covalent bonds are formed when a pair of electrons is shared between two atoms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.0479,
+      "question": "When elements have different electronegativities and share electrons unequally, they form which type of bond?",
+      "options": [
+        "Nonpolar covalent",
+        "Polar covalent",
+        "Ionic",
+        "Metallic"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Elements with different electronegativities form polar covalent bonds, in which slight positive and negative ends occur on the atoms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.2327,
+      "question": "The attraction between molecules of the same substance, such as seen in drops of water on a glass surface, is known by which term?",
+      "options": [
+        "Adhesion",
+        "Cohesion",
+        "Polarity",
+        "Solvency"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Cohesion is the attraction between molecules of the same substance.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.9365,
+      "question": "Water can act as a temperature insulator in organisms because it possesses which property?",
+      "options": [
+        "High specific heat",
+        "Low density",
+        "High transparency",
+        "Low viscosity"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Water's polarity inhibits the movement of its molecules, giving it a high specific heat and allowing it to serve as a temperature insulator.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.979,
+      "question": "Which type of attractive force helps to hold molecules together and exists between all atoms?",
+      "options": [
+        "Van der Waals forces",
+        "Covalent bonds",
+        "Ionic bonds",
+        "Hydrogen bonds"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Van der Waals forces are attractive forces between all atoms that help to hold molecules together.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.3098,
+      "question": "A polymer is a long molecule built by linking together a large number of small, similar chemical subunits known as which term?",
+      "options": [
+        "Monomers",
+        "Isotopes",
+        "Ions",
+        "Isomers"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A polymer is built by linking together a large number of small, similar chemical subunits called monomers.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.3403,
+      "question": "The chemical reaction that removes a hydroxyl group from one monomer and a hydrogen atom from another to form a covalent bond is called which type of reaction?",
+      "options": [
+        "Hydrolysis",
+        "Dehydration",
+        "Oxidation",
+        "Reduction"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Dehydration reactions remove water (hydroxyl and hydrogen) to build long chains.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.0532,
+      "question": "The reverse of a dehydration reaction, which breaks down macromolecules by adding water, is known as which process?",
+      "options": [
+        "Condensation",
+        "Hydrolysis",
+        "Polymerization",
+        "Anomerism"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Hydrolysis attaches a hydrogen atom to one subunit and a hydroxyl group to the other, breaking a specific covalent bond.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.097,
+      "question": "Carbohydrates comprise only carbon, hydrogen, and oxygen, usually with the oxygen to hydrogen ratio being which value?",
+      "options": [
+        "1:1",
+        "2:1",
+        "1:2",
+        "3:1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The oxygen to hydrogen ratio in carbohydrates is usually 2:1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.401,
+      "question": "Monosaccharides are simple sugars that possess a free aldehyde or ketone group and cannot undergo which process?",
+      "options": [
+        "Hydrolysis",
+        "Oxidation",
+        "Reduction",
+        "Condensation"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Monosaccharides are the simplest sugars and cannot be hydrolyzed.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.7217,
+      "question": "Polysaccharides are compound sugars that yield more than how many molecules of monosaccharides on hydrolysis?",
+      "options": [
+        "2",
+        "4",
+        "10",
+        "20"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Polysaccharides yield more than 10 molecules of monosaccharides on hydrolysis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.2322,
+      "question": "Heteropolysaccharides yield which type of monosaccharides on hydrolysis?",
+      "options": [
+        "A single type",
+        "Two specific types",
+        "Different types",
+        "Identical types"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Heteropolysaccharides yield different types of monosaccharides on hydrolysis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.5635,
+      "question": "The structural representation of carbohydrates that shows the presence of a pyranose ring structure is known as which form?",
+      "options": [
+        "Open chain",
+        "Hemi-acetal",
+        "Haworth",
+        "Fischer"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The Haworth structure represents the presence of a pyranose ring structure.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.227,
+      "question": "Amino acids are organic bio molecules that contain both an amino group and which other group?",
+      "options": [
+        "Carboxyl group",
+        "Hydroxyl group",
+        "Aldehyde group",
+        "Ketone group"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Amino acids contain both an amino (-NH₂) and a carboxyl (-COOH) group.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.0889,
+      "question": "Essential amino acids are those that cannot be biosynthesized by the human body and must be obtained through which source?",
+      "options": [
+        "Sunlight",
+        "Diet",
+        "Respiration",
+        "Exercise"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Essential amino acids cannot be bio-synthesized by the human body and must be included in our daily diet.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.2087,
+      "question": "Enzymatic proteins are described as the most varied and highly specialized proteins with which specific activity?",
+      "options": [
+        "Catalytic",
+        "Transport",
+        "Structural",
+        "Defensive"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Enzymatic proteins are the most varied and highly specialized proteins with catalytic activity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.1785,
+      "question": "Which group of proteins provides nutrition to growing embryos?",
+      "options": [
+        "Defense",
+        "Nutrient",
+        "Toxic",
+        "Regulatory"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Nutrient and storage proteins provide nutrition to growing embryos.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.6257,
+      "question": "The linear sequence of amino acids that make up the polypeptide chain is known by which term?",
+      "options": [
+        "Primary",
+        "Secondary",
+        "Tertiary",
+        "Quaternary"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Primary structure of protein is the linear sequence of amino acids that make up the polypeptide chain.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.9634,
+      "question": "Which bonds are formed when a hydrogen atom is shared with two other atoms in a polypeptide chain?",
+      "options": [
+        "Ionic",
+        "Covalent",
+        "Peptide",
+        "Hydrogen"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Hydrogen bonds are formed when a hydrogen atom is shared with two other atoms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.5747,
+      "question": "The three-dimensional structure formed by the bending and twisting of a polypeptide chain is called which structure?",
+      "options": [
+        "Primary",
+        "Secondary",
+        "Tertiary",
+        "Quaternary"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Tertiary structure of proteins is the three dimensional structure formed by the bending and twisting of the polypeptide chain.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.1975,
+      "question": "The association of multiple polypeptide chains to form a protein refers to which structure?",
+      "options": [
+        "Quaternary",
+        "Secondary structure",
+        "Primary structure",
+        "Tertiary structure"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Some proteins contain more than one polypeptide chains; this association refers to the quaternary structure.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.7976,
+      "question": "Which hormone is described as a protein that regulates blood sugar levels?",
+      "options": [
+        "Pepsin",
+        "Insulin",
+        "Myosin",
+        "Fibrinogen"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Insulin hormone is a protein and it regulates blood sugar level.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.414,
+      "question": "Which type of protein is responsible for catalyzing or helping in biochemical reactions?",
+      "options": [
+        "Antibodies",
+        "Enzymes",
+        "Hormones",
+        "Contractile"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Some proteins act as enzymes; they catalyze or help in biochemical reactions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.3938,
+      "question": "Lipids are naturally occurring molecules that are classified as which type of substance?",
+      "options": [
+        "Hydrophilic",
+        "Hydrophobic",
+        "Amphipathic",
+        "Polar"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Lipids are naturally occurring hydrophobic molecules.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.916,
+      "question": "Lipids make up about 70% of the dry weight of which body system?",
+      "options": [
+        "Nervous",
+        "Digestive",
+        "Respiratory",
+        "Circulatory"
+      ],
+      "correctAnswer": 0,
+      "explanation": "They make up about 70% of the dry weight of the nervous system.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.3438,
+      "question": "Fats that contain saturated fatty acids are typically in which physical state at room temperature?",
+      "options": [
+        "Liquid",
+        "Gas",
+        "Solid",
+        "Plasma"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Fats contain saturated fatty acids; they are solid at room temperatures.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.2742,
+      "question": "The process by which a lipid mass is converted to a number of small lipid droplets is called which term?",
+      "options": [
+        "Hydrolysis",
+        "Emulsification",
+        "Saponification",
+        "Rancidity"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Emulsification is the process by which a lipid mass is converted to a number of small lipid droplets.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.5442,
+      "question": "The hydrolysis of fats by alkalis is known by which specific term?",
+      "options": [
+        "Emulsification",
+        "Rancidity",
+        "Digestion",
+        "Saponification"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The hydrolysis of fats by alkalis is called saponification.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.6633,
+      "question": "According to the classification proposed by Bloor in 1943, which type of lipids includes steroids and terpenes?",
+      "options": [
+        "Simple",
+        "Compound",
+        "Derived",
+        "Complex"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Derived lipids are the substances derived from simple and compound lipids by hydrolysis, including steroids and terpenes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.8225,
+      "question": "Esters of long chain fatty acids and long chain alcohols are classified as which type of lipid?",
+      "options": [
+        "Fats",
+        "Waxes",
+        "Oils",
+        "Steroids"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Waxes are esters of long chain fatty acids and long chain alcohols.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.225,
+      "question": "Phospholipids are amphipathic because they possess a hydrophilic head and which other type of tail?",
+      "options": [
+        "Polar",
+        "Non-polar",
+        "Charged",
+        "Hydrophilic"
+      ],
+      "correctAnswer": 1,
+      "explanation": "They usually possess one hydrophilic head and two non-polar tails.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.9836,
+      "question": "Which type of derived lipids do not contain fatty acids and are not hydrolyzed on heating?",
+      "options": [
+        "Steroids",
+        "Terpenes",
+        "Carotenoids",
+        "Waxes"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Steroids do not contain fatty acids, they are nonsaponifiable, and are not hydrolyzed on heating.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.4783,
+      "question": "Lipids act as electrical insulators to nerve fibres where the myelin sheaths contain which molecules?",
+      "options": [
+        "Proteins",
+        "Carbohydrates",
+        "Nucleic acids",
+        "Lipids"
+      ],
+      "correctAnswer": 3,
+      "explanation": "They act as electrical insulators to the nerve fibres, where the myelin sheaths contain lipids.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.2886,
+      "question": "The monomers that make up nucleic acid biopolymers are made up of a sugar, an amine, and which third component?",
+      "options": [
+        "Lipid",
+        "Protein",
+        "Phosphate",
+        "Nucleotide"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The monomers are known as nucleotides, they are made up of three units: a sugar, an amine and a phosphate group.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.714,
+      "question": "In the year 1953, which scientists constructed the double helical model for the DNA molecule?",
+      "options": [
+        "Chargaff",
+        "Watson and Crick",
+        "Avery and MacLeod",
+        "Miescher and Altmann"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In 1953, James D. Watson and Francis H.C. Crick constructed the double helical model for the DNA molecule.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.467,
+      "question": "In RNA, the thymine base is replaced by which pyrimidine base?",
+      "options": [
+        "Adenine",
+        "Guanine",
+        "Cytosine",
+        "Uracil"
+      ],
+      "correctAnswer": 3,
+      "explanation": "In RNA, the thymine base is replaced by uracil, which is also a pyrimidine.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.8396,
+      "question": "The two strands of DNA are anti-parallel, which means they run in which direction relative to each other?",
+      "options": [
+        "Same",
+        "Opposite",
+        "Parallel",
+        "Circular"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The two strands of DNA are anti-parallel i.e. they run in opposite directions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.929,
+      "question": "Which type of RNA acts as a messenger by carrying genetic information sequences to ribosomes?",
+      "options": [
+        "tRNA",
+        "rRNA",
+        "mRNA",
+        "snRNA"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Messenger RNA acts as a messenger, carrying genetic information sequences between DNA and ribosomes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.5205,
+      "question": "The linear sequence of nucleotides linked by phosphodiester linkages describes which level of nucleic acid structure?",
+      "options": [
+        "Primary",
+        "Secondary",
+        "Tertiary",
+        "Quaternary"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Primary structure of nucleic acids is a linear sequence of nucleotides, which are linked to each other by phosphodiester linkages.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.802,
+      "question": "Which interaction bonds the two strands of DNA together in the double helix?",
+      "options": [
+        "Ionic",
+        "Peptide",
+        "Hydrogen",
+        "Disulfide"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The two strands of DNA in the double helix of the DNA are bound to each other by hydrogen bonds.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796318445655.6733,
+      "question": "Which of the following are the most common types of the secondary structure of proteins?",
+      "options": [
+        "Alpha helix and beta pleated sheet",
+        "Primary and tertiary structures",
+        "Globular and fibrous proteins",
+        "Coiled and extended chains"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The text states that the most common types of the secondary structure are the alpha helix and the beta pleated sheet.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
