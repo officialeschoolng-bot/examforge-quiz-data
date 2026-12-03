@@ -3,16 +3,718 @@
   "title": "BIO 101 ( UNINIGER ) : INTRODUCTION TO ECOLOGY",
   "subject": "BIO 101",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 24,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 24
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796317493765.694,
+      "question": "The term ecology is derived from which Greek word meaning \"home\"?",
+      "options": [
+        "Bios",
+        "Logos",
+        "Oikos",
+        "Geo"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Ecology is derived from the Greek word oikos, meaning \"home,\" and logos, meaning \"study.\"",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.7202,
+      "question": "Ecology is primarily concerned with biological interactions and which other type of processes?",
+      "options": [
+        "Human management",
+        "Political systems",
+        "Natural processes",
+        "Economic impacts"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Unlike environmental science, ecology focuses primarily on biological interactions and natural processes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.3035,
+      "question": "A school of Tilapia in a pond represents which level of ecological organization?",
+      "options": [
+        "Biomes",
+        "Communities",
+        "Ecosystems",
+        "Population"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A population is defined as individuals of the same species living in a specific area.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.7573,
+      "question": "The community plus the abiotic environment interacting as a unit is known as which level?",
+      "options": [
+        "Ecosystem",
+        "Biosphere",
+        "Population",
+        "Biome"
+      ],
+      "correctAnswer": 0,
+      "explanation": "An ecosystem consists of the biological community and the non-living physical environment interacting together.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.803,
+      "question": "Planet Earth and all its regions that support life are referred to by which ecological term?",
+      "options": [
+        "Biome",
+        "Community",
+        "Ecosystem",
+        "Biosphere"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The biosphere is the highest level of ecological organization, encompassing all life on Earth.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.787,
+      "question": "The environment can be divided into biotic factors and which other major component?",
+      "options": [
+        "Abiotic",
+        "Physical",
+        "Chemical",
+        "Organic"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Environmental factors are categorized into biotic (living) and abiotic (non-living) components.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.5413,
+      "question": "All living entities ranging from microscopic bacteria to large mammals are known as which components?",
+      "options": [
+        "Abiotic",
+        "Climatic",
+        "Biotic",
+        "Edaphic"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Biotic components include all living entities within an ecosystem.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.0896,
+      "question": "Organisms capable of converting solar energy into chemical energy through photosynthesis are known as which group?",
+      "options": [
+        "Consumers",
+        "Producers",
+        "Decomposers",
+        "Herbivores"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Producers, also known as autotrophs, synthesize organic compounds from solar energy.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.1162,
+      "question": "Bacteria and fungi that recycle nutrients from dead matter are classified as which group?",
+      "options": [
+        "Consumers",
+        "Producers",
+        "Saprotrophs",
+        "Decomposers"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Decomposers, or saprotrophs, break down dead matter to release nutrients back into the environment.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.1113,
+      "question": "Organisms that depend on others for food and include herbivores and carnivores are called which group?",
+      "options": [
+        "Consumers",
+        "Producers",
+        "Decomposers",
+        "Autotrophs"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Consumers (heterotrophs) are organisms that must ingest other organisms for energy.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.1738,
+      "question": "Which abiotic factor serves as the primary energy source for photosynthesis?",
+      "options": [
+        "Solar rays",
+        "Water",
+        "Soil",
+        "Topography"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Solar radiation is the primary energy source driving photosynthesis and temperature regulation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.0388,
+      "question": "Which abiotic factor directly affects enzyme activity and metabolic rate?",
+      "options": [
+        "Heat",
+        "Water",
+        "Sunlight",
+        "Soil"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Temperature (heat) influences enzyme activity, metabolic rate, and species distribution.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.9048,
+      "question": "Which abiotic factor influences climate, drainage, and exposure to sunlight?",
+      "options": [
+        "Soil",
+        "Atmosphere",
+        "Temperature",
+        "Topography"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Topography affects local climate, water drainage, and how much sunlight an area receives.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.4368,
+      "question": "Competition among individuals of the same species is specifically called which type of competition?",
+      "options": [
+        "Interspecific",
+        "Mutualistic",
+        "Intraspecific",
+        "Parasitic"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Intraspecific competition occurs between individuals of the same species competing for resources.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.8665,
+      "question": "An interaction where one organism kills and consumes another is known by which term?",
+      "options": [
+        "Parasitism",
+        "Predation",
+        "Commensalism",
+        "Mutualism"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Predation is an interaction where a predator kills and consumes its prey.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.6782,
+      "question": "A relationship where one organism lives on or inside a host and derives nourishment is called which term?",
+      "options": [
+        "Mutualism",
+        "Predation",
+        "Amensalism",
+        "Parasitism"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Parasitism involves a parasite benefiting at the expense of a host organism.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.675,
+      "question": "A form of interaction in which both species benefit from the relationship is termed which of the following?",
+      "options": [
+        "Commensalism",
+        "Parasitism",
+        "Mutualism",
+        "Amensalism"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Mutualism is a cooperative relationship where both species derive benefits.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.3872,
+      "question": "An association where orchids grow on trees without drawing nutrients is known as which term?",
+      "options": [
+        "Parasitism",
+        "Commensal",
+        "Mutualism",
+        "Amensalism"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Commensalism occurs when one organism benefits while the other is neither harmed nor helped.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.128,
+      "question": "When one organism is inhibited or destroyed while the other remains unaffected, the relationship is known as which term?",
+      "options": [
+        "Commensalism",
+        "Mutualism",
+        "Amensalism",
+        "Predation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Amensalism occurs when one species is harmed or inhibited while the other is unaffected.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.1226,
+      "question": "The classic relationship between flowering plants and their pollinators is an example of which interaction?",
+      "options": [
+        "Parasitism",
+        "Commensalism",
+        "Amensalism",
+        "Mutualism"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Plants gain pollination while pollinators gain nectar, making this a mutualistic interaction.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.2937,
+      "question": "Cattle egrets following grazing cattle to feed on disturbed insects is an example of which relationship?",
+      "options": [
+        "Amensalism",
+        "Parasitism",
+        "Mutualism",
+        "Commensal"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The egrets benefit by getting food, while the cattle are unaffected, demonstrating commensalism.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.552,
+      "question": "Energy transfer in an ecosystem follows which type of path?",
+      "options": [
+        "Cyclic",
+        "One-way",
+        "Bidirectional",
+        "Random"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Energy flows in a unidirectional path from the sun to producers and then to consumers.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.4841,
+      "question": "The ten percent law explains that what percentage of energy is transferred to the next trophic level?",
+      "options": [
+        "Ten",
+        "Twenty",
+        "Fifty",
+        "Ninety"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Only about 10% of the energy available at one trophic level is transferred to the next.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.162,
+      "question": "The sequence of energy transfer through organisms is known by which term?",
+      "options": [
+        "Food web",
+        "Trophic level",
+        "Energy pyramid",
+        "Food chain"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A food chain represents the sequence of who eats whom to transfer energy.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.1265,
+      "question": "A complex network of multiple feeding relationships that provides ecosystem stability is called which of the following?",
+      "options": [
+        "Food web",
+        "Food chain",
+        "Trophic structure",
+        "Nutrient cycle"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A food web consists of interconnected food chains, allowing energy to flow through multiple pathways.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.3196,
+      "question": "The continuous movement of essential chemical elements between biotic and abiotic components is termed which of the following?",
+      "options": [
+        "Energy flow",
+        "Succession",
+        "Trophic transfer",
+        "Biogeochemical"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Nutrient cycling, or biogeochemical cycling, involves the recycling of elements like carbon and nitrogen.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.7463,
+      "question": "Which cycle involves the conversion of atmospheric nitrogen into biologically available forms by bacteria?",
+      "options": [
+        "Carbon cycle",
+        "Phosphorus cycle",
+        "Nitrogen cycle",
+        "Water cycle"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The nitrogen cycle relies on bacteria to fix atmospheric N₂ into usable forms like ammonia.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.9888,
+      "question": "Which biogeochemical cycle is largely sedimentary and does not involve a gaseous phase?",
+      "options": [
+        "Nitrogen cycle",
+        "Carbon cycle",
+        "Water cycle",
+        "Phosphorus"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The phosphorus cycle occurs mainly in soil, water, and rocks, lacking a significant atmospheric component.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.556,
+      "question": "A group of individuals of the same species occupying a particular area at a given time is defined by which term?",
+      "options": [
+        "Biomes",
+        "Populace",
+        "Communities",
+        "Ecosystems"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A population is a group of interbreeding individuals of the same species in a given area.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.918,
+      "question": "The number of individuals per unit area or volume is referred to by which term?",
+      "options": [
+        "Dispersion",
+        "Density",
+        "Natality",
+        "Mortality"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Population density measures how crowded a population is in a specific area or volume.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.5073,
+      "question": "A dispersion pattern common in social species where resources are patchy is known as which type?",
+      "options": [
+        "Clumped",
+        "Uniform",
+        "Random",
+        "Even"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Clumped dispersion occurs when individuals group together around patchy resources or for social reasons.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.2883,
+      "question": "Exponential growth produces which characteristic shape on a graph?",
+      "options": [
+        "S-shaped",
+        "U-shaped",
+        "J-shaped",
+        "Bell-shaped"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Exponential growth results in a J-shaped curve due to a constant, unrestricted growth rate.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.7974,
+      "question": "The maximum number of individuals an environment can sustainably support is called which term?",
+      "options": [
+        "Intrinsic rate",
+        "Carrying capacity",
+        "Population density",
+        "Growth rate"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Carrying capacity (K) is the upper limit of population size an environment can sustain.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.2,
+      "question": "Predation and disease that intensify as population density increases are classified as which type of factors?",
+      "options": [
+        "Density-dependent",
+        "Density-independent",
+        "Abiotic",
+        "Climatic"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Density-dependent factors have a greater impact on population growth as density increases.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.343,
+      "question": "The number of species present in a community is known by which specific term?",
+      "options": [
+        "Evenness",
+        "Diversity",
+        "Dominance",
+        "Richness"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Species richness refers specifically to the number of different species present in a community.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.375,
+      "question": "Succession that begins on a bare substrate without previous life is known as which type?",
+      "options": [
+        "Secondary",
+        "Primary",
+        "Tertiary",
+        "Climax"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Primary succession occurs on newly exposed or barren substrates where no life previously existed.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.5955,
+      "question": "Which group of organisms typically colonizes bare substrates during the pioneer stage?",
+      "options": [
+        "Shrubs",
+        "Lichens",
+        "Trees",
+        "Grasses"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Pioneer species like lichens and mosses are the first to colonize bare rock and begin soil formation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.4824,
+      "question": "The relatively stable end-stage of ecological succession is referred to by which term?",
+      "options": [
+        "Seral",
+        "Pioneer",
+        "Climax",
+        "Intermediate"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The climax community is the final, stable stage of succession that is in equilibrium with the environment.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.1921,
+      "question": "The natural environment where an organism lives, grows, and reproduces is known by which term?",
+      "options": [
+        "Biome",
+        "Ecosystem",
+        "Niche",
+        "Habitat"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A habitat provides the essential conditions like food, water, and shelter required for an organism's survival.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.5713,
+      "question": "Habitats can be broadly classified into terrestrial, aquatic, and which third category?",
+      "options": [
+        "Marine",
+        "Mixed",
+        "Freshwater",
+        "Desert"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Habitats are classified into terrestrial, aquatic, and transitional (mixed) types.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.636,
+      "question": "Which terrestrial habitat is characterized by extremely low rainfall and high evaporation rates?",
+      "options": [
+        "Forests",
+        "Deserts",
+        "Grasslands",
+        "Mountains"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Deserts are arid habitats with very little rainfall, requiring special adaptations for water conservation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.713,
+      "question": "Dense vegetative habitats dominated by trees and shrubs are classified as which habitat?",
+      "options": [
+        "Grasslands",
+        "Deserts",
+        "Forests",
+        "Highlands"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Forests are characterized by a dense concentration of trees and shrubs, creating complex ecosystems.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.3547,
+      "question": "The Guinea and Sudan savannas in Nigeria are classic examples of which terrestrial habitat?",
+      "options": [
+        "Savannas",
+        "Forests",
+        "Deserts",
+        "Mountains"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Savannas are tropical grasslands with scattered trees, typical of regions with moderate rainfall.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.642,
+      "question": "Which terrestrial habitat is characterized by steep gradients, low temperatures, and reduced oxygen availability?",
+      "options": [
+        "Forests",
+        "Grasslands",
+        "Deserts",
+        "Mountains"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Mountains present challenging conditions like low oxygen and cold temperatures due to high altitude.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.364,
+      "question": "Freshwater habitats have a salt concentration of less than which percentage?",
+      "options": [
+        "0.5",
+        "1.5",
+        "3.5",
+        "5.0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Freshwater ecosystems typically have a very low salt concentration of less than 0.5%.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.3074,
+      "question": "Marine ecosystems are characterized by a high salinity of approximately which percentage?",
+      "options": [
+        "0.5",
+        "3.5",
+        "1.5",
+        "5.0"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Marine environments like oceans have a relatively constant high salinity of about 3.5%.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.239,
+      "question": "Transition zones between freshwater and marine environments where rivers meet the sea are known by which term?",
+      "options": [
+        "Rivers",
+        "Lakes",
+        "Estuaries",
+        "Coral reefs"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Estuaries are brackish water habitats where freshwater from rivers mixes with salty ocean water.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.1235,
+      "question": "Flowing water systems such as rivers and streams are specifically known by which term?",
+      "options": [
+        "Lentic",
+        "Estuarine",
+        "Marine",
+        "Lotic"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Lotic habitats refer to flowing freshwater systems like rivers and streams, as opposed to lentic standing water.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.5225,
+      "question": "Water-saturated areas that support hydrophytic vegetation such as reeds and sedges are known by which term?",
+      "options": [
+        "Wetlands",
+        "Estuaries",
+        "Mangroves",
+        "Marshes"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Wetlands are transitional habitats where the soil is saturated with water, supporting specialized plant life.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317493766.2258,
+      "question": "Which specialized transitional habitats are dominated by salt-tolerant trees with aerial roots?",
+      "options": [
+        "Bogs",
+        "Swamps",
+        "Marshes",
+        "Mangroves"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Mangroves are found in coastal transitional zones and are adapted to survive in salty, waterlogged soils.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
