@@ -3,16 +3,718 @@
   "title": "BIO 101 ( UNIZIK ) : CHROMOSOME AND GENES",
   "subject": "BIO 101",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 24,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 24
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796317672383.784,
+      "question": "What are chromosomes primarily made of?",
+      "options": [
+        "Lipids and carbohydrates",
+        "DNA and proteins",
+        "RNA and enzymes",
+        "Sugars and fats"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Chromosomes are structures within cells made of DNA tightly coiled around proteins.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.782,
+      "question": "The specific location of a gene on a chromosome is known by which term?",
+      "options": [
+        "Centromere",
+        "Locus",
+        "Allele",
+        "Genome"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The specific region of a chromosome where a gene is located is called its locus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.2822,
+      "question": "Humans typically have how many pairs of chromosomes?",
+      "options": [
+        "23 pairs",
+        "46 pairs",
+        "4 pairs",
+        "22 pairs"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Humans typically have 23 pairs of chromosomes, totaling 46 individual chromosomes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.797,
+      "question": "How many pairs of chromosomes does a fruit fly have?",
+      "options": [
+        "23 pairs",
+        "4 pairs",
+        "8 pairs",
+        "12 pairs"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Fruit flies have 4 pairs of chromosomes, totaling 8 individual chromosomes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.1545,
+      "question": "How many pairs of autosomes do humans possess?",
+      "options": [
+        "23 pairs",
+        "1 pair",
+        "22 pairs",
+        "46 pairs"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Of the 23 pairs of human chromosomes, 22 pairs are autosomes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.8594,
+      "question": "Which combination of sex chromosomes is found in human males?",
+      "options": [
+        "XX",
+        "XY",
+        "YY",
+        "XO"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Human males have one X chromosome and one Y chromosome.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.3313,
+      "question": "Which combination of sex chromosomes is found in human females?",
+      "options": [
+        "XY",
+        "YY",
+        "XX",
+        "XO"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Human females have two X chromosomes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.4666,
+      "question": "Chromatin is composed of DNA tightly wound around which type of proteins?",
+      "options": [
+        "Enzymes",
+        "Hormones",
+        "Histones",
+        "Antibodies"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Chromatin is composed of long strands of DNA tightly wound around proteins called histones.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.081,
+      "question": "Which part of the chromosome acts as the attachment point for spindle fibers?",
+      "options": [
+        "Centromere",
+        "Exon",
+        "Promoter",
+        "Telomere"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The centromere is the specialized region that acts as the attachment point for spindle fibers during cell division.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.6562,
+      "question": "During interphase, the chromatin within a chromosome appears in which form?",
+      "options": [
+        "Highly condensed",
+        "Diffuse network",
+        "Segmented bands",
+        "Spiral threads"
+      ],
+      "correctAnswer": 1,
+      "explanation": "During interphase, chromatin is less condensed and appears as a diffuse network within the nucleus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.26,
+      "question": "Chromosomes replicate themselves during cell division so that each daughter cell receives which item?",
+      "options": [
+        "Half the genes",
+        "A unique genome",
+        "An identical copy",
+        "New mutations"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Chromosomes replicate so each daughter cell receives an identical copy of the genetic material.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.944,
+      "question": "Which regions of chromosomes help regulate when a gene is turned on or off?",
+      "options": [
+        "Introns",
+        "Promoters",
+        "Centromeres",
+        "Exons"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Regulatory regions called promoters and regulatory regions help control when and how a gene is expressed.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.713,
+      "question": "Genes are segments of which molecule?",
+      "options": [
+        "RNA",
+        "Protein",
+        "DNA",
+        "Lipid"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Genes are segments of DNA that carry the instructions for the development and functioning of organisms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.1477,
+      "question": "Which term describes the fundamental units of heredity?",
+      "options": [
+        "Nucleotides",
+        "Genes",
+        "Chromosomes",
+        "Ribosomes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Genes are the fundamental units of heredity responsible for transmitting traits.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.8542,
+      "question": "The sequence of nucleotides in a gene determines the order of which building blocks in a protein?",
+      "options": [
+        "Fatty acids",
+        "Simple sugars",
+        "Amino acids",
+        "Nucleotides"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The sequence of nucleotides determines the order of amino acids assembled to form a protein.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.7668,
+      "question": "Which of the following are the four nucleotides found in DNA?",
+      "options": [
+        "A, U, C, G",
+        "A, T, C, G",
+        "A, T, U, G",
+        "A, T, C, U"
+      ],
+      "correctAnswer": 1,
+      "explanation": "DNA is composed of four nucleotides: adenine (A), thymine (T), cytosine (C), and guanine (G).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.8513,
+      "question": "The specific location of a gene on a chromosome determines its what?",
+      "options": [
+        "Function",
+        "Color",
+        "Size",
+        "Weight"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The specific location of a gene determines its function, such as coding for essential proteins.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.9907,
+      "question": "In a gene, which region contains the instructions for building proteins?",
+      "options": [
+        "Introns",
+        "Exons",
+        "Promoters",
+        "Telomeres"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Exons are the coding regions of a gene that contain the instructions for building proteins.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.9373,
+      "question": "What happens to introns during the process of gene expression?",
+      "options": [
+        "They are translated",
+        "They are replicated",
+        "They are removed",
+        "They are duplicated"
+      ],
+      "correctAnswer": 2,
+      "explanation": "During gene expression, introns are removed from the gene sequence, and the exons are spliced together.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.0137,
+      "question": "Promoters are DNA sequences typically located where relative to the coding region?",
+      "options": [
+        "Downstream",
+        "Far away",
+        "Inside introns",
+        "Upstream"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Promoters are DNA sequences located upstream (before) the coding region of a gene.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.1572,
+      "question": "Enhancers are DNA sequences that can be located where to help regulate gene expression?",
+      "options": [
+        "Far away",
+        "Inside exons",
+        "Only upstream",
+        "On a separate strand"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Enhancers are DNA sequences that can be located far away from the gene to help regulate expression.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.002,
+      "question": "Genes work by encoding the instructions for building which molecules?",
+      "options": [
+        "Lipids",
+        "Proteins",
+        "Sugars",
+        "Vitamins"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Genes work by encoding the instructions for building proteins, which perform specific roles in the cell.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.4277,
+      "question": "What determines a protein's structure and function?",
+      "options": [
+        "Its lipid coating",
+        "Its color",
+        "Its amino acid sequence",
+        "Its location in the cell"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The sequence of amino acids in a protein determines its structure and function.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672383.3765,
+      "question": "What is the process of turning genes into physical characteristics called?",
+      "options": [
+        "Gene expression",
+        "Gene replication",
+        "Mutation",
+        "Transcription"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Gene expression refers to the process by which the information in genes is used to create observable traits.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.3616,
+      "question": "Which molecule is formed during transcription to carry genetic information out of the nucleus?",
+      "options": [
+        "tRNA",
+        "rRNA",
+        "mRNA",
+        "DNA"
+      ],
+      "correctAnswer": 2,
+      "explanation": "During transcription, the DNA sequence of a gene is copied into a molecule called mRNA.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.9236,
+      "question": "Where does the translation of mRNA into an amino acid sequence take place?",
+      "options": [
+        "Nucleus",
+        "Ribosomes",
+        "Golgi apparatus",
+        "Lysosomes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Translation occurs in structures called ribosomes within the cytoplasm of the cell.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.4675,
+      "question": "During reproduction, chromosomes pair up and exchange information through which process?",
+      "options": [
+        "Recombination",
+        "Transcription",
+        "Mutation",
+        "Translation"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Recombination is the process where genes from each parent can exchange information, introducing genetic variation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.008,
+      "question": "Genes are located on specific positions called loci on which structures?",
+      "options": [
+        "Ribosomes",
+        "Chromosomes",
+        "Proteins",
+        "Mitochondria"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Genes are located on specific positions called loci on chromosomes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.9443,
+      "question": "Down syndrome is caused by the presence of an extra copy of which chromosome?",
+      "options": [
+        "Chromosome 23",
+        "Chromosome 21",
+        "Chromosome X",
+        "Chromosome Y"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An extra copy of chromosome 21 leads to Down syndrome.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.7544,
+      "question": "Turner syndrome in females is a result of which chromosomal abnormality?",
+      "options": [
+        "Extra X chromosome",
+        "Missing Y chromosome",
+        "Extra chromosome 21",
+        "Incomplete X chromosome"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Turner syndrome is a result of a missing or incomplete X chromosome in females.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.626,
+      "question": "How can chromosomal abnormalities sometimes be detected before a baby is born?",
+      "options": [
+        "Blood pressure tests",
+        "Ultrasound only",
+        "Prenatal testing",
+        "Eye exams"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Chromosomal abnormalities can be detected before birth through prenatal testing.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.7874,
+      "question": "What does the abbreviation DNA stand for?",
+      "options": [
+        "Deoxyribonucleic Acid",
+        "Dinucleic Acid",
+        "Deoxyribose Nucleic Amino",
+        "Deoxyribonuclear Atom"
+      ],
+      "correctAnswer": 0,
+      "explanation": "DNA stands for Deoxyribonucleic Acid.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.9214,
+      "question": "The DNA within chromosomes contains instructions encoded in which code?",
+      "options": [
+        "Binary code",
+        "Genetic code",
+        "Protein code",
+        "Amino code"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The DNA within the chromosomes contains instructions encoded in the genetic code.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.864,
+      "question": "The genetic code governs how the information stored in DNA is converted into which items?",
+      "options": [
+        "Fats",
+        "Proteins",
+        "Carbohydrates",
+        "Minerals"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The genetic code is a set of rules that governs how the information stored in DNA is converted into proteins.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.1182,
+      "question": "The nucleotides in DNA can be thought of as the letters of which code?",
+      "options": [
+        "Genetic",
+        "Binary",
+        "Protein",
+        "Cellular"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The nucleotides A, T, C, and G can be thought of as the letters of the genetic code.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.055,
+      "question": "Genes carry instructions for producing proteins that determine an organism's what?",
+      "options": [
+        "Traits",
+        "Habitat",
+        "Age",
+        "Environment"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Genes carry instructions for producing proteins that determine the traits of an organism.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.1082,
+      "question": "During reproduction, one copy of each gene is inherited from which sources?",
+      "options": [
+        "Only the mother",
+        "Each parent",
+        "Only the father",
+        "Random sources"
+      ],
+      "correctAnswer": 1,
+      "explanation": "During reproduction, one copy of each gene is inherited from each parent, contributing to genetic variation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.4417,
+      "question": "What ensures that each offspring receives a combination of genes from both parents during sexual reproduction?",
+      "options": [
+        "Mitosis",
+        "Meiosis",
+        "Binary fission",
+        "Budding"
+      ],
+      "correctAnswer": 1,
+      "explanation": "During sexual reproduction, the chromosomes from each parent come together in a process called meiosis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.1895,
+      "question": "Genes located on the same chromosome are said to be what, affecting inheritance patterns?",
+      "options": [
+        "Linked",
+        "Mutated",
+        "Recombined",
+        "Separated"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Genes located on the same chromosome are said to be linked and tend to be inherited together.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.2063,
+      "question": "Which gene on the Y chromosome is responsible for initiating the development of male gonads?",
+      "options": [
+        "CFTR gene",
+        "SRY gene",
+        "XIST gene",
+        "BRCA1 gene"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The SRY gene is found on the Y chromosome and is responsible for initiating the development of male gonads.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.9258,
+      "question": "If an egg is fertilized by a sperm carrying an X chromosome, the embryo will develop into which sex?",
+      "options": [
+        "Male",
+        "Intersex",
+        "Female",
+        "Undetermined"
+      ],
+      "correctAnswer": 2,
+      "explanation": "An X-bearing sperm fertilizing an egg results in an XX combination, developing into a female.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.131,
+      "question": "What is the default pathway for gonadal development in the absence of the Y chromosome and SRY gene?",
+      "options": [
+        "Male gonads",
+        "Female gonads",
+        "Intersex gonads",
+        "Sterile gonads"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In the absence of the Y chromosome and the SRY gene, the default pathway leads to the development of female gonads.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.3076,
+      "question": "Mutations in the CFTR gene cause which genetic disorder?",
+      "options": [
+        "Cystic fibrosis",
+        "Down syndrome",
+        "Turner syndrome",
+        "Hemophilia"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Mutations in the CFTR gene lead to cystic fibrosis, resulting in thick, sticky mucus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.1792,
+      "question": "Which genetic disorder is caused by abnormalities in the sex chromosomes?",
+      "options": [
+        "Klinefelter syndrome",
+        "Cystic fibrosis",
+        "Sickle cell anemia",
+        "Huntington's disease"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The text states that Klinefelter syndrome is caused by abnormalities in the sex chromosomes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.6118,
+      "question": "The CFTR protein is crucial for the transport of which ion across cell membranes?",
+      "options": [
+        "Sodium",
+        "Potassium",
+        "Calcium",
+        "Chloride"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The CFTR protein is crucial for chloride ion transport across epithelial cell membranes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.6277,
+      "question": "What type of testing can help detect genetic disorders early to allow for intervention and management?",
+      "options": [
+        "Genetic testing",
+        "Blood pressure testing",
+        "Vision testing",
+        "Hearing testing"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Advances in genetic testing and sequencing technologies make it easier to detect abnormalities early.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.6392,
+      "question": "Mutations in the CFTR gene lead to a buildup of what in the lungs and other organs?",
+      "options": [
+        "Water",
+        "Thick mucus",
+        "Blood",
+        "Air"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Mutations in the CFTR gene result in the buildup of thick, sticky mucus in the lungs and other organs.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.0088,
+      "question": "What is the name of the structure that contains genetic material within a cell?",
+      "options": [
+        "Nucleus",
+        "Cytoplasm",
+        "Membrane",
+        "Ribosome"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chromosomes are structures found within the nucleus of cells that contain genetic information.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.1492,
+      "question": "The thread-like structures made of DNA and protein that carry genes are called what?",
+      "options": [
+        "Chromosomes",
+        "Ribosomes",
+        "Plasmids",
+        "Centrosomes"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chromosomes are thread-like structures made up of DNA and protein that carry genes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796317672384.1494,
+      "question": "What is the term for changes in the structure or number of chromosomes?",
+      "options": [
+        "Mutations",
+        "Chromosomal abnormalities",
+        "Recombinations",
+        "Expressions"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Chromosomal abnormalities occur when there are changes or errors in the structure or number of chromosomes.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
