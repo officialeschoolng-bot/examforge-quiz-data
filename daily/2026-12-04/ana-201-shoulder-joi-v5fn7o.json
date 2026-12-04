@@ -3,16 +3,718 @@
   "title": "ANA 201 : SHOULDER JOINT COMPLEX",
   "subject": "ANA 201",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 24,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
     "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 24
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796358450522.1929,
+      "question": "Which of the following is NOT one of the four articulations that make up the shoulder joint complex?",
+      "options": [
+        "Glenohumeral joint",
+        "Acromioclavicular joint",
+        "Scapulothoracic articulation",
+        "Costovertebral joint"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The text lists the four articulations as glenohumeral, acromioclavicular, sternoclavicular, and scapulothoracic.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.3596,
+      "question": "The upper limb achieves wide mobility at the expense of what?",
+      "options": [
+        "Flexibility",
+        "Stability",
+        "Sensation",
+        "Blood supply"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The overview notes the shoulder gives wide mobility at the expense of stability.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.9387,
+      "question": "The glenohumeral joint links the humeral head to which structure?",
+      "options": [
+        "Acromion process",
+        "Glenoid cavity",
+        "Coracoid process",
+        "Scapular spine"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It links the humeral head to the shallow glenoid cavity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.589,
+      "question": "Which of the following describes the shoulder joint in terms of mobility and dislocation?",
+      "options": [
+        "Least mobile and least dislocated",
+        "Most mobile and most dislocated",
+        "Most mobile and least dislocated",
+        "Least mobile and most dislocated"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is the body's most mobile and most commonly dislocated joint.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.7642,
+      "question": "What type of joint is the shoulder joint?",
+      "options": [
+        "Hinge",
+        "Pivot",
+        "Ball-and-socket",
+        "Saddle"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The text explicitly states it is a ball-and-socket synovial joint.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.5718,
+      "question": "The shallow glenoid cavity is deepened by which structure?",
+      "options": [
+        "Articular disc",
+        "Glenoid labrum",
+        "Coracoacromial ligament",
+        "Capsular ligament"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The cavity is deepened by a fibrocartilaginous glenoid labrum.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.9456,
+      "question": "Where does the inferior portion of the capsular ligament extend down to?",
+      "options": [
+        "Anatomical neck",
+        "Surgical neck",
+        "Shaft of humerus",
+        "Greater tubercle"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It attaches to the anatomical neck but extends onto the surgical neck inferiorly.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.0493,
+      "question": "The synovial membrane sheathes which tendon in the bicipital groove?",
+      "options": [
+        "Subscapularis",
+        "Long head of biceps",
+        "Supraspinatus",
+        "Teres minor"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The synovial membrane sheathes the biceps tendon in the bicipital groove.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.2344,
+      "question": "Why can metaphyseal osteomyelitis lead to septic arthritis in the shoulder?",
+      "options": [
+        "The epiphyseal line is intracapsular",
+        "The joint lacks a synovial membrane",
+        "The joint capsule is thick",
+        "The labrum is not vascularized"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Part of the proximal humeral epiphyseal line is intracapsular.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.5554,
+      "question": "A defect between which two ligaments is relevant to anterior dislocation?",
+      "options": [
+        "Superior and middle glenohumeral ligaments",
+        "Middle and inferior glenohumeral ligaments",
+        "Coracohumeral and transverse humeral",
+        "Coracoacromial and glenohumeral"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A gap between the superior and middle bands is relevant to anterior dislocation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.173,
+      "question": "The coracohumeral ligament runs from the base of the coracoid process to which structure?",
+      "options": [
+        "Lesser tubercle",
+        "Greater tubercle",
+        "Surgical neck",
+        "Glenoid labrum"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It runs from the base of the coracoid process to the anterior greater tubercle.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.4148,
+      "question": "The transverse humeral ligament bridges the bicipital groove between which structures?",
+      "options": [
+        "Greater and lesser tubercles",
+        "Coracoid and acromion",
+        "Anatomical and surgical necks",
+        "Humeral head and glenoid"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It bridges the groove between the greater and lesser tubercles.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.5579,
+      "question": "What is the primary function of the coracoacromial ligament?",
+      "options": [
+        "Protect the superior joint",
+        "Prevent inferior dislocation",
+        "Deepen the glenoid cavity",
+        "Anchor the biceps tendon"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It protects the superior joint from above.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.517,
+      "question": "Which structure is NOT part of the coracoacromial arch?",
+      "options": [
+        "Coracoid process",
+        "Coracoacromial ligament",
+        "Acromion",
+        "Glenoid labrum"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The arch is formed by the coracoid process, coracoacromial ligament, and acromion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.8313,
+      "question": "What is prevented by the coracoacromial arch?",
+      "options": [
+        "Inferior dislocation",
+        "Superior humeral displacement",
+        "Anterior dislocation",
+        "Lateral displacement"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The arch prevents superior humeral displacement.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.859,
+      "question": "Which bursa is the largest in the body?",
+      "options": [
+        "Subscapular bursa",
+        "Subacromial bursa",
+        "Infraspinatus bursa",
+        "Olecranon bursa"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The subacromial (subdeltoid) bursa is the body's largest bursa.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.3218,
+      "question": "Which bursa lies between the subscapularis tendon and scapular neck?",
+      "options": [
+        "Subacromial bursa",
+        "Infraspinatus bursa",
+        "Subscapular bursa",
+        "Deltoid bursa"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The subscapular bursa lies between the subscapularis tendon and scapular neck.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.4946,
+      "question": "The infraspinatus bursa occasionally communicates with which structure?",
+      "options": [
+        "The joint cavity",
+        "The subacromial bursa",
+        "The bicipital groove",
+        "The subscapular bursa"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The infraspinatus bursa occasionally communicates with the joint cavity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.46,
+      "question": "Which nerve is related inferiorly to the shoulder joint?",
+      "options": [
+        "Axillary nerve",
+        "Radial nerve",
+        "Median nerve",
+        "Ulnar nerve"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The axillary nerve is listed as an inferior relation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.371,
+      "question": "Which muscle is NOT an anterior relation of the shoulder joint?",
+      "options": [
+        "Subscapularis",
+        "Coracobrachialis",
+        "Deltoid",
+        "Infraspinatus"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The infraspinatus is a posterior relation, not anterior.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.6675,
+      "question": "Which of the following supplies blood to the shoulder joint?",
+      "options": [
+        "Brachial artery",
+        "Suprascapular artery",
+        "Radial artery",
+        "Ulnar artery"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The suprascapular artery is listed as an arterial supply.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.539,
+      "question": "Which nerve supplies the shoulder joint?",
+      "options": [
+        "Musculocutaneous nerve",
+        "Radial nerve",
+        "Median nerve",
+        "Ulnar nerve"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The musculocutaneous nerve is listed as a nerve supply.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.238,
+      "question": "Which of the following is NOT a factor providing stability to the shoulder joint?",
+      "options": [
+        "Rotator cuff",
+        "Coracoacromial arch",
+        "Long head of biceps tendon",
+        "Glenoid cavity size"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The four factors are rotator cuff, coracoacromial arch, long head of biceps tendon, and glenoid labrum.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.1746,
+      "question": "How does the long head of the biceps tendon contribute to stability?",
+      "options": [
+        "It deepens the glenoid cavity",
+        "It resists upward shift of the humeral head",
+        "It forms a secondary socket",
+        "It pulls the humerus laterally"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It passes intracapsularly above the humeral head to resist upward shift.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.8674,
+      "question": "Which movement occurs in the transverse plane around a vertical axis?",
+      "options": [
+        "Flexion and extension",
+        "Abduction and adduction",
+        "Medial and lateral rotation",
+        "Circumduction"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Medial and lateral rotation occur in a transverse plane around a vertical axis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.409,
+      "question": "What is the normal range of flexion at the shoulder joint?",
+      "options": [
+        "45 degrees",
+        "60 degrees",
+        "90 degrees",
+        "180 degrees"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The text lists flexion as 90 degrees.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.022,
+      "question": "Which muscle is a main driver of shoulder flexion?",
+      "options": [
+        "Posterior deltoid",
+        "Anterior deltoid",
+        "Latissimus dorsi",
+        "Teres major"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Anterior deltoid and clavicular pectoralis major are main drivers.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.28,
+      "question": "What is the normal range of abduction at the shoulder?",
+      "options": [
+        "90 degrees",
+        "120 degrees",
+        "180 degrees",
+        "45 degrees"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The text lists abduction as 180 degrees.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.1804,
+      "question": "Which muscle is a main driver of shoulder adduction?",
+      "options": [
+        "Lateral deltoid",
+        "Supraspinatus",
+        "Sternocostal pectoralis major",
+        "Posterior deltoid"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Sternocostal pectoralis major and latissimus dorsi are main drivers.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.2266,
+      "question": "What is the normal range of medial rotation at the shoulder?",
+      "options": [
+        "45 degrees",
+        "55 degrees",
+        "90 degrees",
+        "180 degrees"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The text lists medial rotation as 55 degrees.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.9468,
+      "question": "Which muscle is the main driver of lateral rotation?",
+      "options": [
+        "Subscapularis",
+        "Pectoralis major",
+        "Posterior deltoid",
+        "Latissimus dorsi"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Posterior deltoid and infraspinatus are main drivers.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.2766,
+      "question": "What is required for abduction beyond 90 degrees up to 120 degrees?",
+      "options": [
+        "Scapular rotation",
+        "Humeral lateral rotation",
+        "Humeral medial rotation",
+        "Elbow flexion"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Lateral rotation clears the greater tubercle past the acromion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.1604,
+      "question": "In the mechanism of abduction, what is the humeral-to-scapular ratio?",
+      "options": [
+        "1:1",
+        "2:1",
+        "1:2",
+        "3:1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The text states a 2:1 humeral-to-scapular ratio.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.517,
+      "question": "Inferior dislocation of the shoulder most commonly risks injury to which nerve?",
+      "options": [
+        "Radial nerve",
+        "Axillary nerve",
+        "Median nerve",
+        "Ulnar nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Inferior dislocation risks the axillary nerve.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.4387,
+      "question": "Frozen shoulder typically occurs in which age group?",
+      "options": [
+        "10 to 20 years",
+        "20 to 30 years",
+        "40 to 60 years",
+        "70 to 80 years"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Frozen shoulder is common in ages 40 to 60.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.0369,
+      "question": "Painful arc syndrome in rotator cuff disorders occurs during which range of abduction?",
+      "options": [
+        "0 to 30 degrees",
+        "30 to 60 degrees",
+        "60 to 120 degrees",
+        "120 to 180 degrees"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Pain typically occurs during 60 to 120 degrees of abduction.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.157,
+      "question": "What is a positive Dawbarn's sign?",
+      "options": [
+        "Pain when pressing the deltoid below the acromion while the arm is adducted",
+        "Pain when the arm is abducted",
+        "Loss of sensation in the deltoid",
+        "Weakness in the biceps"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Pain on subacromial pressure disappears upon abduction as the bursa slips under the acromion (Dawbarn's sign).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.7559,
+      "question": "Where is the acromioclavicular joint located?",
+      "options": [
+        "2.5 cm lateral to the shoulder tip",
+        "2.5 cm medial to the shoulder tip",
+        "At the sternum",
+        "On the scapular spine"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is located 2.5 cm medial to the shoulder point.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.8318,
+      "question": "What type of joint is the acromioclavicular joint?",
+      "options": [
+        "Hinge",
+        "Plane synovial",
+        "Ball-and-socket",
+        "Saddle"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is a plane synovial joint.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.2388,
+      "question": "The joint cavity of the acromioclavicular joint is subdivided by what?",
+      "options": [
+        "A complete articular disc",
+        "An incomplete wedge-shaped articular disc",
+        "The glenoid labrum",
+        "A bursa"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is subdivided by an incomplete wedge-shaped articular disc.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.7104,
+      "question": "Which ligament is the strongest of the upper limb?",
+      "options": [
+        "Acromioclavicular ligament",
+        "Coracoclavicular ligament",
+        "Coracoacromial ligament",
+        "Costoclavicular ligament"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The coracoclavicular ligament is the strongest of the upper limb.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.1313,
+      "question": "What does the coracoclavicular ligament suspend?",
+      "options": [
+        "The head of the humerus",
+        "The scapula and upper limb",
+        "The clavicle to the sternum",
+        "The ribs to the spine"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It suspends the weight of the scapula and upper limb from the clavicle.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.4177,
+      "question": "What type of joint is the sternoclavicular joint?",
+      "options": [
+        "Hinge",
+        "Pivot",
+        "Saddle synovial",
+        "Ball-and-socket"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It is a saddle synovial joint.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.2253,
+      "question": "What prevents medial displacement of the clavicle at the sternoclavicular joint?",
+      "options": [
+        "The costoclavicular ligament",
+        "A strong articular disc",
+        "The interclavicular ligament",
+        "The coracoclavicular ligament"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A thick fibrocartilaginous articular disc stabilizes the joint.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.9155,
+      "question": "Which direction does the sternoclavicular joint most commonly dislocate?",
+      "options": [
+        "Posteriorly",
+        "Anteriorly",
+        "Superiorly",
+        "Inferiorly"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Anterior dislocation is more common because the costoclavicular ligament resists posterior displacement.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.897,
+      "question": "In individuals under 25 years of age, sternoclavicular injury often involves what?",
+      "options": [
+        "A true dislocation",
+        "A fracture through the clavicular growth plate",
+        "A torn articular disc",
+        "A fractured first rib"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Injuries under age 25 often involve the clavicular growth plate.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.6255,
+      "question": "Falling on an outstretched hand transmits force along which axis of the clavicle?",
+      "options": [
+        "Transverse axis",
+        "Short axis",
+        "Long axis",
+        "Sagittal axis"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Force is transmitted along the long axis of the clavicle, often causing a fracture rather than dislocation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.8381,
+      "question": "Dislocation of the acromioclavicular joint is commonly termed what?",
+      "options": [
+        "Frozen shoulder",
+        "Shoulder separation",
+        "Rotator cuff tear",
+        "Painful arc syndrome"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Severe acromioclavicular injury is often termed shoulder separation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.5833,
+      "question": "The scapulothoracic linkage is provided by which muscle?",
+      "options": [
+        "Trapezius",
+        "Serratus anterior",
+        "Latissimus dorsi",
+        "Rhomboid major"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The linkage is provided by the serratus anterior muscle.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796358450523.8516,
+      "question": "In the scapulohumeral rhythm, how many degrees of scapular rotation occur for every 2 degrees of glenohumeral motion?",
+      "options": [
+        "1 degree",
+        "2 degrees",
+        "3 degrees",
+        "4 degrees"
+      ],
+      "correctAnswer": 0,
+      "explanation": "There is 1 degree of scapular lateral rotation for every 2 degrees of glenohumeral motion.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
