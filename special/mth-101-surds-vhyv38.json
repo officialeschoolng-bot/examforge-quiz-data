@@ -3,7 +3,7 @@
   "title": "MTH 101: SURDS",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 0,
+  "totalQuestions": 30,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -15,5 +15,426 @@
     "shuffleOptions": true,
     "defaultTimePerQuestion": 60
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796412656823.4753,
+      "question": "Simplify: <b>√12</b>",
+      "options": [
+        "3√2",
+        "2√3",
+        "4√3",
+        "6"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Find the largest perfect square factor of 12, which is 4.<br><br>√12 = √(4 &times; 3) = <b>2√3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.275,
+      "question": "Simplify: <b>√125</b>",
+      "options": [
+        "5√5",
+        "25√5",
+        "5√25",
+        "10√5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Find the largest perfect square factor of 125, which is 25.<br><br>√125 = √(25 &times; 5) = <b>5√5</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.515,
+      "question": "Simplify: <b>√0.04</b>",
+      "options": [
+        "0.2",
+        "0.4",
+        "0.02",
+        "2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Convert the decimal to a fraction: 0.04 = 4/100.<br><br>√0.04 = √(4/100) = 2/10 = <b>0.2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.028,
+      "question": "Simplify: <b>4√45</b>",
+      "options": [
+        "4√(9 &times; 5)",
+        "12√5",
+        "20√9",
+        "8√15"
+      ],
+      "correctAnswer": 1,
+      "explanation": "First, simplify √45. Since 45 = 9 &times; 5, √45 = 3√5.<br><br>Now multiply by the outside coefficient: 4 &times; 3√5 = <b>12√5</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.7366,
+      "question": "Simplify: <b>√18</b>",
+      "options": [
+        "3√2",
+        "2√3",
+        "9√2",
+        "6√3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Find the largest perfect square factor of 18, which is 9.<br><br>√18 = √(9 &times; 2) = <b>3√2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.6855,
+      "question": "Express <b>5√6</b> as a single surd.",
+      "options": [
+        "√30",
+        "√56",
+        "√150",
+        "√300"
+      ],
+      "correctAnswer": 2,
+      "explanation": "To express a coefficient and surd as a single surd, square the coefficient and bring it inside the root.<br><br>5√6 = √(5² &times; 6) = √(25 &times; 6) = <b>√150</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.1096,
+      "question": "Express <b>11√3</b> as a single surd.",
+      "options": [
+        "√33",
+        "√121",
+        "√363",
+        "√1331"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Square the coefficient and bring it inside the root.<br><br>11√3 = √(11² &times; 3) = √(121 &times; 3) = <b>√363</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.8022,
+      "question": "Express <b>2m√n</b> as a single surd.",
+      "options": [
+        "√(2m<span style='vertical-align: super; font-size: 0.75em;'>2</span>n)",
+        "√(4m<span style='vertical-align: super; font-size: 0.75em;'>2</span>n)",
+        "√(4mn)",
+        "√(2mn)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Square the entire coefficient (2m) and bring it inside the root.<br><br>2m√n = √((2m)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &times; n) = √(4m<span style='vertical-align: super; font-size: 0.75em;'>2</span>n).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.2869,
+      "question": "Express <b>3√7</b> as a single surd.",
+      "options": [
+        "√21",
+        "√49",
+        "√63",
+        "√147"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Square the coefficient and bring it inside the root.<br><br>3√7 = √(3² &times; 7) = √(9 &times; 7) = <b>√63</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.527,
+      "question": "Which of the following is a 'like surd' to <b>5√2</b>?",
+      "options": [
+        "√3",
+        "√5",
+        "√8",
+        "√12"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Like surds have the same radicand (number under the root) after simplification.<br><br>Simplify each option:<br>• √8 = √(4 &times; 2) = 2√2<br>Since 2√2 has the same radicand as 5√2, <b>√8</b> is the like surd.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.5164,
+      "question": "Simplify: <b>2√3 + 7√3</b>",
+      "options": [
+        "9√3",
+        "9√6",
+        "14√3",
+        "9"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Since the radicands are the same, simply add the coefficients.<br><br>2 + 7 = 9, so the result is <b>9√3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.086,
+      "question": "Simplify: <b>5√2 + √18</b>",
+      "options": [
+        "5√20",
+        "23√2",
+        "8√2",
+        "8√20"
+      ],
+      "correctAnswer": 2,
+      "explanation": "First, simplify √18:<br>√18 = √(9 &times; 2) = 3√2.<br><br>Now add: 5√2 + 3√2 = <b>8√2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.5002,
+      "question": "Simplify: <b>√12 &minus; √3</b>",
+      "options": [
+        "√3",
+        "√9",
+        "2√3",
+        "3√3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "First, simplify √12:<br>√12 = √(4 &times; 3) = 2√3.<br><br>Now subtract: 2√3 &minus; √3 = <b>√3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.0647,
+      "question": "Simplify: <b>6√n &minus; √(4n) + √n</b>",
+      "options": [
+        "3√n",
+        "4√n",
+        "5√n",
+        "7√n"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Simplify √(4n) first:<br>√(4n) = 2√n.<br><br>Now substitute back: 6√n &minus; 2√n + √n = <b>5√n</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.792,
+      "question": "Simplify: <b>2√135 &minus; 2√60 + √15 &minus; √240</b>",
+      "options": [
+        "&minus;√15",
+        "3√15",
+        "&minus;2√15",
+        "5√15"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Simplify each term first:<br>• 2√135 = 2√(9 &times; 15) = 2(3√15) = 6√15<br>• 2√60 = 2√(4 &times; 15) = 2(2√15) = 4√15<br>• √240 = √(16 &times; 15) = 4√15<br><br>Substitute: 6√15 &minus; 4√15 + √15 &minus; 4√15<br>= (6 &minus; 4 + 1 &minus; 4)√15 = <b>&minus;√15</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.4072,
+      "question": "Evaluate: <b>√3 &times; √5</b>",
+      "options": [
+        "√8",
+        "√15",
+        "15",
+        "8"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The product of two square roots is the square root of their product.<br><br>√3 &times; √5 = √(3 &times; 5) = <b>√15</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.9714,
+      "question": "Evaluate: <b>√40 &times; √2.5</b>",
+      "options": [
+        "10",
+        "100",
+        "20",
+        "4"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Combine under one root:<br>√40 &times; √2.5 = √(40 &times; 2.5) = √100 = <b>10</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.0942,
+      "question": "Simplify: <b>3√5 &times; 7√2</b>",
+      "options": [
+        "10√21",
+        "21√10",
+        "21√7",
+        "10√10"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Multiply the whole numbers together and the numbers under the roots together.<br><br>(3 &times; 7) &times; √(5 &times; 2) = <b>21√10</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.672,
+      "question": "Simplify: <b>2√3 &times; 4√7 &times; 9√2</b>",
+      "options": [
+        "36√42",
+        "72√21",
+        "72√42",
+        "72√14"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Multiply all coefficients: 2 &times; 4 &times; 9 = 72.<br>Multiply all radicands: √(3 &times; 7 &times; 2) = √42.<br><br>Result: <b>72√42</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.4358,
+      "question": "Simplify: <b>√32 &times; √7</b>",
+      "options": [
+        "2√14",
+        "4√7",
+        "8√7",
+        "4√14"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Simplify √32 first:<br>√32 = √(16 &times; 2) = 4√2.<br><br>Now multiply: 4√2 &times; √7 = <b>4√14</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.964,
+      "question": "Simplify: <b>√3(√3 + √5)</b>",
+      "options": [
+        "3√15",
+        "3 + √15",
+        "3 + √8",
+        "√9 + √15"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Distribute √3 to both terms inside the bracket:<br><br>(√3 &times; √3) + (√3 &times; √5) = <b>3 + √15</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.4526,
+      "question": "Simplify: <b>(3√2 + 2√3)(√3 + 5√2)</b>",
+      "options": [
+        "36 + 13√6",
+        "13 + 36√6",
+        "36√6",
+        "6 + 13√6"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Expand using FOIL:<br>• First: 3√2 &times; √3 = 3√6<br>• Outer: 3√2 &times; 5√2 = 15 &times; 2 = 30<br>• Inner: 2√3 &times; √3 = 2 &times; 3 = 6<br>• Last: 2√3 &times; 5√2 = 10√6<br><br>Combine like terms: (30 + 6) + (3√6 + 10√6) = <b>36 + 13√6</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.387,
+      "question": "Simplify: <b>(√5 &minus; √2)(√5 + √2)</b>",
+      "options": [
+        "√3",
+        "7",
+        "3",
+        "5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "This is a difference of two squares: (a &minus; b)(a + b) = a² &minus; b².<br><br>(√5)² &minus; (√2)² = 5 &minus; 2 = <b>3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.1982,
+      "question": "Simplify: <b>(3√7 + √7)(3√7 &minus; √7)</b>",
+      "options": [
+        "14",
+        "49",
+        "63",
+        "56"
+      ],
+      "correctAnswer": 3,
+      "explanation": "First combine the terms inside the brackets:<br>(4√7)(2√7)<br><br>Multiply coefficients and radicands:<br>(4 &times; 2) &times; (√7 &times; √7) = 8 &times; 7 = <b>56</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.9678,
+      "question": "What is the conjugate of the surd <b>2 &minus; √3</b>?",
+      "options": [
+        "&minus;2 + √3",
+        "2 &minus; √3",
+        "2 + √3",
+        "&minus;2 &minus; √3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The conjugate of a binomial surd is found by changing the sign between the two terms.<br><br>Therefore, the conjugate of (2 &minus; √3) is <b>2 + √3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.219,
+      "question": "Rationalize: <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>√3</span></span></b>",
+      "options": [
+        "√3",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>√3</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "3√3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Multiply numerator and denominator by √3:<br><br>(1 &times; √3) / (√3 &times; √3) = <b>√3 / 3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.4028,
+      "question": "Rationalize: <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>6</span><span style='display:block;padding:0 .35em;'>√7</span></span></b>",
+      "options": [
+        "6√7",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>6√7</span><span style='display:block;padding:0 .35em;'>7</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>6</span><span style='display:block;padding:0 .35em;'>7</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>√7</span><span style='display:block;padding:0 .35em;'>7</span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Multiply numerator and denominator by √7:<br><br>(6 &times; √7) / (√7 &times; √7) = <b>6√7 / 7</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.6487,
+      "question": "Rationalize: <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>√18</span></span></b>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5√18</span><span style='display:block;padding:0 .35em;'>18</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5√2</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5√2</span><span style='display:block;padding:0 .35em;'>6</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>√2</span><span style='display:block;padding:0 .35em;'>6</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Simplify the surd first: √18 = √(9 &times; 2) = 3√2.<br>The fraction becomes 5 / (3√2).<br><br>Multiply numerator and denominator by √2:<br>(5 &times; √2) / (3√2 &times; √2) = 5√2 / (3 &times; 2) = <b>5√2 / 6</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.1082,
+      "question": "Rationalize: <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3 + √5</span></span></b>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3 + √5</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3 &minus; √5</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3 &minus; √5</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "3 &minus; √5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Multiply numerator and denominator by the conjugate (3 &minus; √5):<br><br>Numerator: 1 &times; (3 &minus; √5) = 3 &minus; √5<br>Denominator: (3 + √5)(3 &minus; √5) = 3² &minus; (√5)² = 9 &minus; 5 = 4<br><br>Result: <b>(3 &minus; √5) / 4</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796412656823.0967,
+      "question": "Given that <b>√2 = 1.414</b>, evaluate <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>√2</span></span></b> (correct to 3 decimal places).",
+      "options": [
+        "0.500",
+        "1.414",
+        "0.707",
+        "0.700"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Rationalize the denominator first:<br><br>1 / √2 = (1 &times; √2) / (√2 &times; √2) = √2 / 2.<br><br>Now substitute the value √2 = 1.414:<br>1.414 / 2 = <b>0.707</b>.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
