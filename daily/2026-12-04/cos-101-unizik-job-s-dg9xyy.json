@@ -3,16 +3,718 @@
   "title": "COS 101  ( UNIZIK ) : JOB SPECIALIZATIONS FOR COMPUTING PROFESSIONALS",
   "subject": "COS 101",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 24,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 24
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796408646852.5305,
+      "question": "Which field involves creating and maintaining applications and systems software?",
+      "options": [
+        "Cybersecurity",
+        "Web Development",
+        "Data Science",
+        "Software Dev"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Software developers create and maintain applications and systems software.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.7544,
+      "question": "Which field analyzes data to uncover trends and insights?",
+      "options": [
+        "Data Science",
+        "Cybersecurity",
+        "Cloud Computing",
+        "Project Management"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Data scientists analyze data to uncover trends and insights using statistics and machine learning.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.7446,
+      "question": "Which programming languages are commonly used by software developers?",
+      "options": [
+        "Java and Python",
+        "HTML and CSS",
+        "SQL and NoSQL",
+        "React and Angular"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Software developers require skills in programming languages like Java, Python, and C++.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.0393,
+      "question": "Which tools are used by AI and machine learning specialists?",
+      "options": [
+        "Docker and Jenkins",
+        "React and Angular",
+        "TensorFlow",
+        "AWS and Azure"
+      ],
+      "correctAnswer": 2,
+      "explanation": "AI and ML specialists require familiarity with tools like TensorFlow and PyTorch.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.1487,
+      "question": "What do IT support specialists primarily do to ensure systems run smoothly?",
+      "options": [
+        "Write code",
+        "Design websites",
+        "Troubleshoot",
+        "Analyze data"
+      ],
+      "correctAnswer": 2,
+      "explanation": "IT support specialists maintain and troubleshoot IT systems to ensure they run smoothly.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.0142,
+      "question": "Which skills are essential for web developers?",
+      "options": [
+        "R and Python",
+        "Java and C++",
+        "HTML and CSS",
+        "SQL and NoSQL"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Web developers need skills in HTML, CSS, JavaScript, and web development frameworks.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.7205,
+      "question": "What do cloud computing professionals manage and optimize?",
+      "options": [
+        "Cloud resources",
+        "Circuit boards",
+        "Project schedules",
+        "Security protocols"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Cloud computing professionals manage and optimize cloud-based resources and services.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.1504,
+      "question": "What do computer hardware engineers design and test?",
+      "options": [
+        "Databases",
+        "Processors",
+        "Web designs",
+        "Networks"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Hardware engineers design and test computer components like processors and circuit boards.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.469,
+      "question": "What do database administrators manage to ensure data integrity?",
+      "options": [
+        "Network setup",
+        "Databases",
+        "Circuit boards",
+        "Cloud resources"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Database administrators manage and optimize databases to ensure data integrity and performance.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.119,
+      "question": "What do IT project managers oversee?",
+      "options": [
+        "Code writing",
+        "Data mining",
+        "Project plans",
+        "System setup"
+      ],
+      "correctAnswer": 2,
+      "explanation": "IT project managers oversee the planning, execution, and completion of projects.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.614,
+      "question": "What do computing professionals develop for the healthcare industry?",
+      "options": [
+        "Telemedicine",
+        "Trading algos",
+        "E-commerce",
+        "Video games"
+      ],
+      "correctAnswer": 0,
+      "explanation": "They develop electronic health records, telemedicine platforms, and health information systems.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.6814,
+      "question": "What do computing professionals create to secure financial services?",
+      "options": [
+        "E-commerce",
+        "Video games",
+        "Smart grids",
+        "Banking systems"
+      ],
+      "correctAnswer": 3,
+      "explanation": "They create secure online banking systems, financial management software, and trading algorithms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.2996,
+      "question": "What do computing professionals develop for retail?",
+      "options": [
+        "Telemedicine",
+        "E-commerce",
+        "Smart grids",
+        "Video games"
+      ],
+      "correctAnswer": 1,
+      "explanation": "They develop e-commerce platforms, inventory management systems, and personalized marketing algorithms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.405,
+      "question": "Which technologies are implemented for smart manufacturing?",
+      "options": [
+        "IoT and robotics",
+        "E-commerce",
+        "Telemedicine",
+        "Video games"
+      ],
+      "correctAnswer": 0,
+      "explanation": "They implement automation, robotics, and IoT for smart manufacturing to improve efficiency.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.7466,
+      "question": "What do computing professionals create to expand access to education?",
+      "options": [
+        "Trading algos",
+        "Video games",
+        "Smart grids",
+        "E-learning"
+      ],
+      "correctAnswer": 3,
+      "explanation": "They create educational software and online learning platforms to expand access to education.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.646,
+      "question": "What do computing professionals develop to revolutionize entertainment delivery?",
+      "options": [
+        "Video games",
+        "E-commerce",
+        "Smart grids",
+        "Telemedicine"
+      ],
+      "correctAnswer": 0,
+      "explanation": "They develop video games, animation software, and streaming platforms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.634,
+      "question": "What do computing professionals design to enhance safety and efficiency in transport?",
+      "options": [
+        "Smart grids",
+        "E-commerce",
+        "Intelligent systems",
+        "Telemedicine"
+      ],
+      "correctAnswer": 2,
+      "explanation": "They design intelligent transportation systems, develop autonomous vehicles, and optimize logistics.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.382,
+      "question": "What do computing professionals analyze to support policy-making in government?",
+      "options": [
+        "Code",
+        "Data",
+        "Systems",
+        "Networks"
+      ],
+      "correctAnswer": 1,
+      "explanation": "They analyze data for policy-making, improving public services and national security.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646854.9048,
+      "question": "What is the main goal of a DevOps engineer?",
+      "options": [
+        "Write code",
+        "Analyze data",
+        "Design hardware",
+        "Bridge dev and IT"
+      ],
+      "correctAnswer": 3,
+      "explanation": "DevOps engineers bridge the gap between software development and IT operations.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.37,
+      "question": "What do cloud architects design and manage?",
+      "options": [
+        "Cloud strategy",
+        "Code bases",
+        "Data mining",
+        "Security audits"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Cloud architects design and manage an organization's cloud computing strategy.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.6667,
+      "question": "What is the main focus of IoT specialists?",
+      "options": [
+        "Connect devices",
+        "Analyze data",
+        "Write code",
+        "Design hardware"
+      ],
+      "correctAnswer": 0,
+      "explanation": "IoT specialists focus on the development and management of Internet of Things devices and systems.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.608,
+      "question": "Why is continuous learning important for computing professionals?",
+      "options": [
+        "Stay relevant",
+        "Increase salary",
+        "Get promoted",
+        "Reduce work"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Continuous learning ensures professionals stay relevant and competitive.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.8884,
+      "question": "Which term describes the basic unit of quantum computing?",
+      "options": [
+        "Bit",
+        "Qubit",
+        "Byte",
+        "Node"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Quantum computing leverages qubits, which can represent and process information in multiple states simultaneously.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.603,
+      "question": "What was blockchain originally designed for?",
+      "options": [
+        "Cryptocurrencies",
+        "Smart contracts",
+        "Supply chains",
+        "Healthcare"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Blockchain was originally designed for cryptocurrencies like Bitcoin.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.9,
+      "question": "What does 5G offer compared to its predecessors?",
+      "options": [
+        "Faster speeds",
+        "Lower power",
+        "Higher cost",
+        "Less security"
+      ],
+      "correctAnswer": 0,
+      "explanation": "5G offers faster speeds, lower latency, and greater connectivity than its predecessors.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.546,
+      "question": "What does General AI aim to achieve?",
+      "options": [
+        "Human-like AI",
+        "Faster calculations",
+        "Better algorithms",
+        "Lower power use"
+      ],
+      "correctAnswer": 0,
+      "explanation": "General AI refers to AI systems with generalized learning capabilities similar to human intelligence.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.157,
+      "question": "Which challenge involves addressing inherent biases in AI algorithms?",
+      "options": [
+        "Job displacement",
+        "Bias in AI",
+        "AI regulations",
+        "Data privacy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Addressing inherent biases in AI algorithms is crucial to ensure fairness and inclusivity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.8406,
+      "question": "What does IoT connect to the internet to collect and exchange data?",
+      "options": [
+        "Financial data",
+        "Medical records",
+        "Smart contracts",
+        "Devices"
+      ],
+      "correctAnswer": 3,
+      "explanation": "IoT connects physical devices to the internet, enabling them to collect and exchange data.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.3484,
+      "question": "Which challenge involves ensuring protection of connected devices from cyber threats?",
+      "options": [
+        "Interoperability",
+        "Security",
+        "Data management",
+        "Scalability"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Security is a major challenge in IoT, involving the protection of connected devices from cyber threats.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.0808,
+      "question": "Which challenge relates to handling a large number of blockchain transactions efficiently?",
+      "options": [
+        "Scalability",
+        "Energy consumption",
+        "Regulatory issues",
+        "Data privacy"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Scalability involves enhancing blockchain's ability to handle a large number of transactions efficiently.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.6836,
+      "question": "What is a potential application of quantum computing in security?",
+      "options": [
+        "Cryptography",
+        "Material science",
+        "Complex sims",
+        "Data mining"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Quantum computing has potential applications in cryptography, including developing unbreakable encryption methods.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.784,
+      "question": "What does Extended Reality (XR) encompass?",
+      "options": [
+        "AI and ML",
+        "IoT and 5G",
+        "SQL and NoSQL",
+        "AR and VR"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Extended Reality encompasses augmented reality (AR), virtual reality (VR), and mixed reality (MR).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.704,
+      "question": "Which sector uses XR for virtual surgeries and remote consultations?",
+      "options": [
+        "Healthcare",
+        "Education",
+        "Entertainment",
+        "Retail"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In healthcare, XR enables virtual surgeries, remote consultations, and training simulations.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.2253,
+      "question": "What does AI ethics primarily focus on developing?",
+      "options": [
+        "Fair AI systems",
+        "Faster algorithms",
+        "Cheaper hardware",
+        "Larger datasets"
+      ],
+      "correctAnswer": 0,
+      "explanation": "AI ethics focuses on developing fair, transparent, and accountable AI systems that avoid biases.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.9329,
+      "question": "What term describes the gap between those with and without access to modern technology?",
+      "options": [
+        "Digital divide",
+        "Digital gap",
+        "Tech gap",
+        "Tech divide"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The digital divide is the gap between those with access to modern technologies and those without.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.1707,
+      "question": "What does green computing aim to reduce?",
+      "options": [
+        "Energy costs",
+        "Data storage",
+        "Network traffic",
+        "Eco footprint"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Green computing emphasizes environmentally sustainable practices, aiming to reduce the ecological footprint of technology.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.0107,
+      "question": "Which trend involves developing hardware and software that consume less power?",
+      "options": [
+        "E-waste management",
+        "Green data centers",
+        "Cloud computing",
+        "Efficient tech"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Energy-efficient technologies involve developing hardware and software that consume less power.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.9172,
+      "question": "Which technology is expected to become more pervasive in personalized healthcare?",
+      "options": [
+        "AI and ML",
+        "Blockchain",
+        "5G",
+        "Quantum"
+      ],
+      "correctAnswer": 0,
+      "explanation": "AI and machine learning are expected to become more pervasive, with applications in personalized healthcare.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.3428,
+      "question": "Which typical project is associated with Software Development?",
+      "options": [
+        "Web design",
+        "Data mining",
+        "App development",
+        "Security audits"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Typical projects for software development include application development, software design, and debugging.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.543,
+      "question": "Which typical project is associated with Cybersecurity?",
+      "options": [
+        "Data mining",
+        "Web design",
+        "App development",
+        "Security audits"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Typical projects for cybersecurity include security audits, vulnerability assessments, and incident response.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.7297,
+      "question": "Which typical project is associated with Data Science?",
+      "options": [
+        "Data mining",
+        "Web design",
+        "Network setup",
+        "App development"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Typical projects for data science include data mining, predictive analytics, and big data processing.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.902,
+      "question": "Which typical project is associated with Network Administration?",
+      "options": [
+        "Data mining",
+        "Web design",
+        "App development",
+        "Network setup"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Typical projects for network administration include network setup, systems monitoring, and IT infrastructure management.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.6992,
+      "question": "Which typical project is associated with Project Management?",
+      "options": [
+        "Data mining",
+        "Web design",
+        "Network setup",
+        "Scheduling"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Typical projects for project management include project scheduling, resource allocation, and project lifecycle management.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.0017,
+      "question": "What do cybersecurity professionals use to protect systems?",
+      "options": [
+        "Data tools",
+        "Web frameworks",
+        "Security tools",
+        "Circuit boards"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Cybersecurity professionals protect systems and data by implementing security measures and responding to breaches.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.7812,
+      "question": "Which role involves managing and optimizing cloud-based resources?",
+      "options": [
+        "Web developer",
+        "Data scientist",
+        "Hardware engineer",
+        "Cloud pro"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Cloud computing professionals manage and optimize cloud-based resources and services.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.907,
+      "question": "What do web developers ensure for a good user experience?",
+      "options": [
+        "Function well",
+        "Data privacy",
+        "Cloud scaling",
+        "Hardware speed"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Web developers build and maintain websites, ensuring they function well and provide a good user experience.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.5105,
+      "question": "What is the primary role of database administrators?",
+      "options": [
+        "Web design",
+        "Code writing",
+        "Network setup",
+        "Data integrity"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Database administrators manage and optimize databases to ensure data integrity and performance.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.0347,
+      "question": "Which technology provides a decentralized and distributed ledger?",
+      "options": [
+        "Blockchain",
+        "AI",
+        "IoT",
+        "5G"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Blockchain is a decentralized, distributed ledger technology that ensures transparency and security in transactions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.3208,
+      "question": "What does DeFi stand for in the context of blockchain?",
+      "options": [
+        "Decentralized Finance",
+        "Digital Financial System",
+        "Decentralized Filing System",
+        "Digital File Management"
+      ],
+      "correctAnswer": 0,
+      "explanation": "DeFi stands for decentralized finance, leveraging blockchain's transparency and security.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796408646855.196,
+      "question": "What will create new opportunities for innovation and collaboration according to futurists?",
+      "options": [
+        "Lower costs",
+        "Less data",
+        "Tech fusion",
+        "More regulations"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The convergence of technologies, such as AI, IoT, and XR, will create new opportunities for innovation and collaboration.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
