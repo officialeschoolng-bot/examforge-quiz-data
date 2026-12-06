@@ -1,0 +1,297 @@
+{
+  "title": "MECHANICS",
+  "questions": [
+    {
+      "id": 1796557054304.675,
+      "question": "Which two independent motions combine to produce projectile motion?",
+      "options": [
+        "Horizontal constant velocity and vertical acceleration",
+        "Horizontal acceleration and vertical constant velocity",
+        "Both constant velocity",
+        "Both uniform acceleration"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Projectile motion is a combination of <b>constant velocity in the horizontal direction</b> (since no horizontal force acts, ignoring air resistance) and <b>constant downward acceleration due to gravity in the vertical direction</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054304.5737,
+      "question": "The path of a projectile under gravity alone is:",
+      "options": [
+        "Circular",
+        "Parabolic",
+        "Straight",
+        "Elliptical"
+      ],
+      "correctAnswer": 1,
+      "explanation": "When air resistance is neglected, the only force acting on a projectile is gravity. Eliminating time from the kinematic equations gives y = ax − bx², which is the equation of a <b>parabola</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.3308,
+      "question": "For a projectile launched at angle θ, the horizontal component of initial velocity is:",
+      "options": [
+        "u sinθ",
+        "u tanθ",
+        "u cosθ",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>u</span><span style='display:block;padding:0 .35em;'>cosθ</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The initial velocity u is resolved into two components. The horizontal component is adjacent to the angle θ, so it is calculated using cosine: <b>u cosθ</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.2507,
+      "question": "At the maximum height of a projectile, the vertical component of velocity is:",
+      "options": [
+        "Maximum",
+        "Zero",
+        "Equal to horizontal component",
+        "Negative"
+      ],
+      "correctAnswer": 1,
+      "explanation": "At the highest point of its trajectory, the projectile stops rising and is momentarily at rest in the vertical direction before it begins to fall. Therefore, the <b>vertical component of velocity is zero</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.5425,
+      "question": "The time of flight for a projectile on level ground is given by:",
+      "options": [
+        "T = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>u sinθ</span><span style='display:block;padding:0 .35em;'>g</span></span>",
+        "T = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2u cosθ</span><span style='display:block;padding:0 .35em;'>g</span></span>",
+        "T = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>u cosθ</span><span style='display:block;padding:0 .35em;'>g</span></span>",
+        "T = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2u sinθ</span><span style='display:block;padding:0 .35em;'>g</span></span>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The total time of flight is twice the time taken to reach the maximum height. The time to reach max height is u<sub>y</sub> / g. Since u<sub>y</sub> = u sinθ, the total time is <b>T = 2u sinθ / g</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.6777,
+      "question": "The maximum height attained by a projectile is given by:",
+      "options": [
+        "H = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>u<sup>2</sup> sin<sup>2</sup>θ</span><span style='display:block;padding:0 .35em;'>2g</span></span>",
+        "H = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>u<sup>2</sup> cos<sup>2</sup>θ</span><span style='display:block;padding:0 .35em;'>2g</span></span>",
+        "H = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>u<sup>2</sup> sin2θ</span><span style='display:block;padding:0 .35em;'>g</span></span>",
+        "H = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>u<sup>2</sup></span><span style='display:block;padding:0 .35em;'>2g</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Using the kinematic equation v<sup>2</sup> = u<sup>2</sup> + 2as. At maximum height, final velocity v = 0, acceleration a = -g, and initial vertical velocity u = u sinθ.<br>0 = (u sinθ)<sup>2</sup> - 2gH<br>H = <b>(u<sup>2</sup> sin<sup>2</sup>θ) / (2g)</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.932,
+      "question": "The horizontal range of a projectile on level ground is maximum at which angle?",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The range R is given by R = (u<sup>2</sup> sin2θ) / g. The range is maximum when sin2θ is maximum (which is 1).<br>sin2θ = 1 implies 2θ = 90°, so <b>θ = 45°</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.5183,
+      "question": "Which statement about the horizontal velocity of a projectile is correct?",
+      "options": [
+        "It changes continuously",
+        "It becomes zero at maximum height",
+        "It remains constant",
+        "It increases with time"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Neglecting air resistance, there are no horizontal forces acting on a projectile. Therefore, according to Newton's first law, the <b>horizontal velocity remains constant</b> throughout the flight.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.018,
+      "question": "For a projectile launched horizontally from a height, the initial vertical velocity is:",
+      "options": [
+        "u",
+        "u cosθ",
+        "u sinθ",
+        "Zero"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A horizontal launch means the initial velocity vector is directed entirely along the x-axis. Therefore, the <b>initial vertical velocity is zero</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.5325,
+      "question": "A projectile is launched horizontally from a cliff of height 20 m with a speed of 10 m/s. What is the time to hit the ground? Take g = 10 m/s².",
+      "options": [
+        "1 s",
+        "2 s",
+        "3 s",
+        "4 s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Use the vertical motion equation: s = u<sub>y</sub>t + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>gt<sup>2</sup><br>Since launched horizontally, u<sub>y</sub> = 0.<br>20 = 0 + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>(10)t<sup>2</sup><br>20 = 5t<sup>2</sup><br>t<sup>2</sup> = 4<br>t = <b>2 s</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.647,
+      "question": "Uniform circular motion occurs when an object moves in a circle with:",
+      "options": [
+        "Constant velocity",
+        "Constant speed",
+        "Constant acceleration",
+        "Changing speed"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<b>Uniform circular motion</b> means moving along a circular path at a <b>constant speed</b>. Note that velocity is not constant because its direction changes continuously.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.602,
+      "question": "Centripetal acceleration is directed:",
+      "options": [
+        "Tangentially",
+        "Away from the center",
+        "Toward the center",
+        "Along the path"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Centripetal means 'center-seeking'. The acceleration required to keep an object moving in a circle is always directed <b>toward the center</b> of the circular path.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.7998,
+      "question": "The formula for centripetal acceleration is:",
+      "options": [
+        "a<sub>c</sub> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>v</span><span style='display:block;padding:0 .35em;'>r</span></span>",
+        "a<sub>c</sub> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>v<sup>2</sup></span><span style='display:block;padding:0 .35em;'>r</span></span>",
+        "a<sub>c</sub> = vr",
+        "a<sub>c</sub> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>r<sup>2</sup></span><span style='display:block;padding:0 .35em;'>v</span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The magnitude of centripetal acceleration is given by the formula <b>a<sub>c</sub> = v<sup>2</sup> / r</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.7961,
+      "question": "Centripetal force is given by:",
+      "options": [
+        "F<sub>c</sub> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>mv</span><span style='display:block;padding:0 .35em;'>r</span></span>",
+        "F<sub>c</sub> = mvr",
+        "F<sub>c</sub> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>mr</span><span style='display:block;padding:0 .35em;'>v</span></span>",
+        "F<sub>c</sub> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>mv<sup>2</sup></span><span style='display:block;padding:0 .35em;'>r</span></span>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "According to Newton's Second Law (F = ma), the centripetal force is mass times centripetal acceleration:<br><b>F<sub>c</sub> = mv<sup>2</sup> / r</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.033,
+      "question": "The relationship between linear speed v and angular speed ω is:",
+      "options": [
+        "v = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>ω</span><span style='display:block;padding:0 .35em;'>r</span></span>",
+        "v = ωr",
+        "v = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>r</span><span style='display:block;padding:0 .35em;'>ω</span></span>",
+        "v = ω<sup>2</sup>r"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The linear speed of a point on a rotating body is the product of its angular speed and the radius of its circular path: <b>v = ωr</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.7124,
+      "question": "The SI unit of angular speed is:",
+      "options": [
+        "m/s",
+        "m/s²",
+        "rad/s",
+        "rad/s²"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Angular speed is the rate of change of angular displacement with respect to time. Since angular displacement is measured in radians, the SI unit is <b>rad/s</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.396,
+      "question": "The period T of revolution is related to angular speed by:",
+      "options": [
+        "ω = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2π</span><span style='display:block;padding:0 .35em;'>T</span></span>",
+        "ω = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>T</span><span style='display:block;padding:0 .35em;'>2π</span></span>",
+        "ω = 2πT",
+        "ω = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>T</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The period T is the time taken to complete one full revolution (an angular displacement of 2π radians).<br>Angular speed = total angle / time, so <b>ω = 2π / T</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.2915,
+      "question": "Tangential acceleration is due to change in:",
+      "options": [
+        "Direction of velocity",
+        "Magnitude of velocity",
+        "Both magnitude and direction",
+        "Neither"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Tangential acceleration acts along the tangent to the circular path. It is responsible for changing the <b>magnitude of velocity</b> (i.e., speed).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.2078,
+      "question": "Radial acceleration is given by:",
+      "options": [
+        "a<sub>r</sub> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>dv</span><span style='display:block;padding:0 .35em;'>dt</span></span>",
+        "a<sub>r</sub> = rα",
+        "a<sub>r</sub> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>v</span><span style='display:block;padding:0 .35em;'>r</span></span>",
+        "a<sub>r</sub> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>v<sup>2</sup></span><span style='display:block;padding:0 .35em;'>r</span></span>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Radial (centripetal) acceleration is directed toward the center of the circle and its magnitude is given by <b>a<sub>r</sub> = v<sup>2</sup> / r</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796557054305.266,
+      "question": "In non-uniform circular motion, the total acceleration is:",
+      "options": [
+        "Only radial",
+        "Only tangential",
+        "The vector sum of radial and tangential",
+        "Zero"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In non-uniform circular motion, the speed is changing (requiring tangential acceleration) and the direction is changing (requiring radial acceleration). The total acceleration is the <b>vector sum of radial and tangential</b> accelerations.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ],
+  "settings": {
+    "canChangeTime": false,
+    "canPracticeMode": false,
+    "canSeeCorrection": false,
+    "canRetake": true,
+    "passMark": 50,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 60
+  },
+  "defaultTimePerQuestion": 60,
+  "totalQuestions": 20
+}
