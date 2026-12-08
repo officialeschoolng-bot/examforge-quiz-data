@@ -3,16 +3,718 @@
   "title": "CHM 101 : ATOMIC STRUCTURE",
   "subject": "CHM 101",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 42,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 42
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796754293566.1804,
+      "question": "The first experimentally based theory of atomic structure was proposed by John Dalton in which year?",
+      "options": [
+        "1919",
+        "1808",
+        "1897",
+        "1932"
+      ],
+      "correctAnswer": 1,
+      "explanation": "John Dalton proposed the first experimentally based theory of atomic structure in 1808.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293566.819,
+      "question": "Dalton's atomic theory states that all matter consists of tiny particles called which of the following?",
+      "options": [
+        "Ions",
+        "Molecules",
+        "Atoms",
+        "Protons"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The first postulate of Dalton's theory states that all matter consists of tiny particles called atoms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293566.1885,
+      "question": "According to Dalton's atomic theory, atoms of different elements have which characteristic?",
+      "options": [
+        "Same mass",
+        "Same volume",
+        "Identical properties",
+        "Differ in properties"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Dalton postulated that atoms of different elements have different properties.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.4824,
+      "question": "Dalton proposed that atoms combine in which type of ratio?",
+      "options": [
+        "Whole number ratio",
+        "Variable ratio",
+        "Decimal ratio",
+        "Fractional ratio"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Atoms combine in a simple whole number ratio, according to Dalton's theory.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.7324,
+      "question": "Chemical changes taking place in an atom involve the joining, separation, or rearrangement of which particles?",
+      "options": [
+        "Electrons",
+        "Protons",
+        "Neutrons",
+        "Nuclei"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Dalton stated that chemical changes involve joining, separation, or rearrangement of electrons in atoms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.3452,
+      "question": "Which discovery proved that Dalton's postulate stating atoms cannot be created or destroyed is incorrect?",
+      "options": [
+        "The electron",
+        "The neutron",
+        "Fusion",
+        "The proton"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The discovery of nuclear fusion and fission showed that old atoms are consumed while new ones are formed.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.4595,
+      "question": "The discovery of isotopes invalidated Dalton's claim that all atoms of a particular element have which feature?",
+      "options": [
+        "Same charge",
+        "Identical traits",
+        "Same size",
+        "Same mass"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Isotopes have different masses but the same chemical properties, invalidating the claim that all atoms of an element are identical.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.086,
+      "question": "Which carbon isotope is applicable in radioactive dating due to its radioactive nature?",
+      "options": [
+        "¹²C",
+        "¹³C",
+        "¹⁴C",
+        "¹⁶C"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The ¹⁴C isotope is used in radioactive dating because of its radioactive nature, unlike ¹²C.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.9033,
+      "question": "J.J. Thomson's cathode rays experiment led to the discovery of which fundamental particle?",
+      "options": [
+        "Proton",
+        "Neutron",
+        "Electron",
+        "Nucleus"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The existence of the electron was made known through the study of electric discharge in the cathode ray discharge tube.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.6648,
+      "question": "A discharge tube contains electrodes connected to a high voltage and is partially evacuated using which device?",
+      "options": [
+        "Vacuum pump",
+        "Centrifuge",
+        "Spectrometer",
+        "Thermometer"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The tube is partially evacuated via a vacuum pump to create low pressure.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.715,
+      "question": "When the pressure in the discharge tube is reduced to about 0.01 mmHg, the glass of the tube does which of the following?",
+      "options": [
+        "Crack",
+        "Fluoresce",
+        "Melt",
+        "Turn black"
+      ],
+      "correctAnswer": 1,
+      "explanation": "When the pressure is reduced to about 0.01 mmHg, the glass of the tube fluoresces as a result of the rays from the cathode bombarding the glass.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.3032,
+      "question": "Since cathode rays are deflected towards the positive plate in an electric field, they are considered to be which type of particles?",
+      "options": [
+        "Neutral",
+        "Positively charged",
+        "Uncharged",
+        "Negatively charged"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Cathode rays are deflected toward the positive plate, indicating they are streams of minute particles that are negatively charged.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.7974,
+      "question": "Which scientist showed in 1897 that cathode rays travelled in straight lines and were deflected by magnetic and electric fields?",
+      "options": [
+        "J.J. Thomson",
+        "R.A. Millikan",
+        "Goldstein",
+        "Chadwick"
+      ],
+      "correctAnswer": 0,
+      "explanation": "J.J. Thomson (1897) demonstrated the properties of cathode rays, including their deflection in fields.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.3655,
+      "question": "Cathode rays produce which type of radiation when they strike a metallic object?",
+      "options": [
+        "Gamma rays",
+        "X-rays",
+        "Microwaves",
+        "Ultraviolet rays"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A property of cathode rays is that they produce X-rays when they strike a metallic object.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.377,
+      "question": "J.J. Thomson used a modified cathode ray tube to determine the charge to mass ratio of the electron. Which substance was used as the fluorescent screen in this tube?",
+      "options": [
+        "Sodium chloride",
+        "Calcium carbonate",
+        "Zinc sulphide",
+        "Copper sulphate"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Zinc sulphide (ZnS) is the fluorescent substance used to cause bright spots by electrons for easy delineation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.989,
+      "question": "In the modified cathode ray tube, a magnetic field of known strength is applied to return the deflected electron spot to its original position in order to calculate which quantity?",
+      "options": [
+        "Mass",
+        "Speed",
+        "Charge",
+        "Radius"
+      ],
+      "correctAnswer": 1,
+      "explanation": "By balancing the magnetic and electric fields, the velocity of the electron can be calculated from the strength of the magnetic field.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.7444,
+      "question": "Which scientist determined the charge to mass ratio experimentally using an oil drop experiment?",
+      "options": [
+        "J.J. Thomson",
+        "Millikan",
+        "Rutherford",
+        "Chadwick"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The measurement of the charge to mass ratio had been determined experimentally by R.A. Millikan using the oil drop experiment.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.3992,
+      "question": "In the electron force balance equation, Mv²/r represents which force?",
+      "options": [
+        "Magnetic force",
+        "Electric force",
+        "Gravitational force",
+        "Centrifugal force"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The term Mv²/r represents the centrifugal force acting on the electron moving in a circular path.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.0312,
+      "question": "The ratio of charge to mass (e/m) of an electron is experimentally determined to have which value?",
+      "options": [
+        "1.76 × 10⁸ C/g",
+        "1.60 × 10⁻¹⁹ C/g",
+        "9.11 × 10⁻²⁸ C/g",
+        "6.67 × 10⁻¹¹ C/g"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Using the procedure, the ratio e/m has the value 1.76 × 10⁸ C/g.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.0488,
+      "question": "Calculate the electric field strength given e/m = 1.76 × 10⁸ C/g, magnetic field B = 2.5 T, and radius r = 0.05 m.",
+      "options": [
+        "2.2 × 10⁹ V/m",
+        "5.5 × 10⁹ V/m",
+        "1.76 × 10⁸ V/m",
+        "4.5 × 10⁷ V/m"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Using E = (e/m) × B²r, we get E = (1.76 × 10⁸) × (2.5)² × 0.05 = 5.5 × 10⁹ V/m.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.9429,
+      "question": "Calculate the velocity of the electron if the electric field strength is 5.5 × 10⁹ V/m and the magnetic field strength is 2.5 T.",
+      "options": [
+        "2.2 × 10⁹ cm/s",
+        "5.5 × 10⁹ cm/s",
+        "1.76 × 10⁸ m/s",
+        "2.2 × 10⁷ cm/s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Using V = E/B, we get V = (5.5 × 10⁹) / 2.5 = 2.2 × 10⁹ cm/s (which is 2.2 × 10⁷ m/s).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.1829,
+      "question": "In Millikan's oil drop experiment, X-rays were used to knock electrons from gas molecules, causing them to stick to what?",
+      "options": [
+        "The cathode",
+        "Oil droplet",
+        "The anode",
+        "The screen"
+      ],
+      "correctAnswer": 1,
+      "explanation": "X-rays knocked electrons from gas molecules in the air, and the electrons stuck to the oil droplet, giving it a negative charge.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.4668,
+      "question": "Goldstein observed that rays passing through a perforated cathode were deflected by electric and magnetic fields towards the cathode. These are called which type of rays?",
+      "options": [
+        "Cathode rays",
+        "X-rays",
+        "Positive",
+        "Gamma rays"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Because they move towards the cathode, they consist of streams of positive charge particles and are called positive rays.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.7747,
+      "question": "The highest mass particle among the positive rays, which has the same mass as a hydrogen atom that has lost an electron, is called which particle?",
+      "options": [
+        "Neutron",
+        "Proton",
+        "Alpha particle",
+        "Electron"
+      ],
+      "correctAnswer": 1,
+      "explanation": "This particle is the hydrogen atom that has lost an electron, called the proton, with a mass of 1.0073 on the atomic weight scale.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.86,
+      "question": "Which scientist proved in 1919 that atoms contain protons by bombarding nitrogen and aluminum with high-velocity alpha particles?",
+      "options": [
+        "Goldstein",
+        "Chadwick",
+        "Rutherford",
+        "Dalton"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Rutherford in 1919 proved that atoms contain protons by bombarding high velocity alpha particles from radium on atoms such as nitrogen and aluminum.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.4116,
+      "question": "Which English physicist discovered the third type of fundamental component of the atom in 1932?",
+      "options": [
+        "J.J. Thomson",
+        "Chadwick",
+        "Millikan",
+        "Goldstein"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In 1932, the English physicist Chadwick discovered the neutron.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.9778,
+      "question": "The neutron was discovered when atoms of some elements were bombarded with high-velocity particles, emitting which type of particles?",
+      "options": [
+        "Positively charged",
+        "Negatively charged",
+        "Uncharged",
+        "Electromagnetic"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Chadwick observed that when atoms are bombarded with high velocity particles, uncharged particles are emitted, which he called neutrons.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.7356,
+      "question": "The mass of a neutron on the atomic weight scale is which value?",
+      "options": [
+        "1.0073 amu",
+        "1.0087 amu",
+        "0.000549 amu",
+        "1.6725 amu"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The neutron has a mass of 1.0087 on the atomic weight scale.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.0005,
+      "question": "Which subatomic particle has an absolute mass of 1.67252 × 10⁻²⁴ g?",
+      "options": [
+        "Neutron",
+        "Electron",
+        "Proton",
+        "Photon"
+      ],
+      "correctAnswer": 2,
+      "explanation": "According to the properties table, the proton has an absolute mass of 1.67252 × 10⁻²⁴ g.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.1855,
+      "question": "Where are electrons located within an atom?",
+      "options": [
+        "Nucleus",
+        "Nucleons",
+        "Orbitals",
+        "Protons"
+      ],
+      "correctAnswer": 2,
+      "explanation": "According to the properties table, electrons are located in orbitals.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.1177,
+      "question": "The alpha scattering experiment was performed by Rutherford and Marden in which year?",
+      "options": [
+        "1909",
+        "1808",
+        "1932",
+        "1927"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In 1909, Rutherford and Marden performed the alpha scattering experiment.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.2983,
+      "question": "In the alpha scattering experiment, what did the majority of the alpha particles do when directed at the gold foil?",
+      "options": [
+        "Bounced back",
+        "Deflected slightly",
+        "Went straight",
+        "Dissolved the foil"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Most of the alpha particles passed straight through the gold foil producing a flash on the screen, indicating that gold atoms had plenty of empty space.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.2627,
+      "question": "Which conclusion is supported by the observation of alpha particles deflecting or scattering through large angles?",
+      "options": [
+        "Atoms are solid",
+        "Core is dense",
+        "Electrons are heavy",
+        "Neutrons exist"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The large deflection of some alpha particles revealed that the atom has a tiny, dense central core containing the mass.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.8264,
+      "question": "According to Rutherford's model, where is the positive charge of the atom located?",
+      "options": [
+        "In the orbitals",
+        "In the nucleus",
+        "On the electrons",
+        "Throughout the atom"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The proposed model states that the positive charge of the atom is located in the nucleus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.6965,
+      "question": "Rutherford's model proposed that electrons move in a close circular path around the nucleus just like what?",
+      "options": [
+        "Moons around planets",
+        "Planets and sun",
+        "Electrons around orbits",
+        "Waves around a core"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The model stated that electrons move in a close circular path (orbit) around the nucleus just like the planets around the sun.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.27,
+      "question": "In Rutherford's model, the rest of the atom outside the nucleus is described as being what?",
+      "options": [
+        "Dense",
+        "Negatively charged",
+        "Almost empty",
+        "Solid"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The model stated the atom has a tiny dense central core called the nucleus, leaving the rest of the atom almost empty.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.3188,
+      "question": "The uncertainty principle was first enunciated by which scientist in 1927?",
+      "options": [
+        "Niels Bohr",
+        "Heisenberg",
+        "John Dalton",
+        "R.A. Millikan"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The uncertainty principle was first enunciated by Heisenberg in 1927.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.664,
+      "question": "The uncertainty principle states that the product of the change in momentum and position of an electron is approximately equal to what?",
+      "options": [
+        "Planck's constant",
+        "Charge of electron",
+        "Speed of light",
+        "Mass of electron"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The uncertainty principle states that the product of the change in momentum and position is approximately equal to Planck's constant.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.4363,
+      "question": "Heisenberg's equation is mathematically expressed as which of the following?",
+      "options": [
+        "Δx · Δp = h / 2π",
+        "Δx + Δp = h",
+        "Δx · Δp = h²",
+        "Δp / Δx = h / 2π"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The relationship is expressed as Δx · Δp = h / 2π (or Δx · mΔv = h / 2π).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.9636,
+      "question": "The value of Planck's constant (h) is approximately which value?",
+      "options": [
+        "1.6 × 10⁻¹⁹ J·s",
+        "9.1 × 10⁻³¹ J·s",
+        "6.6 × 10⁻³⁴ Js",
+        "3.0 × 10⁸ J·s"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The symbol h represents Planck's constant, which is 6.6 × 10⁻³⁴ J·s or kg·m²/s.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.9023,
+      "question": "The uncertainty product is considered negligible in the case of which type of objects?",
+      "options": [
+        "Subatomic",
+        "Small",
+        "Large",
+        "Quantum"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The text notes a clear distinction between large objects and small objects like electrons; the uncertainty product is negligible in the case of large objects.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.7087,
+      "question": "Electrons are said to have which type of nature, leading to the formulation of the uncertainty principle?",
+      "options": [
+        "Purely particulate",
+        "Purely wave",
+        "Dual",
+        "Static"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Electrons have a dual nature (particulate and wave), which means we cannot simultaneously think of the position of a wave in the same way as particles.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.0762,
+      "question": "Calculate the uncertainty in position if the uncertainty in velocity is 5.7 × 10⁵ m/s. Take h = 6.6 × 10⁻³⁴ kg·m²/s and mass of electron = 9.1 × 10⁻³¹ kg.",
+      "options": [
+        "1.50 × 10⁻¹⁰ m",
+        "2.02 × 10⁻¹⁰m",
+        "3.40 × 10⁻¹¹ m",
+        "4.10 × 10⁻¹⁰ m"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Δx = h / (2πmΔv) = 6.6 × 10⁻³⁴ / (2 × 3.142 × 9.1 × 10⁻³¹ × 5.7 × 10⁵) = 2.02 × 10⁻¹⁰ m.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.0269,
+      "question": "If we are able to measure the momentum of an electron accurately, what happens to its position?",
+      "options": [
+        "It is also accurate",
+        "Cannot be found",
+        "It becomes zero",
+        "It doubles"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The implication of the uncertainty principle is that if momentum is measured accurately, the position cannot be determined with precision simultaneously.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.2876,
+      "question": "The uncertainty in measurement of position is denoted by which symbol?",
+      "options": [
+        "Δp",
+        "Δv",
+        "Δx",
+        "Δm"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The uncertainty in measurement of position is represented by Δx.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.0679,
+      "question": "Which postulate of Dalton's theory remains valid despite the discovery of isotopes?",
+      "options": [
+        "Atoms cannot be created",
+        "Identical properties",
+        "Atoms combine in a simple whole number ratio",
+        "Chemical changes involve electrons"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The first four theories, including atoms combining in a simple whole number ratio, are yet to be invalidated.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.8,
+      "question": "The discovery of nuclear fusion showed that old atoms are consumed and new ones are formed, contradicting which Dalton postulate?",
+      "options": [
+        "Matter consists of atoms",
+        "Atoms combine in a ratio",
+        "Atoms cannot be created",
+        "Atoms have different properties"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Nuclear fusion and fission show that atoms can be created and destroyed, contradicting Dalton's postulate.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.859,
+      "question": "In the experiment by Rutherford, what was used to detect the deflected alpha particles?",
+      "options": [
+        "Zinc sulphide screen",
+        "A photographic plate",
+        "A magnetic field",
+        "An electric field"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Alpha particles produced flashes on a zinc sulphide screen, which was viewed with a detecting microscope.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.0046,
+      "question": "What is the mass of an electron in grams, as stated in the text?",
+      "options": [
+        "9.1 × 10⁻²⁸ g",
+        "1.67 × 10⁻²⁴ g",
+        "1.6 × 10⁻¹⁹ g",
+        "1.76 × 10⁸ g"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The mass of an electron is given as 9.1 × 10⁻²⁸ g.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754293567.2356,
+      "question": "Which particle was discovered by Chadwick in 1932?",
+      "options": [
+        "Proton",
+        "Electron",
+        "Neutron",
+        "Positron"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Chadwick discovered the uncharged neutron in 1932.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
