@@ -3,7 +3,7 @@
   "title": "MTH 101: QUADRATIC EQUATIONS",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 20,
+  "totalQuestions": 27,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -293,6 +293,104 @@
       ],
       "correctAnswer": 1,
       "explanation": "If the discriminant is zero, the &plusmn; part of the quadratic formula becomes zero. There is only one repeated value, so the roots are <b>real and equal</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796760413798.4597,
+      "question": "<div style='font-size: 1.2em; font-weight: 600;'>Solve: <b>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 7x + 10 = 0</b></div>",
+      "options": [
+        "x = 2 or x = 5",
+        "x = &minus;2 or x = &minus;5",
+        "x = 1 or x = 10",
+        "x = &minus;1 or x = &minus;10"
+      ],
+      "correctAnswer": 0,
+      "explanation": "To solve by factorization, find two numbers that multiply to +10 and add to &minus;7. Those numbers are &minus;2 and &minus;5.<br><br>(x &minus; 2)(x &minus; 5) = 0<br><br>Setting each factor to zero gives the roots:<br><b>x = 2 or x = 5</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796760413798.293,
+      "question": "<div style='font-size: 1.2em; font-weight: 600;'>Solve: <b>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 25 = 0</b></div>",
+      "options": [
+        "x = 5",
+        "x = 25",
+        "x = 5 or x = &minus;5",
+        "x = 0 or x = 5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "This is a difference of two squares.<br>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 5<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 0<br>(x &minus; 5)(x + 5) = 0<br><br>Therefore, <b>x = 5 or x = &minus;5</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796760413798.0002,
+      "question": "<div style='font-size: 1.2em; font-weight: 600;'>Solve: <b>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 6x &minus; 7 = 0</b></div>",
+      "options": [
+        "x = 1 or x = &minus;7",
+        "x = &minus;1 or x = 7",
+        "x = 1 or x = 7",
+        "x = &minus;1 or x = &minus;7"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Find two numbers that multiply to &minus;7 and add to +6. The numbers are +7 and &minus;1.<br><br>(x + 7)(x &minus; 1) = 0<br><br>Roots: <b>x = 1 or x = &minus;7</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796760413799.2065,
+      "question": "<div style='font-size: 1.2em; font-weight: 600;'>Solve: <b>3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 12x + 12 = 0</b></div>",
+      "options": [
+        "x = 2",
+        "x = &minus;2",
+        "x = 2 or x = &minus;2",
+        "x = 4"
+      ],
+      "correctAnswer": 0,
+      "explanation": "First, divide the entire equation by 3 to simplify:<br>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 4x + 4 = 0<br><br>Factorize the perfect square:<br>(x &minus; 2)(x &minus; 2) = 0<br>(x &minus; 2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 0<br><br>There is a repeated real root: <b>x = 2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796760413799.033,
+      "question": "<div style='font-size: 1.2em; font-weight: 600;'>Solve: <b>4x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 9 = 0</b></div>",
+      "options": [
+        "x = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>2</span></span> or x = &minus;<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "x = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>3</span></span> or x = &minus;<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "x = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>9</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "x = 3 or x = &minus;3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "This is another difference of squares: (2x)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 0.<br>(2x &minus; 3)(2x + 3) = 0<br><br>2x &minus; 3 = 0 &rarr; x = 3/2<br>2x + 3 = 0 &rarr; x = &minus;3/2<br><br>Roots: <b>x = 3/2 or x = &minus;3/2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796760413799.6523,
+      "question": "<div style='font-size: 1.2em; font-weight: 600;'>Solve: <b>(x &minus; 4)<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 9</b></div>",
+      "options": [
+        "x = 7 or x = 1",
+        "x = 5 or x = &minus;5",
+        "x = 7 or x = &minus;1",
+        "x = 13 or x = 5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Take the square root of both sides. Remember to include both the positive and negative roots:<br><br>x &minus; 4 = &plusmn;3<br><br>Case 1: x &minus; 4 = 3 &rarr; x = 7<br>Case 2: x &minus; 4 = &minus;3 &rarr; x = 1<br><br>Roots: <b>x = 7 or x = 1</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796760413799.3499,
+      "question": "<div style='font-size: 1.2em; font-weight: 600;'>Solve: <b>x(x &minus; 3) = 10</b></div>",
+      "options": [
+        "x = 5 or x = &minus;2",
+        "x = 5 or x = 2",
+        "x = &minus;5 or x = 2",
+        "x = 10 or x = 1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "First, expand the left side and bring all terms to one side to form a standard quadratic equation:<br>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3x = 10<br>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3x &minus; 10 = 0<br><br>Find two numbers that multiply to &minus;10 and add to &minus;3. The numbers are &minus;5 and +2.<br>(x &minus; 5)(x + 2) = 0<br><br>Roots: <b>x = 5 or x = &minus;2</b>.",
       "difficulty": "easy",
       "points": 1
     }
