@@ -3,7 +3,7 @@
   "title": "MTH 101: QUADRATIC EQUATIONS",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 27,
+  "totalQuestions": 20,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -115,20 +115,6 @@
       "points": 1
     },
     {
-      "id": 1796713583803.2935,
-      "question": "The first step in completing the square for <b>2x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 4x &minus; 6 = 0</b> is:",
-      "options": [
-        "Add 6 to both sides",
-        "Divide through by 2",
-        "Take the square root",
-        "Factor out x"
-      ],
-      "correctAnswer": 1,
-      "explanation": "When completing the square, the coefficient of x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> must be 1. Therefore, the first step is to <b>divide through by 2</b> to get x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 2x &minus; 3 = 0.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1796713583803.3984,
       "question": "What is the quadratic formula?",
       "options": [
@@ -157,20 +143,6 @@
       "points": 1
     },
     {
-      "id": 1796713583803.9814,
-      "question": "Using the formula for <b>x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 4x + 4 = 0</b>, a=1, b=&minus;4, c=4. What is <b>b<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 4ac</b>?",
-      "options": [
-        "0",
-        "8",
-        "16",
-        "32"
-      ],
-      "correctAnswer": 0,
-      "explanation": "Substitute the values into the discriminant expression:<br>b<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 4ac = (&minus;4)<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 4(1)(4)<br>= 16 &minus; 16<br>= <b>0</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1796713583803.8794,
       "question": "Solve <b>x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 3x + 2 = 0</b>.",
       "options": [
@@ -181,20 +153,6 @@
       ],
       "correctAnswer": 0,
       "explanation": "Factorize the equation: find two numbers that multiply to +2 and add to &minus;3. Those are &minus;1 and &minus;2.<br>(x &minus; 1)(x &minus; 2) = 0<br><b>x = 1 and x = 2</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1796713583803.924,
-      "question": "For <b>2x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 3x &minus; 2 = 0</b>, what is the value of b?",
-      "options": [
-        "2",
-        "3",
-        "&minus;2",
-        "&minus;3"
-      ],
-      "correctAnswer": 1,
-      "explanation": "The standard form is ax<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + bx + c = 0. The coefficient of the x term is b.<br><br>In 2x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 3x &minus; 2 = 0, the coefficient of x is <b>3</b>.",
       "difficulty": "easy",
       "points": 1
     },
@@ -255,20 +213,6 @@
       "points": 1
     },
     {
-      "id": 1796713583804.46,
-      "question": "If &alpha; and &beta; are the roots of <b>x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 5x + 6 = 0</b>, find &alpha; + &beta; and &alpha;&beta;.",
-      "options": [
-        "5, 6",
-        "&minus;5, 6",
-        "&minus;5, &minus;6",
-        "5, &minus;6"
-      ],
-      "correctAnswer": 1,
-      "explanation": "Sum of roots = &minus;b/a = &minus;5/1 = &minus;5.<br>Product of roots = c/a = 6/1 = 6.<br>Therefore, <b>&minus;5, 6</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1796713583804.2778,
       "question": "What is the general form of a quadratic equation with roots &alpha; and &beta;?",
       "options": [
@@ -325,20 +269,6 @@
       "points": 1
     },
     {
-      "id": 1796713583804.971,
-      "question": "If the sum of roots is <b>&minus;3</b> and the product is <b>&minus;10</b>, the equation is:",
-      "options": [
-        "x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 3x &minus; 10 = 0",
-        "x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 3x &minus; 10 = 0",
-        "x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 3x + 10 = 0",
-        "x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 3x + 10 = 0"
-      ],
-      "correctAnswer": 0,
-      "explanation": "Equation: x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; (sum)x + (product) = 0<br>x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; (&minus;3)x + (&minus;10) = 0<br><b>x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 3x &minus; 10 = 0</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1796713583804.1584,
       "question": "If <b>b<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 4ac > 0</b> and is a perfect square, the roots are:",
       "options": [
@@ -363,34 +293,6 @@
       ],
       "correctAnswer": 1,
       "explanation": "If the discriminant is zero, the &plusmn; part of the quadratic formula becomes zero. There is only one repeated value, so the roots are <b>real and equal</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1796713583804.8413,
-      "question": "Find the discriminant of <b>2x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 4x + 3 = 0</b>.",
-      "options": [
-        "8",
-        "&minus;8",
-        "40",
-        "&minus;40"
-      ],
-      "correctAnswer": 1,
-      "explanation": "The discriminant is b<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 4ac.<br>a = 2, b = &minus;4, c = 3.<br>(&minus;4)<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 4(2)(3) = 16 &minus; 24 = <b>&minus;8</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1796713583804.0261,
-      "question": "The equation <b>x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 2x + 1 = 0</b> has:",
-      "options": [
-        "Two distinct real roots",
-        "Two equal real roots",
-        "No real roots",
-        "One real root"
-      ],
-      "correctAnswer": 1,
-      "explanation": "Calculate the discriminant (b<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 4ac):<br>2<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 4(1)(1) = 4 &minus; 4 = 0.<br>Since the discriminant is 0, the equation has <b>two equal real roots</b>.",
       "difficulty": "easy",
       "points": 1
     }
