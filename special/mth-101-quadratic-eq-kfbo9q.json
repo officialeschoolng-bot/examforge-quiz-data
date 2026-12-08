@@ -3,7 +3,7 @@
   "title": "MTH 101: QUADRATIC EQUATIONS",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 29,
+  "totalQuestions": 27,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -59,20 +59,6 @@
       "points": 1
     },
     {
-      "id": 1796713583803.1472,
-      "question": "Which of these is a quadratic equation with b = 0?",
-      "options": [
-        "x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 4 = 0",
-        "x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + x = 0",
-        "x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 2x + 1 = 0",
-        "2x &minus; 1 = 0"
-      ],
-      "correctAnswer": 0,
-      "explanation": "In the equation x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 4 = 0, there is no 'x' term. This means the coefficient of x is 0, so <b>b = 0</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1796713583803.835,
       "question": "Factorize <b>x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 5x + 6 = 0</b>.",
       "options": [
@@ -111,20 +97,6 @@
       ],
       "correctAnswer": 2,
       "explanation": "Bring all terms to one side: x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 9 = 0.<br>Factor as a difference of squares: (x &minus; 3)(x + 3) = 0.<br>So, <b>x = 3 or x = &minus;3</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1796713583803.6409,
-      "question": "If <b>x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + kx + 10 = 0</b> factors to <b>(x + 5)(x + 2)</b>, what is k?",
-      "options": [
-        "3",
-        "7",
-        "&minus;7",
-        "&minus;3"
-      ],
-      "correctAnswer": 1,
-      "explanation": "Expand the factored form:<br>(x + 5)(x + 2) = x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 2x + 5x + 10 = x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 7x + 10.<br><br>Comparing this to x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + kx + 10, we see <b>k = 7</b>.",
       "difficulty": "easy",
       "points": 1
     },
