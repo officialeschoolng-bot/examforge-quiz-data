@@ -3,7 +3,7 @@
   "title": "MTH 101: QUADRATIC EQUATIONS",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 28,
+  "totalQuestions": 30,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -405,6 +405,34 @@
       ],
       "correctAnswer": 0,
       "explanation": "To factorize this quadratic, we look for two numbers that multiply to (3 &times; 8) = 24 and add to &minus;10. Those numbers are &minus;6 and &minus;4.<br><br>Split the middle term:<br>3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 6x &minus; 4x + 8 = 0<br>Group the terms:<br>3x(x &minus; 2) &minus; 4(x &minus; 2) = 0<br>(3x &minus; 4)(x &minus; 2) = 0<br><br>Setting each factor to zero:<br>3x &minus; 4 = 0 &rarr; x = 4/3<br>x &minus; 2 = 0 &rarr; x = 2<br><br>Roots: <b>x = 2 or x = 4/3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796760613574.8323,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Which of the following is a quadratic equation?</div>",
+      "options": [
+        "3x + 5 = 0",
+        "x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; x = 0",
+        "y<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 4 = 0",
+        "1/x + 2 = 0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A quadratic equation is a polynomial equation of the second degree, meaning the highest power of the variable must be 2.<br><br>• Option A is a linear equation (degree 1).<br>• Option B is a cubic equation (degree 3).<br>• Option D is a rational equation.<br><br><b>y<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 4 = 0</b> is the only quadratic equation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796760613574.2844,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What are the roots of the equation <b>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 9 = 0</b>?</div>",
+      "options": [
+        "x = 3 only",
+        "x = &minus;3 only",
+        "x = 3 or x = &minus;3",
+        "x = 9 or x = &minus;9"
+      ],
+      "correctAnswer": 2,
+      "explanation": "We can solve this by factoring a difference of two squares. Since 9 = 3<span style='vertical-align: super; font-size: 0.75em;'>2</span>:<br><br>(x &minus; 3)(x + 3) = 0<br><br>Setting each factor to zero gives two possible values for x:<br>x &minus; 3 = 0 &rarr; x = 3<br>x + 3 = 0 &rarr; x = &minus;3<br><br>Therefore, the roots are <b>x = 3 or x = &minus;3</b>.",
       "difficulty": "easy",
       "points": 1
     }
