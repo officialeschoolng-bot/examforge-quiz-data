@@ -3,7 +3,7 @@
   "title": "MTH 101: QUADRATIC EQUATIONS",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 35,
+  "totalQuestions": 29,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -27,20 +27,6 @@
       ],
       "correctAnswer": 1,
       "explanation": "A quadratic equation is a polynomial equation of the second degree, meaning the highest power of the variable is 2.<br><br>Only <b>x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 4x &minus; 5 = 0</b> fits this definition. Option A is linear, Option C is cubic, and Option D is a rational equation.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1796713583803.532,
-      "question": "What is the standard form of a quadratic equation?",
-      "options": [
-        "ax + b = 0",
-        "ax<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + bx + c = 0 (where a &ne; 0)",
-        "ax<sup style='vertical-align: super; font-size: 0.75em;'>3</sup> + bx<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + cx + d = 0",
-        "ax<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + bx = 0"
-      ],
-      "correctAnswer": 1,
-      "explanation": "The standard form of a quadratic equation is <b>ax<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + bx + c = 0</b>. The condition a &ne; 0 is crucial; otherwise, the x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> term disappears and it becomes a linear equation.",
       "difficulty": "easy",
       "points": 1
     },
@@ -129,20 +115,6 @@
       "points": 1
     },
     {
-      "id": 1796713583803.244,
-      "question": "What is the correct splitting of the middle term for <b>2x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 7x + 3 = 0</b>?",
-      "options": [
-        "&minus;6x + x",
-        "&minus;5x &minus; 2x",
-        "&minus;x &minus; 6x",
-        "3x &minus; 10x"
-      ],
-      "correctAnswer": 0,
-      "explanation": "We need two numbers that multiply to (2 &times; 3) = 6 and add to &minus;7. The numbers are &minus;6 and &minus;1.<br><br>So, the middle term &minus;7x is split into <b>&minus;6x + x</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1796713583803.6409,
       "question": "If <b>x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + kx + 10 = 0</b> factors to <b>(x + 5)(x + 2)</b>, what is k?",
       "options": [
@@ -171,20 +143,6 @@
       "points": 1
     },
     {
-      "id": 1796713583803.104,
-      "question": "What is the result of completing the square for <b>x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 8x + 7 = 0</b>?",
-      "options": [
-        "(x &minus; 4)<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> = 9",
-        "(x + 4)<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> = 9",
-        "(x &minus; 4)<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> = 23",
-        "(x &minus; 8)<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> = 57"
-      ],
-      "correctAnswer": 0,
-      "explanation": "Move the constant: x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 8x = &minus;7.<br>Take half of &minus;8 (which is &minus;4) and square it (16). Add to both sides:<br>x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 8x + 16 = &minus;7 + 16<br><b>(x &minus; 4)<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> = 9</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1796713583803.2935,
       "question": "The first step in completing the square for <b>2x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 4x &minus; 6 = 0</b> is:",
       "options": [
@@ -195,34 +153,6 @@
       ],
       "correctAnswer": 1,
       "explanation": "When completing the square, the coefficient of x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> must be 1. Therefore, the first step is to <b>divide through by 2</b> to get x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 2x &minus; 3 = 0.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1796713583803.1108,
-      "question": "To complete the square for <b>x<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> + 5x = 0</b>, the number added to both sides is:",
-      "options": [
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>2</span></span>",
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>25</span><span style='display:block;padding:0 .35em;'>4</span></span>",
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>25</span><span style='display:block;padding:0 .35em;'>2</span></span>",
-        "25"
-      ],
-      "correctAnswer": 1,
-      "explanation": "Take half of the coefficient of x (5/2), and then square it.<br>(5/2)<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> = <b>25/4</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1796713583803.7012,
-      "question": "Solve <b>(x &minus; 2)<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> = 16</b>.",
-      "options": [
-        "x = 4",
-        "x = 6",
-        "x = 6 or x = &minus;2",
-        "x = 18 or x = &minus;14"
-      ],
-      "correctAnswer": 2,
-      "explanation": "Take the square root of both sides. Remember to include both the positive and negative roots:<br>x &minus; 2 = &plusmn;4<br><br>x &minus; 2 = 4 &rarr; x = 6<br>x &minus; 2 = &minus;4 &rarr; x = &minus;2<br>Roots are <b>6 or &minus;2</b>.",
       "difficulty": "easy",
       "points": 1
     },
@@ -461,20 +391,6 @@
       ],
       "correctAnswer": 1,
       "explanation": "If the discriminant is zero, the &plusmn; part of the quadratic formula becomes zero. There is only one repeated value, so the roots are <b>real and equal</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1796713583804.3545,
-      "question": "If <b>b<sup style='vertical-align: super; font-size: 0.75em;'>2</sup> &minus; 4ac < 0</b>, the roots are:",
-      "options": [
-        "Real",
-        "Equal",
-        "Imaginary (No real roots)",
-        "Zero"
-      ],
-      "correctAnswer": 2,
-      "explanation": "If the discriminant is negative, the square root of a negative number appears in the formula, resulting in <b>imaginary (or no real) roots</b>.",
       "difficulty": "easy",
       "points": 1
     },
