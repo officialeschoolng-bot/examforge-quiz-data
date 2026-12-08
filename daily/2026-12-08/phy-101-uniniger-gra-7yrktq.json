@@ -3,16 +3,718 @@
   "title": "PHY 101 ( UNINIGER ) : GRAVITATION",
   "subject": "PHY 101",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 42,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 42
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796754017676.2852,
+      "question": "Which force is considered the weakest of the four fundamental interactions in nature?",
+      "options": [
+        "Gravitational",
+        "Electromagnetic",
+        "Strong nuclear",
+        "Weak nuclear"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The gravitational force is the weakest of the four fundamental forces but dominates on large astronomical scales.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.9558,
+      "question": "A region of space surrounding a massive object where other objects experience gravity is known as a what?",
+      "options": [
+        "Magnetic field",
+        "Gravitational field",
+        "Electric field",
+        "Nuclear field"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A gravitational field is defined as a region of space surrounding a massive object where other objects experience the force of gravity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.9897,
+      "question": "The force that binds protons and neutrons within atomic nuclei is known as which interaction?",
+      "options": [
+        "Weak nuclear",
+        "Electromagnetic",
+        "Strong nuclear",
+        "Gravitational"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The Strong Nuclear Force (Hadronic Force) is the force that binds protons and neutrons within atomic nuclei.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.2024,
+      "question": "The gravitational force between two particles is inversely proportional to what?",
+      "options": [
+        "Distance between them",
+        "Cube of the distance",
+        "Square root of distance",
+        "Square of the distance"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Newton's law states that the force is inversely proportional to the square of the distance between the particles.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.2908,
+      "question": "The universal gravitational constant G has a value of approximately what?",
+      "options": [
+        "6.67 × 10⁻¹¹ Nm²kg⁻²",
+        "9.81 × 10⁻¹¹ Nm²kg⁻²",
+        "6.67 × 10¹¹ Nm²kg⁻²",
+        "3.00 × 10⁸ Nm²kg⁻²"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The constant of proportionality G is known as the gravitational constant and equals 6.67 × 10⁻¹¹ Nm²kg⁻².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.3665,
+      "question": "Newton's law of universal gravitation illustrates that gravity is an inverse square law, meaning the force does what as distance increases?",
+      "options": [
+        "Increases rapidly",
+        "Decreases rapidly",
+        "Remains constant",
+        "Fluctuates randomly"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Because it is an inverse square law, the gravitational force decreases rapidly as the distance between two bodies increases.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.6685,
+      "question": "If the mass of one of two interacting bodies is doubled while the distance remains constant, the gravitational force will do what?",
+      "options": [
+        "Remain unchanged",
+        "Halve in magnitude",
+        "Double in magnitude",
+        "Quadruple in magnitude"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Since force is directly proportional to the product of the masses, doubling one mass doubles the total force.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.35,
+      "question": "Determine the gravitational force between two objects of masses 2 × 10²⁰ kg and 1 × 10²⁵ kg if their centers are separated by 1 × 10¹⁵ m.",
+      "options": [
+        "1.334 × 10⁴ N",
+        "1.334 × 10⁶ N",
+        "1.334 × 10³ N",
+        "1.334 × 10⁵ N"
+      ],
+      "correctAnswer": 3,
+      "explanation": "F = (6.67 × 10⁻¹¹ × 2 × 10²⁰ × 1 × 10²⁵) / (1 × 10¹⁵)² = 13.34 × 10³⁴ / 10³⁰ = 1.334 × 10⁵ N.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.3533,
+      "question": "Determine the gravitational force acting on a 60 kg person on Earth, given Earth's mass is 5.97 × 10²⁴ kg and radius is 6.4 × 10⁶ m.",
+      "options": [
+        "583 N",
+        "853 N",
+        "385 N",
+        "638 N"
+      ],
+      "correctAnswer": 0,
+      "explanation": "F = (6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 60) / (6.4 × 10⁶)² = 583 N.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.48,
+      "question": "Find the distance between two objects if the gravitational force between them is 5.0 × 10⁻³ N and their masses are 30 kg and 40 kg.",
+      "options": [
+        "4.0 × 10⁻² m",
+        "4.0 × 10⁻³ m",
+        "2.0 × 10⁻³ m",
+        "8.0 × 10⁻³ m"
+      ],
+      "correctAnswer": 1,
+      "explanation": "r = √((6.67 × 10⁻¹¹ × 30 × 40) / (5.0 × 10⁻³)) = √(8.004 × 10⁻⁸ / 5.0 × 10⁻³) = 4.0 × 10⁻³ m.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.2678,
+      "question": "Find the gravitational force the Sun exerts on Jupiter, given the Sun's mass is 2 × 10³⁰ kg, Jupiter's mass is 1.9 × 10²⁷ kg, and their distance is 7.8 × 10¹¹ m.",
+      "options": [
+        "4.17 × 10²² N",
+        "4.17 × 10²⁴ N",
+        "4.17 × 10²³ N",
+        "4.17 × 10²⁵ N"
+      ],
+      "correctAnswer": 2,
+      "explanation": "F = (6.67 × 10⁻¹¹ × 2 × 10³⁰ × 1.9 × 10²⁷) / (7.8 × 10¹¹)² = 4.17 × 10²³ N.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.5725,
+      "question": "At what distance from the Earth will a spacecraft experience zero net gravitational force between the Earth and Moon?",
+      "options": [
+        "3.84 × 10⁸ m",
+        "3.80 × 10⁷ m",
+        "1.92 × 10⁸ m",
+        "3.46 × 10⁸ m"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Using x = d√M_E / (√M_E + √M_M), x = 0.90 × 3.84 × 10⁸ m = 3.46 × 10⁸ m.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.0046,
+      "question": "The gravitational potential at a point is defined as the work done in taking a unit mass from where to that point?",
+      "options": [
+        "Infinity",
+        "The surface",
+        "The center",
+        "Zero"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Gravitational potential is the work done in bringing a unit mass from infinity to that point.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.8655,
+      "question": "The formula for the gravitational potential V due to a point mass m at a distance r is given by which expression?",
+      "options": [
+        "V = Gm/r",
+        "V = -Gm/r",
+        "V = Gm/r²",
+        "V = -Gm/r²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The gravitational potential is given by V = -Gm/r, where the negative sign indicates it is zero at infinity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.5188,
+      "question": "The negative symbol in the gravitational potential formula indicates that the potential is doing what?",
+      "options": [
+        "Zero near the mass",
+        "Infinite near the mass",
+        "Lesser near the mass",
+        "Greater near the mass"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The negative sign indicates that the potential is greater at infinity (zero) than in proximity to the mass, making it lesser near the mass.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.7407,
+      "question": "Determine the gravitational potential at a location on the Earth's surface given Mass = 6.0 × 10²⁴ kg and radius = 6.4 × 10⁶ m.",
+      "options": [
+        "-6.25 × 10⁶ J/kg",
+        "6.25 × 10⁷ J/kg",
+        "-6.25 × 10⁸ J/kg",
+        "-6.25 × 10⁷ J/kg"
+      ],
+      "correctAnswer": 3,
+      "explanation": "V = -(6.67 × 10⁻¹¹ × 6.0 × 10²⁴) / (6.4 × 10⁶) = -6.25 × 10⁷ J/kg.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.272,
+      "question": "Calculate the gravitational potential at a point 500 km above the Earth's surface (M_E = 5.972 × 10²⁴ kg, R_E = 6.371 × 10⁶ m).",
+      "options": [
+        "-5.80 × 10⁷ J/kg",
+        "-5.80 × 10⁶ J/kg",
+        "-5.80 × 10⁸ J/kg",
+        "-5.80 × 10⁵ J/kg"
+      ],
+      "correctAnswer": 0,
+      "explanation": "r = R_E + h = 6.871 × 10⁶ m. V = -(6.67 × 10⁻¹¹ × 5.972 × 10²⁴) / (6.871 × 10⁶) = -5.80 × 10⁷ J/kg.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.9885,
+      "question": "Gravitational field intensity is a measure of the force exerted on what at any point within a gravitational field?",
+      "options": [
+        "A unit charge",
+        "A unit mass",
+        "A unit volume",
+        "A unit area"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It represents the force experienced by a unit mass placed at that point in the field.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.322,
+      "question": "From Newton's law of gravitation, the gravitational field intensity g at a distance r from a body of mass M is given by which formula?",
+      "options": [
+        "g = GM/r",
+        "g = Gm/r²",
+        "g = GM/r²",
+        "g = GM²/r"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The gravitational field intensity at distance r is given by g = GM/r², showing it decreases with the square of the distance.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.2017,
+      "question": "The gravitational field intensity is a vector quantity measured in which unit?",
+      "options": [
+        "J/kg",
+        "m/s",
+        "kg/N",
+        "N/kg"
+      ],
+      "correctAnswer": 3,
+      "explanation": "As force per unit mass, the unit of gravitational field intensity is Newton per kilogram (N/kg).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.3103,
+      "question": "Calculate the gravitational field intensity at the Earth's surface if the force on a 10 kg mass is 98.1 N.",
+      "options": [
+        "9.81 N/kg",
+        "98.1 N/kg",
+        "0.981 N/kg",
+        "981 N/kg"
+      ],
+      "correctAnswer": 0,
+      "explanation": "g = F/m = 98.1 N / 10 kg = 9.81 N/kg.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017676.773,
+      "question": "If the gravitational force on a body is 10 N and its mass is 5 kg, determine the gravitational field intensity.",
+      "options": [
+        "5 N/kg",
+        "2 N/kg",
+        "50 N/kg",
+        "0.5 N/kg"
+      ],
+      "correctAnswer": 1,
+      "explanation": "g = F/m = 10 N / 5 kg = 2 N/kg.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.7734,
+      "question": "At what altitude above Earth's surface would the gravitational acceleration be 6.3 m/s² (g_0 = 9.8 m/s², R = 6.4 × 10⁶ m)?",
+      "options": [
+        "1.58 × 10⁵ m",
+        "1.58 × 10⁷ m",
+        "1.58 × 10⁶ m",
+        "1.58 × 10⁴ m"
+      ],
+      "correctAnswer": 2,
+      "explanation": "h = √(g_0 R² / g) - R = √(9.8 × (6.4 × 10⁶)² / 6.3) - 6.4 × 10⁶ = 1.58 × 10⁶ m.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.003,
+      "question": "Gravitational mass M_g of a body is defined as the ratio of its weight to what?",
+      "options": [
+        "Its volume",
+        "Its density",
+        "Gravitational constant",
+        "Gravitational field intensity"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Gravitational mass is the ratio of weight to gravitational field intensity, M_g = W/g.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.557,
+      "question": "Which equation correctly shows the relationship between acceleration due to gravity g, gravitational constant G, and Earth's mass M_E?",
+      "options": [
+        "g = GM_E/R²",
+        "g = G/R²",
+        "g = M_E R²/G",
+        "g = G M_E R"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Equating weight mg to gravitational force GM_E m/R² yields g = GM_E/R².",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.5156,
+      "question": "The acceleration due to gravity g is inversely proportional to which factor?",
+      "options": [
+        "Earth's mass",
+        "Square of Earth's radius",
+        "Earth's radius",
+        "Gravitational constant"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The formula g = GM_E/R² shows g is inversely proportional to the square of the Earth's radius.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.941,
+      "question": "Escape velocity is defined as the minimum velocity required for an object to do what?",
+      "options": [
+        "Enter orbit",
+        "Fall to Earth",
+        "Escape permanently",
+        "Reach the Moon"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Escape velocity is the minimum velocity needed to escape permanently from a gravitational field without further propulsion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.8638,
+      "question": "The formula for escape velocity derived from equating kinetic energy to gravitational potential energy is given by which expression?",
+      "options": [
+        "v_e = √(GM_E/R)",
+        "v_e = √(2gR²)",
+        "v_e = √(gR)",
+        "v_e = √(2GM_E/R)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Equating 1/2 mv_e² to GM_E m/R and solving for v_e yields v_e = √(2GM_E/R).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.2507,
+      "question": "Escape velocity can also be expressed in terms of acceleration due to gravity as which expression?",
+      "options": [
+        "v_e = √(2gR)",
+        "v_e = √(gR)",
+        "v_e = √(gR²)",
+        "v_e = √(2g/R)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Substituting GM_E = gR² into the escape velocity formula gives v_e = √(2gR).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.3123,
+      "question": "Determine the velocity required for a satellite to escape Earth's gravity (g = 9.8 m/s², R = 6.4 × 10⁶ m).",
+      "options": [
+        "1.1 × 10³ m/s",
+        "1.1 × 10⁴ m/s",
+        "1.1 × 10⁵ m/s",
+        "1.1 × 10⁶ m/s"
+      ],
+      "correctAnswer": 1,
+      "explanation": "V_e = √(2 × 9.8 × 6.4 × 10⁶) = 1.1 × 10⁴ m/s or 11 km/s.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.9329,
+      "question": "Calculate the escape velocity from the surface of the Moon (M = 7.35 × 10²² kg, r = 1.74 × 10⁶ m).",
+      "options": [
+        "2.37 × 10⁴ m/s",
+        "2.37 × 10² m/s",
+        "2.37 × 10³ m/s",
+        "2.37 × 10⁵ m/s"
+      ],
+      "correctAnswer": 2,
+      "explanation": "V_e = √((2 × 6.67 × 10⁻¹¹ × 7.35 × 10²²) / (1.74 × 10⁶)) = 2.37 × 10³ m/s.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.5042,
+      "question": "Sputnik 1, the first artificial satellite, was launched in which year?",
+      "options": [
+        "1969",
+        "1945",
+        "1975",
+        "1957"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The first artificial satellite, Sputnik 1, was launched in 1957 by the former Soviet Union.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.2136,
+      "question": "Which of the following is an example of a navigation satellite?",
+      "options": [
+        "GPS",
+        "Hubble",
+        "Landsat",
+        "Intelsat"
+      ],
+      "correctAnswer": 0,
+      "explanation": "GPS (United States) is listed as a navigation satellite, whereas Hubble is for research and Intelsat is for communication.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.1982,
+      "question": "Earth's satellites are categorized into which two main types?",
+      "options": [
+        "Large and small",
+        "Natural and artificial",
+        "High and low orbit",
+        "Solar and lunar"
+      ],
+      "correctAnswer": 1,
+      "explanation": "There are two main types of Earth's satellites: natural satellites like the moon, and artificial satellites.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.4387,
+      "question": "Communication satellites such as Intelsat and DirecTV are placed in orbit for what primary purpose?",
+      "options": [
+        "Navigation",
+        "Weather observation",
+        "Communication",
+        "Scientific research"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Artificial satellites are placed in orbit for various purposes, with communication being one of the primary uses.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.5366,
+      "question": "Weightlessness in space is best understood as the absence of what?",
+      "options": [
+        "Gravity",
+        "Mass",
+        "Inertia",
+        "Supporting forces"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Weightlessness is best understood not as the absence of gravity but as the absence of the supporting forces that we interpret as weight.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.7341,
+      "question": "Astronauts orbiting Earth feel weightless because they and their spacecraft are continuously in what state?",
+      "options": [
+        "Free fall",
+        "Circular motion",
+        "High gravity",
+        "Zero mass"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The spacecraft and astronauts are in continuous free fall, accelerating together under gravity, so no normal force acts on them.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.9727,
+      "question": "What occurs at the specific point during a journey from Earth to the Moon where gravitational pulls balance?",
+      "options": [
+        "Maximum gravity",
+        "Zero net force",
+        "Infinite mass",
+        "Weightlessness ends"
+      ],
+      "correctAnswer": 1,
+      "explanation": "At this location, the net gravitational force becomes zero, and objects inside appear to float freely.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.2688,
+      "question": "Kepler's first law states that every planet moves in an elliptical orbit with the Sun located at what point?",
+      "options": [
+        "The center",
+        "The apogee",
+        "One focus",
+        "The edge"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The Law of Orbits states that planets move in elliptical orbits with the Sun at one focus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.0452,
+      "question": "According to Kepler's second law, a line joining the planet and the Sun sweeps out equal areas in equal intervals of what?",
+      "options": [
+        "Distance",
+        "Space",
+        "Velocity",
+        "Time"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The Law of Areas states that the line sweeps out equal areas in equal intervals of time.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.7346,
+      "question": "Kepler's second law implies that a planet moves fastest when it is at which position relative to the Sun?",
+      "options": [
+        "Closest",
+        "Farthest away",
+        "At the focus",
+        "Midpoint of orbit"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Since equal areas are swept in equal times, a planet must move faster when it is closer to the Sun.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.1816,
+      "question": "Kepler's third law relates the square of the orbital period of a planet to the cube of what quantity?",
+      "options": [
+        "Its mass",
+        "Its mean distance",
+        "The Sun's mass",
+        "Its orbital speed"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The Law of Periods states that T² ∝ r³, where r is the mean distance from the Sun.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.0679,
+      "question": "The relationship described by Kepler's third law is mathematically expressed by which proportionality?",
+      "options": [
+        "T ∝ r",
+        "T³ ∝ r²",
+        "T² ∝ r³",
+        "T ∝ r²"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The harmonic law states that the square of the orbital period is proportional to the cube of the mean distance.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.4297,
+      "question": "Which fundamental force is responsible for certain types of radioactive decay and particle interactions?",
+      "options": [
+        "Gravitational",
+        "Strong Nuclear",
+        "Electromagnetic",
+        "Weak Nuclear"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The weak nuclear force is responsible for certain types of radioactive decay and particle interactions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.9714,
+      "question": "The electromagnetic force acts between which types of particles?",
+      "options": [
+        "Charged particles",
+        "Neutral particles",
+        "Massive particles",
+        "Nucleons only"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The electromagnetic force acts between charged particles and is responsible for electric and magnetic effects.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.2395,
+      "question": "The gravitational field intensity at a distance r from a body of mass M decreases in what manner?",
+      "options": [
+        "Linearly",
+        "With square of distance",
+        "Inversely with distance",
+        "Exponentially"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The formula g = GM/r² demonstrates that the gravitational field decreases with the square of the distance from the mass.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.9502,
+      "question": "The dimensional formula for gravitational field intensity is which of the following?",
+      "options": [
+        "[L²T⁻²]",
+        "[LT⁻¹]",
+        "[LT⁻²]",
+        "[MLT⁻²]"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Gravitational field intensity has units of N/kg or m/s², giving it the dimensional formula [LT⁻²].",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.5322,
+      "question": "The gravitational potential at an infinite distance from a mass is equal to which value?",
+      "options": [
+        "Infinity",
+        "Negative infinity",
+        "Maximum",
+        "Zero"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The gravitational potential diminishes with growing distance and reaches zero at an infinite distance.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.7395,
+      "question": "An artificial satellite placed in orbit for astronomical observations is classified as what?",
+      "options": [
+        "Scientific satellite",
+        "Communication satellite",
+        "Navigation satellite",
+        "Weather satellite"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Scientific and research satellites, like the Hubble Space Telescope, are used for astronomical observations.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796754017677.7568,
+      "question": "According to Newton's law of universal gravitation, the gravitational force between two masses is always what?",
+      "options": [
+        "Repulsive",
+        "Attractive",
+        "Neutral",
+        "Variable"
+      ],
+      "correctAnswer": 1,
+      "explanation": "This force is always attractive, pulling masses toward one another regardless of their physical or chemical properties.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
