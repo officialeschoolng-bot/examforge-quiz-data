@@ -3,7 +3,7 @@
   "title": "MTH 101: QUADRATIC EQUATIONS",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 27,
+  "totalQuestions": 28,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -391,6 +391,20 @@
       ],
       "correctAnswer": 0,
       "explanation": "First, expand the left side and bring all terms to one side to form a standard quadratic equation:<br>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3x = 10<br>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3x &minus; 10 = 0<br><br>Find two numbers that multiply to &minus;10 and add to &minus;3. The numbers are &minus;5 and +2.<br>(x &minus; 5)(x + 2) = 0<br><br>Roots: <b>x = 5 or x = &minus;2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796760499654.844,
+      "question": "<div style='font-size: 1.2em; font-weight: 600;'>Solve: <b>3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 10x + 8 = 0</b></div>",
+      "options": [
+        "x = 2 or x = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "x = &minus;2 or x = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "x = 2 or x = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "x = 4 or x = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>3</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "To factorize this quadratic, we look for two numbers that multiply to (3 &times; 8) = 24 and add to &minus;10. Those numbers are &minus;6 and &minus;4.<br><br>Split the middle term:<br>3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 6x &minus; 4x + 8 = 0<br>Group the terms:<br>3x(x &minus; 2) &minus; 4(x &minus; 2) = 0<br>(3x &minus; 4)(x &minus; 2) = 0<br><br>Setting each factor to zero:<br>3x &minus; 4 = 0 &rarr; x = 4/3<br>x &minus; 2 = 0 &rarr; x = 2<br><br>Roots: <b>x = 2 or x = 4/3</b>.",
       "difficulty": "easy",
       "points": 1
     }
