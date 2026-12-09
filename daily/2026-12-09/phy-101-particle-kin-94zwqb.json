@@ -3,16 +3,718 @@
   "title": "PHY 101 : PARTICLE KINEMATICS",
   "subject": "PHY 101",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 42,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 42
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1796838636237.5217,
+      "question": "Physical quantities described by both magnitude and direction are classified as which of the following?",
+      "options": [
+        "Scalars",
+        "Tensors",
+        "Vectors",
+        "Matrices"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Physical quantities that require both magnitude and direction for their description are classified as vectors.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.9966,
+      "question": "Physical quantities that are described by magnitude only are known as which of the following?",
+      "options": [
+        "Scalars",
+        "Vectors",
+        "Momentum",
+        "Displacement"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Scalars are characterized by their magnitude or size only, without considering direction.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.327,
+      "question": "Which of the following represents a scalar quantity?",
+      "options": [
+        "Force",
+        "Velocity",
+        "Acceleration",
+        "Mass"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Mass is a scalar quantity as it only has magnitude and does not require a direction to be described.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.755,
+      "question": "Scalar quantities obey which type of arithmetic rules?",
+      "options": [
+        "Vector",
+        "Ordinary",
+        "Tensor",
+        "Matrix"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Scalar quantities follow ordinary rules of arithmetic, such as simply adding their magnitudes.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.7083,
+      "question": "Which of the following is an example of a vector quantity?",
+      "options": [
+        "Speed",
+        "Distance",
+        "Momentum",
+        "Density"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Momentum includes both magnitude and direction, making it a vector quantity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.805,
+      "question": "The length of the line representing a vector denotes its what?",
+      "options": [
+        "Magnitude",
+        "Direction",
+        "Angle",
+        "Origin"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The length of the arrow used to represent a vector corresponds to its magnitude.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.0056,
+      "question": "In printed text, a vector is commonly represented by using which formatting style?",
+      "options": [
+        "Italic letters",
+        "Underlined letters",
+        "Bold letters",
+        "Superscript letters"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Vectors are often represented by a letter with an arrow on top or by using bold letters.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.3792,
+      "question": "Two vectors are considered equal if they have the same magnitude and which other property?",
+      "options": [
+        "Origin",
+        "Mass",
+        "Speed",
+        "Direction"
+      ],
+      "correctAnswer": 3,
+      "explanation": "For two vectors to be equal, they must have the exact same magnitude and point in the same direction.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.613,
+      "question": "A unit vector has a magnitude equal to which value?",
+      "options": [
+        "One",
+        "Zero",
+        "Infinity",
+        "Negative one"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A unit vector is defined as a vector with a magnitude of exactly one.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.2288,
+      "question": "A null vector is characterized by having which magnitude?",
+      "options": [
+        "One",
+        "Zero",
+        "Infinity",
+        "Negative one"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A null vector is a vector with a magnitude of zero.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.5337,
+      "question": "A vector is said to be resolved into its components when it is expressed using which system?",
+      "options": [
+        "Polar coordinate",
+        "Spherical coordinate",
+        "Cylindrical coordinate",
+        "Cartesian coordinate"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Resolving a vector into components involves expressing it along the axes of a Cartesian coordinate system.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.515,
+      "question": "Which unit vector corresponds to the z-axis direction?",
+      "options": [
+        "k",
+        "i",
+        "j",
+        "r"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The unit vectors i, j, and k represent the x, y, and z axes respectively.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.663,
+      "question": "The expression A = Aₓi + Aᵧj + A_zk represents a vector in how many dimensions?",
+      "options": [
+        "One",
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The presence of three unit vectors (i, j, k) indicates the vector is represented in three dimensions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.8193,
+      "question": "The magnitude of a vector in two dimensions can be calculated using which theorem?",
+      "options": [
+        "Binomial theorem",
+        "Remainder theorem",
+        "Pythagorean theorem",
+        "Fundamental theorem"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The magnitude is calculated using the Pythagorean theorem, √(Aₓ² + Aᵧ²).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.6555,
+      "question": "Adding vectors by drawing the head of one to the tail of the other is known as which method?",
+      "options": [
+        "Triangle",
+        "Parallelogram",
+        "Polygon",
+        "Component"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The head-to-tail method is also called the triangle law of vector addition.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.0437,
+      "question": "The resultant of two vectors P and Q at an angle θ is given by R = √(P² + Q² + 2PQcosθ). This relates to which method?",
+      "options": [
+        "Triangle",
+        "Component",
+        "Polygon",
+        "Parallelogram"
+      ],
+      "correctAnswer": 3,
+      "explanation": "This formula is derived using the parallelogram law of vector addition.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636239.881,
+      "question": "Determine the magnitude of the vector A = 3i + 8j + 4k.",
+      "options": [
+        "9.43 units",
+        "8.49 units",
+        "10.25 units",
+        "7.50 units"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Magnitude |A| = √(3² + 8² + 4²) = √(9 + 64 + 16) = √89 ≈ 9.43 units.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.5698,
+      "question": "Given vectors A = 3i + 8j + 4k and B = 2i + 8j - 2k, find the sum A + B.",
+      "options": [
+        "5i + 16j - 2k",
+        "i + 16j + 6k",
+        "5i - 16j + 2k",
+        "5i + 16j + 2k"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Adding corresponding components: (3+2)i + (8+8)j + (4-2)k = 5i + 16j + 2k.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.94,
+      "question": "Multiplying a vector by a scalar yields a new vector. This operation is known as what?",
+      "options": [
+        "Vector multiplication",
+        "Scalar multiplication",
+        "Dot product",
+        "Cross product"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Scalar multiplication involves multiplying a vector by a real number to yield another vector.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.2432,
+      "question": "Vector multiplication is done through which two specific methods?",
+      "options": [
+        "Addition and subtraction",
+        "Scalar and matrix",
+        "Dot and cross",
+        "Resolving and combining"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The two types of vector multiplication are the scalar (dot) product and the vector (cross) product.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.9565,
+      "question": "The vector product of two vectors is also known as which type of product?",
+      "options": [
+        "Cross",
+        "Scalar",
+        "Dot",
+        "Inner"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The vector product is commonly referred to as the cross product.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.5288,
+      "question": "The magnitude of the cross product A x B is mathematically expressed by which formula?",
+      "options": [
+        "|A||B|cosθ",
+        "|A| + |B|",
+        "|A| / |B|",
+        "|A||B|sinθ"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The magnitude of the vector product is calculated as the product of their magnitudes and the sine of the angle between them.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.83,
+      "question": "If the cross product of two vectors yields a zero vector, the two vectors are said to be what?",
+      "options": [
+        "Perpendicular",
+        "Orthogonal",
+        "Parallel",
+        "Unit vectors"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The cross product is zero when vectors are parallel, meaning the angle between them is 0° or 180°.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.3074,
+      "question": "In the cross product rule, what is the result of the operation i x j?",
+      "options": [
+        "-k",
+        "k",
+        "0",
+        "1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Following the anticlockwise rule for cross products, i x j yields k.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.6177,
+      "question": "For the cross product in the clockwise direction, what does j x i equal?",
+      "options": [
+        "-k",
+        "k",
+        "0",
+        "-j"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Reversing the order in a cross product changes the sign, so j x i equals -k.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.1814,
+      "question": "Calculate the cross product A x B for A = 3i - j + 3k and B = -i + 2j - k.",
+      "options": [
+        "5i - 5k",
+        "-5i - 5k",
+        "-5i + 5k",
+        "5i + 5k"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Using the determinant method: i(-1(-1) - 3(2)) - j(3(-1) - 3(-1)) + k(3(2) - (-1)(-1)) = -5i - 0j + 5k = -5i + 5k.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.175,
+      "question": "The scalar product of two vectors is also referred to as which product?",
+      "options": [
+        "Cross",
+        "Dot",
+        "Outer",
+        "Vector"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The scalar product is commonly known as the dot product.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.4658,
+      "question": "The dot product between two vectors A and B is defined mathematically by which equation?",
+      "options": [
+        "|A||B|sinθ",
+        "|A| + |B|cosθ",
+        "|A| * |B|",
+        "|A||B|cosθ"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The dot product is the product of their magnitudes and the cosine of the angle between them.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.022,
+      "question": "If two vectors are perpendicular to each other, their dot product is equal to what?",
+      "options": [
+        "Zero",
+        "One",
+        "Infinity",
+        "Negative one"
+      ],
+      "correctAnswer": 0,
+      "explanation": "When vectors are at 90 degrees, cos(90) is zero, making the entire dot product zero.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.5872,
+      "question": "The dot product of two vectors obeys which mathematical property?",
+      "options": [
+        "Anticommutative",
+        "Associative",
+        "Commutative",
+        "Distributive only"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The dot product is commutative, meaning A . B = B . A.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.712,
+      "question": "The dot product in terms of vector components is given by which expression?",
+      "options": [
+        "(Aₓ+Bₓ)i + (Aᵧ+Bᵧ)j + (A_z+B_z)k",
+        "AₓBₓ + AᵧBᵧ + A_zB_z",
+        "AₓBᵧ + AᵧBₓ + A_zB_z",
+        "AₓBₓ - AᵧBᵧ - A_zB_z"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The scalar product is the sum of the products of their corresponding components.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.9375,
+      "question": "Calculate the dot product of vectors A = 3i - j + 3k and B = -i + 2j - k.",
+      "options": [
+        "8",
+        "-4",
+        "4",
+        "-8"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A . B = (3)(-1) + (-1)(2) + (3)(-1) = -3 - 2 - 3 = -8.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.962,
+      "question": "Which mathematical property states that A . (B + C) = A . B + A . C?",
+      "options": [
+        "Commutative law",
+        "Associative law",
+        "Distributive law",
+        "Identity law"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The distributive law allows the dot product to be distributed over addition.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.6873,
+      "question": "Find (A + B) . C given A = 3i - j + 2k, B = -i + 3j - 4k, and C = 2i + j - 5k.",
+      "options": [
+        "16",
+        "12",
+        "20",
+        "8"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A + B = 2i + 2j - 2k. Then, (2i + 2j - 2k) . (2i + j - 5k) = (2)(2) + (2)(1) + (-2)(-5) = 4 + 2 + 10 = 16.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.1528,
+      "question": "A man walks 2 km east and then 2 km north. The magnitude of his displacement vector is what?",
+      "options": [
+        "4.00 km",
+        "2.00 km",
+        "1.41 km",
+        "2.83 km"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The displacement is the hypotenuse of a right triangle with sides 2 and 2. Magnitude = √(2² + 2²) = √8 = 2.83 km.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.0798,
+      "question": "A force F = 4i + 3j + 2k acts on a particle moving through displacement d = 2i + j - k. Calculate the work done by the force.",
+      "options": [
+        "7 J",
+        "5 J",
+        "9 J",
+        "3 J"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Work is the dot product of force and displacement: F . d = (4)(2) + (3)(1) + (2)(-1) = 8 + 3 - 2 = 9 J.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.011,
+      "question": "Two forces acting on a body are 15 N each, one towards the north and the other towards the east. What is the magnitude of the resultant force?",
+      "options": [
+        "21.2 N",
+        "30.0 N",
+        "15.0 N",
+        "10.6 N"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The resultant of two equal perpendicular forces is √(15² + 15²) = 15√2 ≈ 21.2 N.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.6023,
+      "question": "What is the cross product of the vector i with itself, i x i?",
+      "options": [
+        "i",
+        "-i",
+        "k",
+        "0"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The cross product of any vector with itself is always the zero vector.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.1274,
+      "question": "Given vectors A = 2i - 5j + 4k, B = -2i + 3j - k, and C = -i + 3j - 4k, find A + B + C.",
+      "options": [
+        "i - j + k",
+        "-i + j - k",
+        "-i - j - k",
+        "i + j + k"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Summing components: (2-2-1)i + (-5+3+3)j + (4-1-4)k = -i + j - k.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.2598,
+      "question": "The cross product of two vectors results in a new vector that is doing what relative to the original two?",
+      "options": [
+        "Parallel to both",
+        "Parallel to the first only",
+        "Perpendicular to both",
+        "In the same plane"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The resulting vector from a cross product is orthogonal (perpendicular) to the plane containing the original vectors.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.668,
+      "question": "The angle between two mutually perpendicular vectors A and B is which value?",
+      "options": [
+        "90°",
+        "0°",
+        "45°",
+        "180°"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Mutually perpendicular vectors intersect at a right angle, which is 90 degrees.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.6436,
+      "question": "What is the dot product of the unit vectors j and k?",
+      "options": [
+        "1",
+        "-1",
+        "Infinity",
+        "0"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Since j and k are perpendicular unit vectors, their dot product is zero.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.3289,
+      "question": "The cross product operation is anticommutative, meaning A x B is equal to which expression?",
+      "options": [
+        "B x A",
+        "A . B",
+        "-(B x A)",
+        "B . A"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Reversing the order of vectors in a cross product reverses the direction of the resulting vector.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.095,
+      "question": "Which vector product operation yields a scalar quantity?",
+      "options": [
+        "Dot product",
+        "Cross product",
+        "Vector product",
+        "Triple product"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The dot product of two vectors results in a scalar (a single number).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.877,
+      "question": "Which vector product operation yields a vector quantity?",
+      "options": [
+        "Dot product",
+        "Cross product",
+        "Scalar product",
+        "Inner product"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The cross product of two vectors results in a new vector quantity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.931,
+      "question": "Given a vector D = mA, the quantity m represents what kind of value?",
+      "options": [
+        "Vector",
+        "Matrix",
+        "Tensor",
+        "Scalar"
+      ],
+      "correctAnswer": 3,
+      "explanation": "In scalar multiplication D = mA, the variable m is a scalar quantity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.7566,
+      "question": "Calculate the magnitude of vector B = 2i + 8j - 2k.",
+      "options": [
+        "9.43 units",
+        "7.21 units",
+        "8.49 units",
+        "6.00 units"
+      ],
+      "correctAnswer": 2,
+      "explanation": "|B| = √(2² + 8² + (-2)²) = √(4 + 64 + 4) = √72 ≈ 8.49 units.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.2126,
+      "question": "Determine the cross product i x k.",
+      "options": [
+        "-j",
+        "j",
+        "k",
+        "0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Following the anticlockwise rule (i to j to k), i x k goes backwards, yielding -j.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.469,
+      "question": "The area of the parallelogram formed by two vectors A and B is equal to the magnitude of what?",
+      "options": [
+        "Their dot product",
+        "Their sum",
+        "Their difference",
+        "Their cross product"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Geometrically, the magnitude of the cross product |A x B| represents the area of the parallelogram defined by the two vectors.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1796838636240.2607,
+      "question": "If A = 3i - 2j + k and B = 4i + 2j - 2k, what is the cross product A x B?",
+      "options": [
+        "-2i - 10j - 14k",
+        "2i + 10j + 14k",
+        "2i - 10j + 14k",
+        "2i + 10j - 14k"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A x B = i(-2(-2) - 1(2)) - j(3(-2) - 1(4)) + k(3(2) - (-2)(4)) = i(4 - 2) - j(-6 - 4) + k(6 + 8) = 2i + 10j + 14k.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
