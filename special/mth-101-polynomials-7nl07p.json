@@ -3,7 +3,7 @@
   "title": "MTH 101: POLYNOMIALS",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 35,
+  "totalQuestions": 32,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -31,20 +31,6 @@
       "points": 1
     },
     {
-      "id": 1797022797232.6174,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the degree of the polynomial <b>P(x) = (x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 1)(x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 5)</b>?</div>",
-      "options": [
-        "2",
-        "3",
-        "5",
-        "6"
-      ],
-      "correctAnswer": 2,
-      "explanation": "The degree of a polynomial is the highest power of the variable. When multiplying two polynomials, their degrees are added.<br><br>The degree of (x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 1) is 2.<br>The degree of (x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 5) is 3.<br><br>Degree = 2 + 3 = <b>5</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1797022797232.0303,
       "question": "<div style='font-size: 1.1em; font-weight: 600;'>Identify the leading coefficient of the polynomial <b>P(x) = 4x &minus; 7x<span style='vertical-align: super; font-size: 0.75em;'>4</span> + 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 9</b>.</div>",
       "options": [
@@ -55,34 +41,6 @@
       ],
       "correctAnswer": 1,
       "explanation": "The leading coefficient is the coefficient of the term with the highest degree.<br><br>The highest power of x is 4 (x<span style='vertical-align: super; font-size: 0.75em;'>4</span>). The term is &minus;7x<span style='vertical-align: super; font-size: 0.75em;'>4</span>.<br>Therefore, the leading coefficient is <b>&minus;7</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797232.1445,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If <b>P(x) = 2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + kx &minus; 5</b>, and <b>P(1) = 0</b>, what is the value of k?</div>",
-      "options": [
-        "2",
-        "4",
-        "6",
-        "8"
-      ],
-      "correctAnswer": 2,
-      "explanation": "Substitute x = 1 into the polynomial and set it to 0:<br>P(1) = 2(1)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3(1)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + k(1) &minus; 5 = 0<br>2 &minus; 3 + k &minus; 5 = 0<br>k &minus; 6 = 0<br><b>k = 6</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797232.4827,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Which of the following is a zero polynomial?</div>",
-      "options": [
-        "P(x) = x",
-        "P(x) = 0",
-        "P(x) = 1",
-        "P(x) = x &minus; 1"
-      ],
-      "correctAnswer": 1,
-      "explanation": "A zero polynomial is a polynomial in which all the coefficients are equal to zero. Its value is always 0, regardless of the value of the variable. Therefore, <b>P(x) = 0</b> is the zero polynomial.",
       "difficulty": "easy",
       "points": 1
     },
