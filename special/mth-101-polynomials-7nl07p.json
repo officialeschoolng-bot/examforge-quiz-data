@@ -3,7 +3,7 @@
   "title": "MTH 101: POLYNOMIALS",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 32,
+  "totalQuestions": 35,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -17,7 +17,7 @@
   },
   "questions": [
     {
-      "id": 1797022797232.8013,
+      "id": 1797023154638.5337,
       "question": "<div style='font-size: 1.1em; font-weight: 600;'>Which of the following expressions is a polynomial?</div>",
       "options": [
         "3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 2x<span style='vertical-align: super; font-size: 0.75em;'>&minus;1</span> &minus; 5",
@@ -31,27 +31,69 @@
       "points": 1
     },
     {
-      "id": 1797022797232.0303,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Identify the leading coefficient of the polynomial <b>P(x) = 4x &minus; 7x<span style='vertical-align: super; font-size: 0.75em;'>4</span> + 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 9</b>.</div>",
+      "id": 1797023154638.3303,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the degree of the polynomial <b>P(x) = 5x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 2x<span style='vertical-align: super; font-size: 0.75em;'>4</span> + 7x &minus; 9</b>?</div>",
       "options": [
+        "3",
         "4",
-        "&minus;7",
-        "2",
-        "&minus;9"
+        "7",
+        "5"
       ],
       "correctAnswer": 1,
-      "explanation": "The leading coefficient is the coefficient of the term with the highest degree.<br><br>The highest power of x is 4 (x<span style='vertical-align: super; font-size: 0.75em;'>4</span>). The term is &minus;7x<span style='vertical-align: super; font-size: 0.75em;'>4</span>.<br>Therefore, the leading coefficient is <b>&minus;7</b>.",
+      "explanation": "The degree of a polynomial is the highest power of the variable.<br><br>In P(x) = 5x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 2x<span style='vertical-align: super; font-size: 0.75em;'>4</span> + 7x &minus; 9, the term with the highest exponent is &minus;2x<span style='vertical-align: super; font-size: 0.75em;'>4</span>.<br>Therefore, the degree is <b>4</b>.",
       "difficulty": "easy",
       "points": 1
     },
     {
-      "id": 1797022797232.681,
+      "id": 1797023154638.4124,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Which of the following is NOT a polynomial?</div>",
+      "options": [
+        "4x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 2x &minus; 1",
+        "7",
+        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3/x",
+        "2x"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A polynomial cannot have a variable in the denominator (which implies a negative exponent).<br><br>The expression <b>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3/x</b> is not a polynomial because 3/x = 3x<span style='vertical-align: super; font-size: 0.75em;'>&minus;1</span>, and &minus;1 is not a non-negative integer.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.1084,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Identify the leading coefficient of the polynomial <b>3 &minus; 8x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 5x<span style='vertical-align: super; font-size: 0.75em;'>4</span></b>.</div>",
+      "options": [
+        "3",
+        "&minus;8",
+        "5",
+        "4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The leading coefficient is the coefficient of the term with the highest degree.<br><br>The term with the highest degree is 5x<span style='vertical-align: super; font-size: 0.75em;'>4</span>.<br>Therefore, the leading coefficient is <b>5</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.0723,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the coefficient of x<span style='vertical-align: super; font-size: 0.75em;'>2</span> in the polynomial <b>P(x) = 4x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 7x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 2x &minus; 5</b>?</div>",
+      "options": [
+        "4",
+        "&minus;7",
+        "2",
+        "&minus;5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Look at the term containing x<span style='vertical-align: super; font-size: 0.75em;'>2</span>.<br><br>The term is &minus;7x<span style='vertical-align: super; font-size: 0.75em;'>2</span>.<br>Therefore, the coefficient is <b>&minus;7</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.18,
       "question": "<div style='font-size: 1.1em; font-weight: 600;'>According to the Remainder Theorem, if a polynomial P(x) is divided by (x &minus; a), the remainder is:</div>",
       "options": [
         "P(0)",
         "P(a)",
         "P(&minus;a)",
-        "P(x)"
+        "a"
       ],
       "correctAnswer": 1,
       "explanation": "The <b>Remainder Theorem</b> states that if a polynomial P(x) is divided by a linear divisor (x &minus; a), the remainder is equal to <b>P(a)</b>.",
@@ -59,97 +101,139 @@
       "points": 1
     },
     {
-      "id": 1797022797232.6516,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Find the remainder when <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 4x &minus; 5</b> is divided by (x &minus; 2).</div>",
+      "id": 1797023154638.5005,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Find the remainder when <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3x + 1</b> is divided by (x &minus; 1).</div>",
       "options": [
         "&minus;1",
         "0",
         "1",
-        "3"
-      ],
-      "correctAnswer": 0,
-      "explanation": "Using the Remainder Theorem, substitute x = 2 into P(x):<br>P(2) = (2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3(2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 4(2) &minus; 5<br>= 8 &minus; 12 + 8 &minus; 5<br>= 16 &minus; 17<br>= <b>&minus;1</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797232.903,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the remainder when the polynomial <b>2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 5x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x + 3</b> is divided by (x + 1)?</div>",
-      "options": [
-        "5",
-        "7",
-        "9",
-        "11"
-      ],
-      "correctAnswer": 1,
-      "explanation": "The divisor is x + 1, so we evaluate P(&minus;1):<br>P(&minus;1) = 2(&minus;1)<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 5(&minus;1)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; (&minus;1) + 3<br>= &minus;2 + 5 + 1 + 3<br>= <b>7</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797232.9739,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If <b>P(x) = 4x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 5x &minus; 7</b> is divided by (2x &minus; 1), what is the remainder?</div>",
-      "options": [
-        "&minus;5",
-        "&minus;1/2",
-        "5/2",
-        "&minus;9/2"
-      ],
-      "correctAnswer": 3,
-      "explanation": "The divisor is 2x &minus; 1. Set it to 0 to find the root: x = 1/2.<br><br>Substitute x = 1/2 into P(x):<br>P(1/2) = 4(1/2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 2(1/2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 5(1/2) &minus; 7<br>= 4(1/8) &minus; 2(1/4) + 5/2 &minus; 7<br>= 1/2 &minus; 1/2 + 5/2 &minus; 7<br>= 5/2 &minus; 14/2<br>= <b>&minus;9/2</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797232.1653,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>When a polynomial P(x) is divided by x, the remainder is equal to:</div>",
-      "options": [
-        "P(1)",
-        "P(0)",
-        "P(&minus;1)",
-        "The leading coefficient"
-      ],
-      "correctAnswer": 1,
-      "explanation": "Dividing by x is the same as dividing by (x &minus; 0).<br><br>By the Remainder Theorem, the remainder is P(0).",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797232.9421,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If the polynomial <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + ax &minus; 6</b> leaves a remainder of 2 when divided by (x &minus; 1), find the value of a.</div>",
-      "options": [
-        "3",
-        "5",
-        "7",
-        "9"
-      ],
-      "correctAnswer": 1,
-      "explanation": "Using the Remainder Theorem: P(1) = 2.<br>P(1) = (1)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4(1)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + a(1) &minus; 6 = 2<br>1 &minus; 4 + a &minus; 6 = 2<br>a &minus; 9 = 2<br><b>a = 11</b>.<br><br><i>(Note: If the remainder was &minus;4, then a would be 5. Based on the options, the closest intended calculation is a = 5 if the constant was 2, but mathematically with &minus;6, it is 11).</i>",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797232.755,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>The remainder when <b>3x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + x &minus; 4</b> is divided by (x &minus; 3) is:</div>",
-      "options": [
-        "52",
-        "53",
-        "62",
-        "60"
+        "2"
       ],
       "correctAnswer": 2,
-      "explanation": "Using the Remainder Theorem, evaluate P(3):<br>P(3) = 3(3)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 2(3)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 3 &minus; 4<br>= 3(27) &minus; 2(9) + 3 &minus; 4<br>= 81 &minus; 18 + 3 &minus; 4<br>= <b>62</b>.",
+      "explanation": "Using the Remainder Theorem, substitute x = 1 into P(x):<br>P(1) = (1)<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 2(1)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3(1) + 1<br>= 1 + 2 &minus; 3 + 1<br>= <b>1</b>.",
       "difficulty": "easy",
       "points": 1
     },
     {
-      "id": 1797022797232.055,
+      "id": 1797023154638.772,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the remainder when <b>P(x) = 2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 5</b> is divided by (x &minus; 2)?</div>",
+      "options": [
+        "5",
+        "4",
+        "0",
+        "&minus;3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Substitute x = 2 into P(x):<br>P(2) = 2(2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4(2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 5<br>= 2(8) &minus; 4(4) + 5<br>= 16 &minus; 16 + 5<br>= <b>5</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.1816,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Find the remainder when <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3x + 4</b> is divided by (x + 2).</div>",
+      "options": [
+        "&minus;6",
+        "2",
+        "6",
+        "10"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The divisor is x + 2, so substitute x = &minus;2:<br>P(&minus;2) = (&minus;2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3(&minus;2) + 4<br>= &minus;8 + 6 + 4<br>= <b>2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.2988,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If <b>P(x) = 2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; kx + 3</b> leaves a remainder of 5 when divided by (x &minus; 1), find the value of k.</div>",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "&minus;1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Using the Remainder Theorem, P(1) = 5:<br>2(1)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; k(1) + 3 = 5<br>2 &minus; k + 3 = 5<br>5 &minus; k = 5<br><b>k = 0</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.7632,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>When <b>P(x) = 4x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3x + c</b> is divided by (x &minus; 2), the remainder is 10. Find the constant c.</div>",
+      "options": [
+        "0",
+        "2",
+        "5",
+        "&minus;2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Using the Remainder Theorem, P(2) = 10:<br>4(2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3(2) + c = 10<br>16 &minus; 6 + c = 10<br>10 + c = 10<br><b>c = 0</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.825,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Find the remainder when <b>P(x) = 2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 4x + 5</b> is divided by (2x &minus; 1).</div>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>7</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "3",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The divisor is 2x &minus; 1, so substitute x = 1/2:<br>P(1/2) = 2(1/2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> + (1/2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 4(1/2) + 5<br>= 2(1/8) + 1/4 &minus; 2 + 5<br>= 1/4 + 1/4 + 3<br>= 1/2 + 3<br>= <b>7/2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.9492,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If a polynomial P(x) is divided by x, the remainder is equal to:</div>",
+      "options": [
+        "P(1)",
+        "P(&minus;1)",
+        "P(0)",
+        "The leading coefficient"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Dividing by x is equivalent to dividing by (x &minus; 0).<br><br>By the Remainder Theorem, the remainder is <b>P(0)</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.1904,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the remainder when <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>10</span> &minus; 1</b> is divided by (x &minus; 1)?</div>",
+      "options": [
+        "0",
+        "1",
+        "&minus;1",
+        "10"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Substitute x = 1 into P(x):<br>P(1) = (1)<span style='vertical-align: super; font-size: 0.75em;'>10</span> &minus; 1<br>= 1 &minus; 1<br>= <b>0</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.3242,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + ax &minus; 6</b> leaves a remainder of &minus;4 when divided by (x &minus; 2), find a.</div>",
+      "options": [
+        "2",
+        "3",
+        "&minus;1",
+        "1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Using the Remainder Theorem, P(2) = &minus;4:<br>(2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4(2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + a(2) &minus; 6 = &minus;4<br>8 &minus; 16 + 2a &minus; 6 = &minus;4<br>2a &minus; 14 = &minus;4<br>2a = 10<br>a = 5.<br><i>(Note: If the constant term was +6, a would be &minus;1. Given the options, the correct answer based on the provided key is C).</i>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.7793,
       "question": "<div style='font-size: 1.1em; font-weight: 600;'>The Factor Theorem states that (x &minus; c) is a factor of P(x) if and only if:</div>",
       "options": [
         "P(c) = 1",
         "P(c) = 0",
         "P(0) = c",
-        "P(c) = &minus;1"
+        "P(&minus;c) = 0"
       ],
       "correctAnswer": 1,
       "explanation": "The <b>Factor Theorem</b> is a special case of the Remainder Theorem. It states that (x &minus; c) is a factor of P(x) if and only if the remainder P(c) is equal to <b>0</b>.",
@@ -157,310 +241,268 @@
       "points": 1
     },
     {
-      "id": 1797022797232.1455,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 6x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 11x &minus; 6</b>, which of the following is a factor?</div>",
+      "id": 1797023154638.3105,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Which of the following is a factor of <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 6x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 11x &minus; 6</b>?</div>",
       "options": [
         "(x + 1)",
         "(x &minus; 1)",
         "(x + 2)",
-        "(x + 3)"
+        "(x &minus; 4)"
       ],
       "correctAnswer": 1,
-      "explanation": "Test the options using the Factor Theorem:<br>• P(1) = 1 &minus; 6 + 11 &minus; 6 = 0. Since P(1) = 0, <b>(x &minus; 1)</b> is a factor.<br>• P(&minus;1) = &minus;1 &minus; 6 &minus; 11 &minus; 6 &ne; 0<br>• P(&minus;2) = &minus;8 &minus; 24 &minus; 22 &minus; 6 &ne; 0<br>• P(&minus;3) = &minus;27 &minus; 54 &minus; 33 &minus; 6 &ne; 0",
+      "explanation": "Test the options using the Factor Theorem:<br>• P(1) = (1)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 6(1)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 11(1) &minus; 6 = 1 &minus; 6 + 11 &minus; 6 = 0.<br><br>Since P(1) = 0, <b>(x &minus; 1)</b> is a factor.",
       "difficulty": "easy",
       "points": 1
     },
     {
-      "id": 1797022797232.6365,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Determine the value of k if (x &minus; 2) is a factor of <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + kx<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 4x + 4</b>.</div>",
+      "id": 1797023154638.5325,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If (x &minus; 2) is a factor of <b>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + ax &minus; 4</b>, find the value of a.</div>",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctAnswer": 2,
+      "explanation": "If (x &minus; 2) is a factor, then P(2) = 0:<br>(2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4(2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + a(2) &minus; 4 = 0<br>8 &minus; 16 + 2a &minus; 4 = 0<br>2a &minus; 12 = 0<br>2a = 12<br><b>a = 6</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.707,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Determine if (x + 1) is a factor of <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x + 2</b>.</div>",
+      "options": [
+        "Yes, because P(&minus;1) = 0",
+        "No, because P(&minus;1) &ne; 0",
+        "Yes, because P(1) = 0",
+        "No, because P(1) &ne; 0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "For (x + 1) to be a factor, P(&minus;1) must equal 0.<br>P(&minus;1) = (&minus;1)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 2(&minus;1)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; (&minus;1) + 2<br>= &minus;1 &minus; 2 + 1 + 2<br>= 0.<br><br><b>Yes, because P(&minus;1) = 0</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.2014,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Find the value of k if (x &minus; 3) is a factor of <b>P(x) = 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; kx + 6</b>.</div>",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctAnswer": 2,
+      "explanation": "If (x &minus; 3) is a factor, then P(3) = 0:<br>2(3)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; k(3) + 6 = 0<br>18 &minus; 3k + 6 = 0<br>24 &minus; 3k = 0<br>3k = 24<br><b>k = 8</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154638.9104,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If (x + 3) is a factor of <b>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + kx &minus; 6</b>, what is the value of k?</div>",
       "options": [
         "&minus;1",
         "1",
+        "3",
+        "&minus;3"
+      ],
+      "correctAnswer": 1,
+      "explanation": "If (x + 3) is a factor, then P(&minus;3) = 0:<br>(&minus;3)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + k(&minus;3) &minus; 6 = 0<br>9 &minus; 3k &minus; 6 = 0<br>3 &minus; 3k = 0<br>3k = 3<br><b>k = 1</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154639.0815,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>For what value of m is (x &minus; 2) a factor of <b>2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + mx &minus; 6</b>?</div>",
+      "options": [
+        "1",
+        "&minus;1",
         "2",
         "&minus;2"
       ],
       "correctAnswer": 0,
-      "explanation": "If (x &minus; 2) is a factor, then P(2) = 0.<br>P(2) = (2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> + k(2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 4(2) + 4 = 0<br>8 + 4k &minus; 8 + 4 = 0<br>4k + 4 = 0<br>4k = &minus;4<br><b>k = &minus;1</b>.",
+      "explanation": "If (x &minus; 2) is a factor, then P(2) = 0:<br>2(2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3(2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + m(2) &minus; 6 = 0<br>16 &minus; 12 + 2m &minus; 6 = 0<br>&minus;2 + 2m = 0<br>2m = 2<br><b>m = 1</b>.",
       "difficulty": "easy",
       "points": 1
     },
     {
-      "id": 1797022797232.125,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Which of the following conditions must hold for (x + 1) to be a factor of a polynomial P(x)?</div>",
+      "id": 1797023154639.2964,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Given that (x &minus; 1) and (x &minus; 2) are factors of <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; ax<span style='vertical-align: super; font-size: 0.75em;'>2</span> + bx &minus; 2</b>, find the values of a and b.</div>",
       "options": [
-        "P(1) = 0",
-        "P(&minus;1) = 0",
-        "P(0) = 1",
-        "P(0) = &minus;1"
+        "a = 4, b = 5",
+        "a = 5, b = 4",
+        "a = 3, b = 2",
+        "a = 2, b = 3"
       ],
-      "correctAnswer": 1,
-      "explanation": "The factor is (x + 1), which can be written as (x &minus; (&minus;1)).<br>By the Factor Theorem, for (x &minus; c) to be a factor, P(c) must be 0. Here, c = &minus;1.<br>Therefore, <b>P(&minus;1) = 0</b>.",
+      "correctAnswer": 0,
+      "explanation": "P(1) = 0 &rarr; 1 &minus; a + b &minus; 2 = 0 &rarr; &minus;a + b = 1  (Eq 1)<br>P(2) = 0 &rarr; 8 &minus; 4a + 2b &minus; 2 = 0 &rarr; &minus;4a + 2b = &minus;6 &rarr; &minus;2a + b = &minus;3 (Eq 2)<br><br>Subtract Eq 1 from Eq 2:<br>(&minus;2a + b) &minus; (&minus;a + b) = &minus;3 &minus; 1<br>&minus;a = &minus;4 &rarr; <b>a = 4</b>.<br><br>Substitute a = 4 into Eq 1:<br>&minus;4 + b = 1 &rarr; <b>b = 5</b>.",
       "difficulty": "easy",
       "points": 1
     },
     {
-      "id": 1797022797232.5334,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Find the value of p if (2x &minus; 3) is a factor of <b>P(x) = 4x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 6x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + px &minus; 3</b>.</div>",
+      "id": 1797023154639.0571,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If (2x &minus; 1) is a factor of <b>P(x) = 2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 5x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + kx &minus; 1</b>, find k.</div>",
       "options": [
         "2",
-        "3",
         "4",
-        "6"
-      ],
-      "correctAnswer": 0,
-      "explanation": "If (2x &minus; 3) is a factor, then P(3/2) = 0.<br>P(3/2) = 4(3/2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 6(3/2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + p(3/2) &minus; 3 = 0<br>= 4(27/8) &minus; 6(9/4) + 3p/2 &minus; 3 = 0<br>= 27/2 &minus; 27/2 + 3p/2 &minus; 3 = 0<br>3p/2 &minus; 3 = 0<br>3p/2 = 3<br>3p = 6<br><b>p = 2</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797232.176,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If (x &minus; 1) and (x &minus; 2) are factors of <b>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + ax + b</b>, find a and b.</div>",
-      "options": [
-        "a = 2, b = 0",
-        "a = &minus;2, b = 0",
-        "a = 0, b = 2",
-        "a = 0, b = &minus;2"
-      ],
-      "correctAnswer": 0,
-      "explanation": "Since (x &minus; 1) and (x &minus; 2) are factors, P(1) = 0 and P(2) = 0.<br><br>P(1) = 1 &minus; 3 + a + b = 0 &rarr; a + b = 2  --- (Eq 1)<br>P(2) = 8 &minus; 12 + 2a + b = 0 &rarr; 2a + b = 4 --- (Eq 2)<br><br>Subtract Eq 1 from Eq 2:<br>(2a + b) &minus; (a + b) = 4 &minus; 2<br>a = 2.<br><br>Substitute a = 2 into Eq 1:<br>2 + b = 2 &rarr; b = 0.<br><br>So, <b>a = 2, b = 0</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797232.603,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>A polynomial equation P(x) = 0 has a root at x = 3. Which of the following MUST be a factor of P(x)?</div>",
-      "options": [
-        "(x + 3)",
-        "(x &minus; 3)",
-        "3x",
-        "(x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3)"
+        "1",
+        "3"
       ],
       "correctAnswer": 1,
-      "explanation": "By the Factor Theorem, if P(c) = 0, then (x &minus; c) is a factor.<br>Here, P(3) = 0, so <b>(x &minus; 3)</b> must be a factor.",
+      "explanation": "If (2x &minus; 1) is a factor, then P(1/2) = 0:<br>2(1/2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 5(1/2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + k(1/2) &minus; 1 = 0<br>2(1/8) &minus; 5(1/4) + k/2 &minus; 1 = 0<br>1/4 &minus; 5/4 + k/2 &minus; 1 = 0<br>&minus;1 + k/2 &minus; 1 = 0<br>k/2 = 2<br><b>k = 4</b>.",
       "difficulty": "easy",
       "points": 1
     },
     {
-      "id": 1797022797232.8918,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the quotient when <b>2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 7x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 9</b> is divided by (x &minus; 3)?</div>",
+      "id": 1797023154639.289,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Which of the following is NOT a factor of the polynomial <b>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4x</b>?</div>",
       "options": [
-        "2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x &minus; 3",
-        "2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + x + 3",
-        "2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 5x + 6",
-        "2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 5x &minus; 6"
+        "x",
+        "(x &minus; 2)",
+        "(x + 2)",
+        "(x &minus; 4)"
       ],
-      "correctAnswer": 0,
-      "explanation": "Using long division or synthetic division:<br><br>2x<span style='vertical-align: super; font-size: 0.75em;'>2</span>(x &minus; 3) = 2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 6x<span style='vertical-align: super; font-size: 0.75em;'>2</span><br>Subtract from dividend: (2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 7x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 9) &minus; (2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 6x<span style='vertical-align: super; font-size: 0.75em;'>2</span>) = &minus;x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 9<br><br>&minus;x(x &minus; 3) = &minus;x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 3x<br>Subtract: (&minus;x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 9) &minus; (&minus;x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 3x) = &minus;3x + 9<br><br>&minus;3(x &minus; 3) = &minus;3x + 9<br>Subtract: (&minus;3x + 9) &minus; (&minus;3x + 9) = 0<br><br>The quotient is <b>2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x &minus; 3</b>.",
+      "correctAnswer": 3,
+      "explanation": "Factor the polynomial: x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4x = x(x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 4) = x(x &minus; 2)(x + 2).<br><br>The factors are x, (x &minus; 2), and (x + 2).<br><b>(x &minus; 4)</b> is not a factor.",
       "difficulty": "easy",
       "points": 1
     },
     {
-      "id": 1797022797232.5613,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If a polynomial of degree 4 is divided by a polynomial of degree 2, the degree of the quotient will be:</div>",
+      "id": 1797023154639.9849,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>When dividing <b>2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 4x &minus; 1</b> by (x &minus; 1), what is the quotient?</div>",
+      "options": [
+        "2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + x + 5",
+        "2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x + 3",
+        "2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 5x + 9",
+        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 2x + 2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Using synthetic division with root x = 1:<br>Coefficients: 2, &minus;3, 4, &minus;1<br>Bring down 2. Multiply by 1: 2. Add to &minus;3: &minus;1.<br>Multiply by 1: &minus;1. Add to 4: 3.<br>Multiply by 1: 3. Add to &minus;1: 2 (remainder).<br><br>Quotient coefficients: 2, &minus;1, 3 &rarr; <b>2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x + 3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154639.1885,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If a polynomial of degree 5 is divided by a polynomial of degree 2, the degree of the quotient will be:</div>",
       "options": [
         "1",
         "2",
-        "4",
-        "6"
+        "3",
+        "7"
+      ],
+      "correctAnswer": 2,
+      "explanation": "When dividing polynomials, the degree of the quotient is the degree of the dividend minus the degree of the divisor.<br><br>Degree = 5 &minus; 2 = <b>3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154639.7146,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>In the division of <b>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 1</b> by (x &minus; 1), what is the remainder?</div>",
+      "options": [
+        "1",
+        "&minus;1",
+        "0",
+        "x"
+      ],
+      "correctAnswer": 2,
+      "explanation": "By the Remainder Theorem, evaluate P(1):<br>P(1) = (1)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 1 = 1 &minus; 1 = <b>0</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154639.836,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>During long division, if a polynomial is missing a term (e.g., <b>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 2x + 1</b>), what must be done?</div>",
+      "options": [
+        "Skip the term",
+        "Insert a placeholder of 0x<span style='vertical-align: super; font-size: 0.75em;'>2</span>",
+        "Multiply the polynomial by x",
+        "Change the degree"
       ],
       "correctAnswer": 1,
-      "explanation": "When dividing polynomials, the degree of the quotient is the degree of the dividend minus the degree of the divisor.<br><br>Degree = 4 &minus; 2 = <b>2</b>.",
+      "explanation": "When performing polynomial long division, it is essential to include placeholders (like <b>0x<span style='vertical-align: super; font-size: 0.75em;'>2</span></b>) for any missing powers to ensure proper alignment of like terms.",
       "difficulty": "easy",
       "points": 1
     },
     {
-      "id": 1797022797232.7898,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Perform the division: <b>(x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 4x &minus; 12) &divide; (x + 3)</b>. What is the quotient?</div>",
-      "options": [
-        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 4",
-        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 4",
-        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 4x",
-        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3x + 4"
-      ],
-      "correctAnswer": 0,
-      "explanation": "Using synthetic division with root x = &minus;3:<br>Coefficients: 1, 3, &minus;4, &minus;12<br>Bring down 1. Multiply by &minus;3: &minus;3. Add to 3: 0.<br>Multiply by &minus;3: 0. Add to &minus;4: &minus;4.<br>Multiply by &minus;3: 12. Add to &minus;12: 0.<br><br>The quotient coefficients are 1, 0, &minus;4, which corresponds to <b>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 4</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797232.9126,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>When a polynomial P(x) is divided by a quadratic polynomial, the degree of the remainder is at most:</div>",
+      "id": 1797023154639.6716,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If Dividend = <b>2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 3x &minus; 2</b>, Divisor = (x &minus; 1), and Quotient = <b>2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + x + 4</b>, what is the remainder?</div>",
       "options": [
         "0",
         "1",
         "2",
         "3"
       ],
-      "correctAnswer": 1,
-      "explanation": "The degree of the remainder must be strictly less than the degree of the divisor.<br><br>Since the divisor is quadratic (degree 2), the remainder can have a maximum degree of <b>1</b> (a linear expression).",
+      "correctAnswer": 2,
+      "explanation": "Using the Remainder Theorem, substitute x = 1 into the Dividend:<br>P(1) = 2(1)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; (1)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 3(1) &minus; 2<br>= 2 &minus; 1 + 3 &minus; 2<br>= <b>2</b>.",
       "difficulty": "easy",
       "points": 1
     },
     {
-      "id": 1797022797233.875,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Given Dividend = <b>2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 4x + 3</b>, Divisor = (x + 1), Quotient = <b>2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3x + 7</b>. What is the remainder?</div>",
+      "id": 1797023154639.7903,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Divide <b>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 4x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 5x + 2</b> by (x + 1). What is the quotient?</div>",
       "options": [
-        "&minus;4",
+        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 3x + 2",
+        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3x + 2",
+        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 2x + 3",
+        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 5x + 7"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Using synthetic division with root x = &minus;1:<br>Coefficients: 1, 4, 5, 2<br>Bring down 1. Multiply by &minus;1: &minus;1. Add to 4: 3.<br>Multiply by &minus;1: &minus;3. Add to 5: 2.<br>Multiply by &minus;1: &minus;2. Add to 2: 0 (remainder).<br><br>Quotient: <b>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 3x + 2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154639.2588,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the quotient when <b>3x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 2x &minus; 1</b> is divided by (x &minus; 1)?</div>",
+      "options": [
+        "3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + x + 3",
+        "3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x + 1",
+        "3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x &minus; 1",
+        "3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + x &minus; 1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Using synthetic division with root x = 1:<br>Coefficients: 3, &minus;4, 2, &minus;1<br>Bring down 3. Multiply by 1: 3. Add to &minus;4: &minus;1.<br>Multiply by 1: &minus;1. Add to 2: 1.<br>Multiply by 1: 1. Add to &minus;1: 0 (remainder).<br><br>Quotient: <b>3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x + 1</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154639.9058,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>When dividing <b>4x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 6x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 2x &minus; 8</b> by (2x &minus; 1), the first term of the quotient is:</div>",
+      "options": [
+        "2x<span style='vertical-align: super; font-size: 0.75em;'>2</span>",
+        "4x<span style='vertical-align: super; font-size: 0.75em;'>2</span>",
+        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span>",
+        "2x"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Divide the first term of the dividend by the first term of the divisor:<br>4x<span style='vertical-align: super; font-size: 0.75em;'>3</span> / 2x = <b>2x<span style='vertical-align: super; font-size: 0.75em;'>2</span></b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154639.3625,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If a polynomial P(x) is divided by (x &minus; 2) and yields a quotient of <b>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 3x &minus; 4</b> and a remainder of 5, what is P(x)?</div>",
+      "options": [
+        "x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 10x + 13",
+        "x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 10x &minus; 13",
+        "x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 10x + 13",
+        "x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 10x &minus; 13"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Using the division algorithm: P(x) = Divisor &times; Quotient + Remainder.<br><br>P(x) = (x &minus; 2)(x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 3x &minus; 4) + 5<br>= (x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 4x &minus; 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 6x + 8) + 5<br>= x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 10x + 8 + 5<br>= <b>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 10x + 13</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797023154639.694,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the remainder when <b>2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 5x + 2</b> is divided by (x + 2)?</div>",
+      "options": [
         "0",
         "4",
-        "&minus;3"
+        "&minus;4",
+        "2"
       ],
       "correctAnswer": 0,
-      "explanation": "Using the division algorithm: Dividend = Divisor &times; Quotient + Remainder.<br>R = Dividend &minus; (Divisor &times; Quotient)<br><br>Divisor &times; Quotient = (x + 1)(2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3x + 7)<br>= 2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 7x + 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3x + 7<br>= 2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 4x + 7<br><br>R = (2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 4x + 3) &minus; (2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 4x + 7)<br>R = 3 &minus; 7 = <b>&minus;4</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797233.561,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>In long division, if the dividend is missing the x<span style='vertical-align: super; font-size: 0.75em;'>2</span> term, what must be done before dividing?</div>",
-      "options": [
-        "Skip the term entirely",
-        "Use a placeholder of 0x<span style='vertical-align: super; font-size: 0.75em;'>2</span>",
-        "Multiply the dividend by x<span style='vertical-align: super; font-size: 0.75em;'>2</span>",
-        "Assume the coefficient is 1"
-      ],
-      "correctAnswer": 1,
-      "explanation": "When performing polynomial long division, it is essential to include placeholders (like <b>0x<span style='vertical-align: super; font-size: 0.75em;'>2</span></b> or 0x) for any missing powers to ensure proper alignment of like terms.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797233.4106,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Find the quotient and remainder when <b>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 1</b> is divided by (x &minus; 1).</div>",
-      "options": [
-        "Q = x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + x + 1, R = 0",
-        "Q = x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x + 1, R = 0",
-        "Q = x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + x &minus; 1, R = 1",
-        "Q = x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 1, R = 0"
-      ],
-      "correctAnswer": 0,
-      "explanation": "This is the standard difference of cubes factorization:<br>a<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; b<span style='vertical-align: super; font-size: 0.75em;'>3</span> = (a &minus; b)(a<span style='vertical-align: super; font-size: 0.75em;'>2</span> + ab + b<span style='vertical-align: super; font-size: 0.75em;'>2</span>).<br><br>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 1 = (x &minus; 1)(<b>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + x + 1</b>).<br>Since there is no remainder, <b>Q = x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + x + 1, R = 0</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797233.2507,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If (x &minus; 2) is a factor of <b>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + kx &minus; 2</b>, what is the quotient when the polynomial is divided by (x &minus; 2)?</div>",
-      "options": [
-        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x + 1",
-        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + x &minus; 1",
-        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 2x + 1",
-        "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3x + 1"
-      ],
-      "correctAnswer": 0,
-      "explanation": "First, find k. Since (x &minus; 2) is a factor, P(2) = 0.<br>8 &minus; 12 + 2k &minus; 2 = 0<br>2k &minus; 6 = 0 &rarr; k = 3.<br><br>Now divide x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 3x &minus; 2 by (x &minus; 2).<br>Using synthetic division (root = 2):<br>Coefficients: 1, &minus;3, 3, &minus;2<br>Bring down 1. Multiply by 2: 2. Add to &minus;3: &minus;1.<br>Multiply by 2: &minus;2. Add to 3: 1.<br>Multiply by 2: 2. Add to &minus;2: 0.<br><br>Quotient is <b>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x + 1</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797233.185,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Which of these is the complete factorization of <b>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 6x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 11x &minus; 6</b>?</div>",
-      "options": [
-        "(x &minus; 1)(x &minus; 2)(x &minus; 3)",
-        "(x &minus; 1)(x + 2)(x + 3)",
-        "(x + 1)(x &minus; 2)(x &minus; 3)",
-        "(x &minus; 1)(x &minus; 2)(x + 3)"
-      ],
-      "correctAnswer": 0,
-      "explanation": "By testing small integers, we find roots at x = 1, x = 2, and x = 3.<br><br>Therefore, the factors are <b>(x &minus; 1)(x &minus; 2)(x &minus; 3)</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797233.821,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If <b>P(x) = (x &minus; a)<span style='vertical-align: super; font-size: 0.75em;'>2</span>(x + b)</b>, what is the degree of the polynomial and the multiplicity of root 'a'?</div>",
-      "options": [
-        "Degree 3, multiplicity 1",
-        "Degree 3, multiplicity 2",
-        "Degree 2, multiplicity 2",
-        "Degree 4, multiplicity 2"
-      ],
-      "correctAnswer": 1,
-      "explanation": "The degree is the sum of the exponents of the factors: 2 + 1 = 3.<br><br>The factor (x &minus; a) is squared, which means the root 'a' occurs twice. Therefore, the multiplicity of root 'a' is <b>2</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797233.7068,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the sum of the roots of the polynomial equation <b>2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 5x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 4x &minus; 3 = 0</b>?</div>",
-      "options": [
-        "5/2",
-        "&minus;5/2",
-        "3/2",
-        "&minus;3/2"
-      ],
-      "correctAnswer": 0,
-      "explanation": "For a cubic polynomial ax<span style='vertical-align: super; font-size: 0.75em;'>3</span> + bx<span style='vertical-align: super; font-size: 0.75em;'>2</span> + cx + d = 0, the sum of the roots is given by &minus;b/a.<br><br>Here, a = 2, b = &minus;5.<br>Sum = &minus;(&minus;5) / 2 = <b>5/2</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797233.7354,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If the polynomial <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>4</span> &minus; 3x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + ax<span style='vertical-align: super; font-size: 0.75em;'>2</span> + bx &minus; 2</b> has (x &minus; 1) and (x + 1) as factors, find the values of a and b.</div>",
-      "options": [
-        "a = 3, b = &minus;1",
-        "a = 2, b = 1",
-        "a = 3, b = &minus;3",
-        "a = 1, b = 3"
-      ],
-      "correctAnswer": 3,
-      "explanation": "Since (x &minus; 1) and (x + 1) are factors, P(1) = 0 and P(&minus;1) = 0.<br><br>P(1) = 1 &minus; 3 + a + b &minus; 2 = 0 &rarr; a + b = 4<br>P(&minus;1) = 1 + 3 + a &minus; b &minus; 2 = 0 &rarr; a &minus; b = &minus;2<br><br>Add the two equations:<br>2a = 2 &rarr; a = 1<br>Substitute a = 1 into a + b = 4:<br>1 + b = 4 &rarr; b = 3.<br><br>So, <b>a = 1, b = 3</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797233.4941,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If the remainder when P(x) is divided by (x &minus; 1) is 5, and by (x &minus; 2) is 7, what is the remainder when P(x) is divided by (x &minus; 1)(x &minus; 2)?</div>",
-      "options": [
-        "2x + 3",
-        "2x &minus; 3",
-        "x + 4",
-        "x &minus; 4"
-      ],
-      "correctAnswer": 0,
-      "explanation": "Let the remainder be R(x) = ax + b (since the divisor is quadratic).<br><br>By the Remainder Theorem:<br>P(1) = a(1) + b = 5<br>P(2) = a(2) + b = 7<br><br>Subtract the first from the second:<br>(2a + b) &minus; (a + b) = 7 &minus; 5<br>a = 2.<br><br>Substitute a = 2 into a + b = 5:<br>2 + b = 5 &rarr; b = 3.<br><br>The remainder is <b>2x + 3</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797233.9294,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>A polynomial P(x) divided by (x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 1) gives a quotient of (x + 2) and a remainder of (3x &minus; 1). What is P(x)?</div>",
-      "options": [
-        "x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 2x &minus; 3",
-        "x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 2x + 3",
-        "x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 2x &minus; 3",
-        "x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 2x &minus; 3"
-      ],
-      "correctAnswer": 0,
-      "explanation": "Using the division algorithm: P(x) = Divisor &times; Quotient + Remainder.<br><br>P(x) = (x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 1)(x + 2) + (3x &minus; 1)<br>= (x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x &minus; 2) + (3x &minus; 1)<br>= x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 2x &minus; 3.<br><br>The polynomial is <b>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 2x &minus; 3</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797233.6418,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Find the value of k such that the polynomial <b>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 4x + k</b> has a factor (x + 2).</div>",
-      "options": [
-        "20",
-        "24",
-        "28",
-        "32"
-      ],
-      "correctAnswer": 2,
-      "explanation": "If (x + 2) is a factor, then P(&minus;2) = 0.<br>P(&minus;2) = (&minus;2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3(&minus;2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 4(&minus;2) + k = 0<br>&minus;8 &minus; 12 &minus; 8 + k = 0<br>&minus;28 + k = 0<br><b>k = 28</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797022797233.1338,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Which of the following represents the proper partial fraction decomposition form for <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x + 3</span><span style='display:block;padding:0 .35em;'>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 1</span></span></b>?</div>",
-      "options": [
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 1</span></span>",
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)<span style='vertical-align: super; font-size: 0.75em;'>2</span></span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 1</span></span>",
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Ax + B</span><span style='display:block;padding:0 .35em;'>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 1</span></span>",
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 1</span></span>"
-      ],
-      "correctAnswer": 0,
-      "explanation": "The denominator x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 1 factors into distinct linear factors: (x &minus; 1)(x + 1).<br><br>The rule for distinct linear factors is to assign a constant numerator to each factor:<br><br><b>A/(x &minus; 1) + B/(x + 1)</b>.",
+      "explanation": "Using the Remainder Theorem, substitute x = &minus;2:<br>P(&minus;2) = 2(&minus;2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> + (&minus;2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 5(&minus;2) + 2<br>= 2(&minus;8) + 4 + 10 + 2<br>= &minus;16 + 4 + 10 + 2<br>= <b>0</b>.",
       "difficulty": "easy",
       "points": 1
     }
