@@ -3,7 +3,7 @@
   "title": "MTH 101: POLYNOMIALS",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 35,
+  "totalQuestions": 30,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -255,20 +255,6 @@
       "points": 1
     },
     {
-      "id": 1797023154638.5325,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If (x &minus; 2) is a factor of <b>x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + ax &minus; 4</b>, find the value of a.</div>",
-      "options": [
-        "2",
-        "4",
-        "6",
-        "8"
-      ],
-      "correctAnswer": 2,
-      "explanation": "If (x &minus; 2) is a factor, then P(2) = 0:<br>(2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4(2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + a(2) &minus; 4 = 0<br>8 &minus; 16 + 2a &minus; 4 = 0<br>2a &minus; 12 = 0<br>2a = 12<br><b>a = 6</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1797023154638.707,
       "question": "<div style='font-size: 1.1em; font-weight: 600;'>Determine if (x + 1) is a factor of <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; x + 2</b>.</div>",
       "options": [
@@ -279,62 +265,6 @@
       ],
       "correctAnswer": 0,
       "explanation": "For (x + 1) to be a factor, P(&minus;1) must equal 0.<br>P(&minus;1) = (&minus;1)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 2(&minus;1)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; (&minus;1) + 2<br>= &minus;1 &minus; 2 + 1 + 2<br>= 0.<br><br><b>Yes, because P(&minus;1) = 0</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797023154638.2014,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Find the value of k if (x &minus; 3) is a factor of <b>P(x) = 2x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; kx + 6</b>.</div>",
-      "options": [
-        "4",
-        "6",
-        "8",
-        "10"
-      ],
-      "correctAnswer": 2,
-      "explanation": "If (x &minus; 3) is a factor, then P(3) = 0:<br>2(3)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; k(3) + 6 = 0<br>18 &minus; 3k + 6 = 0<br>24 &minus; 3k = 0<br>3k = 24<br><b>k = 8</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797023154638.9104,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If (x + 3) is a factor of <b>x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + kx &minus; 6</b>, what is the value of k?</div>",
-      "options": [
-        "&minus;1",
-        "1",
-        "3",
-        "&minus;3"
-      ],
-      "correctAnswer": 1,
-      "explanation": "If (x + 3) is a factor, then P(&minus;3) = 0:<br>(&minus;3)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + k(&minus;3) &minus; 6 = 0<br>9 &minus; 3k &minus; 6 = 0<br>3 &minus; 3k = 0<br>3k = 3<br><b>k = 1</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797023154639.0815,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>For what value of m is (x &minus; 2) a factor of <b>2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + mx &minus; 6</b>?</div>",
-      "options": [
-        "1",
-        "&minus;1",
-        "2",
-        "&minus;2"
-      ],
-      "correctAnswer": 0,
-      "explanation": "If (x &minus; 2) is a factor, then P(2) = 0:<br>2(2)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 3(2)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + m(2) &minus; 6 = 0<br>16 &minus; 12 + 2m &minus; 6 = 0<br>&minus;2 + 2m = 0<br>2m = 2<br><b>m = 1</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797023154639.2964,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Given that (x &minus; 1) and (x &minus; 2) are factors of <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; ax<span style='vertical-align: super; font-size: 0.75em;'>2</span> + bx &minus; 2</b>, find the values of a and b.</div>",
-      "options": [
-        "a = 4, b = 5",
-        "a = 5, b = 4",
-        "a = 3, b = 2",
-        "a = 2, b = 3"
-      ],
-      "correctAnswer": 0,
-      "explanation": "P(1) = 0 &rarr; 1 &minus; a + b &minus; 2 = 0 &rarr; &minus;a + b = 1  (Eq 1)<br>P(2) = 0 &rarr; 8 &minus; 4a + 2b &minus; 2 = 0 &rarr; &minus;4a + 2b = &minus;6 &rarr; &minus;2a + b = &minus;3 (Eq 2)<br><br>Subtract Eq 1 from Eq 2:<br>(&minus;2a + b) &minus; (&minus;a + b) = &minus;3 &minus; 1<br>&minus;a = &minus;4 &rarr; <b>a = 4</b>.<br><br>Substitute a = 4 into Eq 1:<br>&minus;4 + b = 1 &rarr; <b>b = 5</b>.",
       "difficulty": "easy",
       "points": 1
     },
