@@ -3,7 +3,7 @@
   "title": "PHYSICS COMPETITION QUESTIONS",
   "subject": "Physics",
   "description": "",
-  "totalQuestions": 27,
+  "totalQuestions": 39,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -391,6 +391,174 @@
       ],
       "correctAnswer": 1,
       "explanation": "<b>Step 1: Find velocity</b><br>v = dx/dt = 9t<sup>2</sup> - 4t + 1<br><br><b>Step 2: Find acceleration</b><br>a = dv/dt = 18t - 4<br><br><b>Step 3: Substitute t = 1 s</b><br>a = 18(1) - 4 = 18 - 4 = <b>14 m/s<sup>2</sup></b>.<br><br>• Option A is the velocity at t=1.<br>• Option C is the acceleration at t=2 (18*2 - 4 = 32? No, 18*(1.2) = 21.6. It's a distractor).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797082841119.6047,
+      "question": "<div style='background: rgba(128,128,128,0.12); border: 1px solid rgba(128,128,128,0.3); border-radius: 10px; margin: 15px 0; width: 100%; box-sizing: border-box; overflow: hidden;'><table style='width: 100%; height: 130px; border-collapse: collapse; margin: 0; padding: 0;'><tr><td style='width: 50px; vertical-align: top; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-top: -8px; margin-left: -8px;'></td><td style='text-align: center; vertical-align: middle; padding: 10px 5px; border: none;'><span style='font-size: 1.15em; font-weight: 800; line-height: 1.4; color: currentColor;'>What causes a change in an object's state of motion?</span></td><td style='width: 50px; vertical-align: bottom; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-left: auto; margin-bottom: -8px; margin-right: -8px; transform: rotate(180deg);'></td></tr></table></div>",
+      "options": [
+        "<span style='font-size: 1.1em;'>Mass</span>",
+        "<span style='font-size: 1.1em;'>Net force</span>",
+        "<span style='font-size: 1.1em;'>Velocity</span>",
+        "<span style='font-size: 1.1em;'>Inertia</span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "According to Newton's First and Second Laws, an object maintains its state of rest or uniform motion unless acted upon by a <b>net force</b>. A net force is required to cause acceleration or a change in motion.<br><br>• Option A (Mass) measures inertia but does not cause the change.<br>• Option C (Velocity) is the result of the change.<br>• Option D (Inertia) is the resistance to change.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797082841120.972,
+      "question": "<div style='background: rgba(128,128,128,0.12); border: 1px solid rgba(128,128,128,0.3); border-radius: 10px; margin: 15px 0; width: 100%; box-sizing: border-box; overflow: hidden;'><table style='width: 100%; height: 130px; border-collapse: collapse; margin: 0; padding: 0;'><tr><td style='width: 50px; vertical-align: top; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-top: -8px; margin-left: -8px;'></td><td style='text-align: center; vertical-align: middle; padding: 10px 5px; border: none;'><span style='font-size: 1.15em; font-weight: 800; line-height: 1.4; color: currentColor;'>Which of the following is a field force?</span></td><td style='width: 50px; vertical-align: bottom; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-left: auto; margin-bottom: -8px; margin-right: -8px; transform: rotate(180deg);'></td></tr></table></div>",
+      "options": [
+        "<span style='font-size: 1.1em;'>Tension</span>",
+        "<span style='font-size: 1.1em;'>Friction</span>",
+        "<span style='font-size: 1.1em;'>Gravity</span>",
+        "<span style='font-size: 1.1em;'>Normal force</span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A field force is a force that acts without physical contact between objects. <b>Gravity</b> is a field force that acts at a distance.<br><br>• Options A (Tension), B (Friction), and D (Normal force) are all contact forces, meaning they require physical touch.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797082841120.2698,
+      "question": "<div style='background: rgba(128,128,128,0.12); border: 1px solid rgba(128,128,128,0.3); border-radius: 10px; margin: 15px 0; width: 100%; box-sizing: border-box; overflow: hidden;'><table style='width: 100%; height: 130px; border-collapse: collapse; margin: 0; padding: 0;'><tr><td style='width: 50px; vertical-align: top; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-top: -8px; margin-left: -8px;'></td><td style='text-align: center; vertical-align: middle; padding: 10px 5px; border: none;'><span style='font-size: 1.15em; font-weight: 800; line-height: 1.4; color: currentColor;'>What is the quantitative measure of inertia?</span></td><td style='width: 50px; vertical-align: bottom; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-left: auto; margin-bottom: -8px; margin-right: -8px; transform: rotate(180deg);'></td></tr></table></div>",
+      "options": [
+        "<span style='font-size: 1.1em;'>Weight</span>",
+        "<span style='font-size: 1.1em;'>Mass</span>",
+        "<span style='font-size: 1.1em;'>Velocity</span>",
+        "<span style='font-size: 1.1em;'>Force</span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Inertia is an object's resistance to a change in its state of motion. The standard quantitative measure of inertia is <b>mass</b>. The greater the mass, the greater the inertia.<br><br>• Option A (Weight) depends on gravity and location, unlike inertia.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797082841121.7988,
+      "question": "<div style='background: rgba(128,128,128,0.12); border: 1px solid rgba(128,128,128,0.3); border-radius: 10px; margin: 15px 0; width: 100%; box-sizing: border-box; overflow: hidden;'><table style='width: 100%; height: 130px; border-collapse: collapse; margin: 0; padding: 0;'><tr><td style='width: 50px; vertical-align: top; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-top: -8px; margin-left: -8px;'></td><td style='text-align: center; vertical-align: middle; padding: 10px 5px; border: none;'><span style='font-size: 1.15em; font-weight: 800; line-height: 1.4; color: currentColor;'>What is a reference frame where Newton's First Law holds called?</span></td><td style='width: 50px; vertical-align: bottom; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-left: auto; margin-bottom: -8px; margin-right: -8px; transform: rotate(180deg);'></td></tr></table></div>",
+      "options": [
+        "<span style='font-size: 1.1em;'>Rotating</span>",
+        "<span style='font-size: 1.1em;'>Inertial</span>",
+        "<span style='font-size: 1.1em;'>Non-inertial</span>",
+        "<span style='font-size: 1.1em;'>Accelerating</span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An <b>inertial</b> reference frame is one in which Newton's laws of motion hold true. It is a frame that is either at rest or moving with a constant velocity (not accelerating).<br><br>• Options A, C, and D describe accelerating frames where fictitious forces appear, so Newton's first law does not hold without modification.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797082841121.7153,
+      "question": "<div style='background: rgba(128,128,128,0.12); border: 1px solid rgba(128,128,128,0.3); border-radius: 10px; margin: 15px 0; width: 100%; box-sizing: border-box; overflow: hidden;'><table style='width: 100%; height: 130px; border-collapse: collapse; margin: 0; padding: 0;'><tr><td style='width: 50px; vertical-align: top; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-top: -8px; margin-left: -8px;'></td><td style='text-align: center; vertical-align: middle; padding: 10px 5px; border: none;'><span style='font-size: 1.15em; font-weight: 800; line-height: 1.4; color: currentColor;'>What is the SI unit of force?</span></td><td style='width: 50px; vertical-align: bottom; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-left: auto; margin-bottom: -8px; margin-right: -8px; transform: rotate(180deg);'></td></tr></table></div>",
+      "options": [
+        "<span style='font-size: 1.1em;'>Joule</span>",
+        "<span style='font-size: 1.1em;'>Newton</span>",
+        "<span style='font-size: 1.1em;'>Watt</span>",
+        "<span style='font-size: 1.1em;'>Pascal</span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The SI unit of force is the <b>Newton (N)</b>. One Newton is the force required to accelerate a 1 kg mass at 1 m/s<sup>2</sup>.<br><br>• Option A (Joule) is energy.<br>• Option C (Watt) is power.<br>• Option D (Pascal) is pressure.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797082841121.417,
+      "question": "<div style='background: rgba(128,128,128,0.12); border: 1px solid rgba(128,128,128,0.3); border-radius: 10px; margin: 15px 0; width: 100%; box-sizing: border-box; overflow: hidden;'><table style='width: 100%; height: 130px; border-collapse: collapse; margin: 0; padding: 0;'><tr><td style='width: 50px; vertical-align: top; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-top: -8px; margin-left: -8px;'></td><td style='text-align: center; vertical-align: middle; padding: 10px 5px; border: none;'><span style='font-size: 1.15em; font-weight: 800; line-height: 1.4; color: currentColor;'>According to Newton's Second Law, acceleration is inversely proportional to what?</span></td><td style='width: 50px; vertical-align: bottom; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-left: auto; margin-bottom: -8px; margin-right: -8px; transform: rotate(180deg);'></td></tr></table></div>",
+      "options": [
+        "<span style='font-size: 1.1em;'>Force</span>",
+        "<span style='font-size: 1.1em;'>Mass</span>",
+        "<span style='font-size: 1.1em;'>Velocity</span>",
+        "<span style='font-size: 1.1em;'>Time</span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Newton's Second Law is expressed as F = ma, or a = F/m. This shows that acceleration is directly proportional to force and inversely proportional to <b>mass</b>.<br><br>• Option A (Force) is directly proportional.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797082841121.6165,
+      "question": "<div style='background: rgba(128,128,128,0.12); border: 1px solid rgba(128,128,128,0.3); border-radius: 10px; margin: 15px 0; width: 100%; box-sizing: border-box; overflow: hidden;'><table style='width: 100%; height: 130px; border-collapse: collapse; margin: 0; padding: 0;'><tr><td style='width: 50px; vertical-align: top; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-top: -8px; margin-left: -8px;'></td><td style='text-align: center; vertical-align: middle; padding: 10px 5px; border: none;'><span style='font-size: 1.15em; font-weight: 800; line-height: 1.4; color: currentColor;'>If the net force on a moving object is zero, how does it move?</span></td><td style='width: 50px; vertical-align: bottom; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-left: auto; margin-bottom: -8px; margin-right: -8px; transform: rotate(180deg);'></td></tr></table></div>",
+      "options": [
+        "<span style='font-size: 1.1em;'>It stops</span>",
+        "<span style='font-size: 1.1em;'>It accelerates</span>",
+        "<span style='font-size: 1.1em;'>Constant velocity</span>",
+        "<span style='font-size: 1.1em;'>It changes direction</span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "By Newton's First Law, if the net force is zero, there is no acceleration. A moving object will continue to move in a straight line at a <b>constant velocity</b>.<br><br>• Option A is incorrect because no force is needed to keep an object moving.<br>• Options B and D require a net force.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797082841121.6328,
+      "question": "<div style='background: rgba(128,128,128,0.12); border: 1px solid rgba(128,128,128,0.3); border-radius: 10px; margin: 15px 0; width: 100%; box-sizing: border-box; overflow: hidden;'><table style='width: 100%; height: 130px; border-collapse: collapse; margin: 0; padding: 0;'><tr><td style='width: 50px; vertical-align: top; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-top: -8px; margin-left: -8px;'></td><td style='text-align: center; vertical-align: middle; padding: 10px 5px; border: none;'><span style='font-size: 1.15em; font-weight: 800; line-height: 1.4; color: currentColor;'>What type of force is the normal force?</span></td><td style='width: 50px; vertical-align: bottom; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-left: auto; margin-bottom: -8px; margin-right: -8px; transform: rotate(180deg);'></td></tr></table></div>",
+      "options": [
+        "<span style='font-size: 1.1em;'>Contact</span>",
+        "<span style='font-size: 1.1em;'>Field</span>",
+        "<span style='font-size: 1.1em;'>Magnetic</span>",
+        "<span style='font-size: 1.1em;'>Frictional</span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The normal force is a <b>contact force</b> exerted by a surface perpendicular to the object resting on it. It requires physical interaction between the object and the surface.<br><br>• Option B (Field) forces act at a distance.<br>• Option C (Magnetic) is a field force.<br>• Option D (Frictional) is another type of contact force, but the normal force is distinct from it.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797082841121.6614,
+      "question": "<div style='background: rgba(128,128,128,0.12); border: 1px solid rgba(128,128,128,0.3); border-radius: 10px; margin: 15px 0; width: 100%; box-sizing: border-box; overflow: hidden;'><table style='width: 100%; height: 130px; border-collapse: collapse; margin: 0; padding: 0;'><tr><td style='width: 50px; vertical-align: top; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-top: -8px; margin-left: -8px;'></td><td style='text-align: center; vertical-align: middle; padding: 10px 5px; border: none;'><span style='font-size: 1.15em; font-weight: 800; line-height: 1.4; color: currentColor;'>How do the forces in an action-reaction pair compare?</span></td><td style='width: 50px; vertical-align: bottom; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-left: auto; margin-bottom: -8px; margin-right: -8px; transform: rotate(180deg);'></td></tr></table></div>",
+      "options": [
+        "<span style='font-size: 1.1em;'>Equal, opposite</span>",
+        "<span style='font-size: 1.1em;'>Unequal, opposite</span>",
+        "<span style='font-size: 1.1em;'>Equal, same direction</span>",
+        "<span style='font-size: 1.1em;'>Unequal, same direction</span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Newton's Third Law states that for every action, there is an equal and opposite reaction. Therefore, the forces are <b>equal in magnitude and opposite in direction</b>.<br><br>• Options B and D are incorrect because the magnitudes are always equal.<br>• Option C is incorrect because the directions are always opposite.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797082841121.3315,
+      "question": "<div style='background: rgba(128,128,128,0.12); border: 1px solid rgba(128,128,128,0.3); border-radius: 10px; margin: 15px 0; width: 100%; box-sizing: border-box; overflow: hidden;'><table style='width: 100%; height: 130px; border-collapse: collapse; margin: 0; padding: 0;'><tr><td style='width: 50px; vertical-align: top; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-top: -8px; margin-left: -8px;'></td><td style='text-align: center; vertical-align: middle; padding: 10px 5px; border: none;'><span style='font-size: 1.15em; font-weight: 800; line-height: 1.4; color: currentColor;'>Where do action and reaction forces always act?</span></td><td style='width: 50px; vertical-align: bottom; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-left: auto; margin-bottom: -8px; margin-right: -8px; transform: rotate(180deg);'></td></tr></table></div>",
+      "options": [
+        "<span style='font-size: 1.1em;'>Same object</span>",
+        "<span style='font-size: 1.1em;'>Different objects</span>",
+        "<span style='font-size: 1.1em;'>Same axis</span>",
+        "<span style='font-size: 1.1em;'>Different speeds</span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A key part of Newton's Third Law is that the action and reaction forces always act on <b>different objects</b>. This is why they do not cancel each other out.<br><br>• Option A is incorrect; if they acted on the same object, they would cancel and nothing could ever accelerate.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797082841121.0403,
+      "question": "<div style='background: rgba(128,128,128,0.12); border: 1px solid rgba(128,128,128,0.3); border-radius: 10px; margin: 15px 0; width: 100%; box-sizing: border-box; overflow: hidden;'><table style='width: 100%; height: 130px; border-collapse: collapse; margin: 0; padding: 0;'><tr><td style='width: 50px; vertical-align: top; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-top: -8px; margin-left: -8px;'></td><td style='text-align: center; vertical-align: middle; padding: 10px 5px; border: none;'><span style='font-size: 1.15em; font-weight: 800; line-height: 1.4; color: currentColor;'>Which quantity remains constant regardless of location?</span></td><td style='width: 50px; vertical-align: bottom; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-left: auto; margin-bottom: -8px; margin-right: -8px; transform: rotate(180deg);'></td></tr></table>'\n</div>",
+      "options": [
+        "<span style='font-size: 1.1em;'>Weight</span>",
+        "<span style='font-size: 1.1em;'>Mass</span>",
+        "<span style='font-size: 1.1em;'>Gravity</span>",
+        "<span style='font-size: 1.1em;'>Force</span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<b>Mass</b> is an intrinsic property of an object and remains constant everywhere in the universe.<br><br>• Option A (Weight) depends on the local gravitational field and changes with location.<br>• Option C (Gravity) varies by location.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797082841121.8206,
+      "question": "<div style='background: rgba(128,128,128,0.12); border: 1px solid rgba(128,128,128,0.3); border-radius: 10px; margin: 15px 0; width: 100%; box-sizing: border-box; overflow: hidden;'><table style='width: 100%; height: 130px; border-collapse: collapse; margin: 0; padding: 0;'><tr><td style='width: 50px; vertical-align: top; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-top: -8px; margin-left: -8px;'></td><td style='text-align: center; vertical-align: middle; padding: 10px 5px; border: none;'><span style='font-size: 1.15em; font-weight: 800; line-height: 1.4; color: currentColor;'>What is the formula for weight?</span></td><td style='width: 50px; vertical-align: bottom; padding: 0; border: none;'><img src='https://cdn.jsdelivr.net/gh/officialeschoolng-bot/examforge-quiz-data@2f125c4854975001d5307dc6a2a6ed07a86acec7/uploaded-images/1796315950909-istockphoto-2174352786-612x612.png' width='50' alt='Christmas' style='display: block; margin-left: auto; margin-bottom: -8px; margin-right: -8px; transform: rotate(180deg);'></td></tr></table></div>",
+      "options": [
+        "<span style='font-size: 1.1em;'>w = ma</span>",
+        "<span style='font-size: 1.1em;'>w = mg</span>",
+        "<span style='font-size: 1.1em;'>w = m/g</span>",
+        "<span style='font-size: 1.1em;'>w = g/m</span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Weight is the gravitational force acting on an object. According to Newton's Second Law, Force = mass &times; acceleration. For weight, the acceleration is due to gravity (g).<br><br>Therefore, <b>w = mg</b>.<br><br>• Option A is Newton's second law for general acceleration.",
       "difficulty": "easy",
       "points": 1
     }
