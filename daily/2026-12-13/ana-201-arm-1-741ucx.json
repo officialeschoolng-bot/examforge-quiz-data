@@ -3,16 +3,438 @@
   "title": "ANA 201 : ARM 1",
   "subject": "ANA 201",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 30,
+  "defaultTimePerQuestion": 20,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
     "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 20
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1797134690424.3938,
+      "question": "The arm is the region of the upper limb located between which two structures?",
+      "options": [
+        "Shoulder and elbow",
+        "Elbow and wrist",
+        "Shoulder and wrist",
+        "Neck and shoulder"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The overview states the arm is the region between the shoulder and elbow.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.645,
+      "question": "Which structure is the most lateral bony point of the shoulder region?",
+      "options": [
+        "Acromion process",
+        "Greater tubercle of humerus",
+        "Medial epicondyle",
+        "Head of radius"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The greater tubercle of the humerus is listed as the most lateral shoulder bony point.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.9404,
+      "question": "The brachial artery pulse is felt in relation to which structure?",
+      "options": [
+        "Lateral to the biceps tendon",
+        "Medial to the biceps tendon",
+        "Behind the medial epicondyle",
+        "Anterior to the olecranon"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The brachial artery pulse is felt medial to the biceps tendon.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.5847,
+      "question": "The deep fascia of the arm sends intermuscular septa that attach to which structures?",
+      "options": [
+        "Medial and lateral epicondyles",
+        "Medial and lateral supracondylar ridges",
+        "Radial and ulnar tuberosities",
+        "Coracoid process and acromion"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The septa get attached to the medial and lateral supracondylar ridges.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.1614,
+      "question": "Which nerve pierces the medial intermuscular septum to enter the posterior compartment?",
+      "options": [
+        "Radial nerve",
+        "Ulnar nerve",
+        "Median nerve",
+        "Musculocutaneous nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The ulnar nerve pierces the medial septum posteriorly.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.353,
+      "question": "Which nerve pierces the lateral intermuscular septum to enter the anterior compartment?",
+      "options": [
+        "Ulnar nerve",
+        "Median nerve",
+        "Radial nerve",
+        "Axillary nerve"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The radial nerve pierces the lateral septum anteriorly.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.964,
+      "question": "Which of the following is a primary content of the anterior compartment of the arm?",
+      "options": [
+        "Triceps brachii",
+        "Biceps brachii",
+        "Radial nerve",
+        "Profunda brachii artery"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The primary contents include biceps brachii, coracobrachialis, and brachialis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.602,
+      "question": "Which large nerve passes through the anterior compartment but is not a primary content?",
+      "options": [
+        "Axillary nerve",
+        "Suprascapular nerve",
+        "Radial nerve",
+        "Dorsal scapular nerve"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The median, ulnar, and radial nerves pass through.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.1443,
+      "question": "How many muscles occupy the anterior compartment of the arm?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The three muscles are biceps brachii, coracobrachialis, and brachialis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.9358,
+      "question": "Where does the long head of the biceps brachii originate?",
+      "options": [
+        "Tip of the coracoid process",
+        "Supraglenoid tubercle",
+        "Infraglenoid tubercle",
+        "Radial tuberosity"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The long head originates from the supraglenoid tubercle.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.0276,
+      "question": "The short head of the biceps brachii originates along with which muscle?",
+      "options": [
+        "Brachialis",
+        "Coracobrachialis",
+        "Deltoid",
+        "Triceps"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The short head arises with the coracobrachialis from the tip of the coracoid process.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.4895,
+      "question": "The biceps brachii inserts into which structure?",
+      "options": [
+        "Anterior radial tuberosity",
+        "Posterior radial tuberosity",
+        "Coronoid process",
+        "Olecranon process"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It inserts into the posterior part of the radial tuberosity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.4133,
+      "question": "Which nerve supplies the biceps brachii?",
+      "options": [
+        "Radial nerve",
+        "Median nerve",
+        "Musculocutaneous nerve",
+        "Ulnar nerve"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The nerve supply is the musculocutaneous nerve (C5, C6, C7).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.1284,
+      "question": "What is the primary action of the biceps brachii when the elbow is flexed?",
+      "options": [
+        "Pronation",
+        "Supination",
+        "Extension",
+        "Adduction"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is a strong supinator of the forearm when the elbow is flexed.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.0703,
+      "question": "The biceps reflex tests the integrity of which nerve and spinal segments?",
+      "options": [
+        "Radial nerve and C7, C8",
+        "Musculocutaneous nerve and C5, C6",
+        "Median nerve and C8, T1",
+        "Ulnar nerve and T1"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The reflex confirms the integrity of the musculocutaneous nerve and C5, C6 segments.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.9458,
+      "question": "Where does the coracobrachialis insert?",
+      "options": [
+        "Middle of the lateral border of the humerus",
+        "Middle of the medial border of the humerus",
+        "Anterior surface of the coronoid process",
+        "Radial tuberosity"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It inserts into the middle of the medial border of the humeral shaft.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.3472,
+      "question": "A persistent lower third head of the coracobrachialis forms which structure?",
+      "options": [
+        "Bicipital aponeurosis",
+        "Ligament of Struthers",
+        "Annular ligament",
+        "Transverse humeral ligament"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The persistent lower head forms the ligament of Struthers.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.6702,
+      "question": "The ligament of Struthers can compress which two structures?",
+      "options": [
+        "Radial nerve and profunda brachii",
+        "Median nerve and brachial artery",
+        "Ulnar nerve and superior ulnar collateral artery",
+        "Axillary nerve and posterior circumflex vessels"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It can compress the median nerve and brachial artery.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.6917,
+      "question": "At the level of coracobrachialis insertion, the circular shaft of the humerus becomes what shape?",
+      "options": [
+        "Oval",
+        "Triangular",
+        "Square",
+        "Flattened"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The circular shaft becomes triangular below this level.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.7432,
+      "question": "At this level, the median nerve crosses the brachial artery from which direction?",
+      "options": [
+        "Medial to lateral",
+        "Lateral to medial",
+        "Anterior to posterior",
+        "Posterior to anterior"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The median nerve crosses in front of the brachial artery from lateral to medial.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.5125,
+      "question": "The brachialis muscle is often called the what of the elbow joint?",
+      "options": [
+        "Guardian",
+        "Work-horse",
+        "Prime mover",
+        "Antagonist"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is the untiring strong flexor, often called the work-horse of the elbow joint.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.0261,
+      "question": "The brachialis has dual innervation by which two nerves?",
+      "options": [
+        "Median and ulnar",
+        "Musculocutaneous and radial",
+        "Radial and axillary",
+        "Median and musculocutaneous"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is innervated by the musculocutaneous (medial two-thirds) and radial (lateral one-third) nerves.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.927,
+      "question": "The musculocutaneous nerve arises from which cord of the brachial plexus?",
+      "options": [
+        "Medial cord",
+        "Posterior cord",
+        "Lateral cord",
+        "Superior cord"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It arises from the lateral cord in the axilla.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.135,
+      "question": "After piercing the deep fascia above the elbow, the musculocutaneous nerve continues as what?",
+      "options": [
+        "Posterior cutaneous nerve of forearm",
+        "Lateral cutaneous nerve of forearm",
+        "Medial cutaneous nerve of forearm",
+        "Superficial radial nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It continues as the lateral cutaneous nerve of the forearm.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.3328,
+      "question": "Injury to the musculocutaneous nerve results in the loss of which functions?",
+      "options": [
+        "Elbow extension and wrist flexion",
+        "Strong flexion and supination",
+        "Wrist extension and finger abduction",
+        "Finger flexion and thumb opposition"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Injury causes loss of strong flexion and supination, among other signs.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.6543,
+      "question": "The brachial artery begins at which structure?",
+      "options": [
+        "Outer border of the first rib",
+        "Lower border of the teres major",
+        "Lower border of the pectoralis minor",
+        "Upper border of the teres major"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It continues from the axillary artery at the teres major's lower border.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.874,
+      "question": "The brachial artery terminates by dividing into which two arteries?",
+      "options": [
+        "Radial and ulnar",
+        "Brachial and interosseous",
+        "Axillary and subclavian",
+        "Deep and superficial palmar arches"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It divides into the radial and ulnar arteries at the radial neck.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.2302,
+      "question": "What is the largest and first branch of the brachial artery?",
+      "options": [
+        "Superior ulnar collateral artery",
+        "Inferior ulnar collateral artery",
+        "Profunda brachii artery",
+        "Nutrient artery"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The profunda brachii artery is the largest and first branch.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.7898,
+      "question": "To arrest distal hemorrhage, the brachial artery is compressed against the humerus at the level of which structure?",
+      "options": [
+        "Surgical neck",
+        "Insertion of the coracobrachialis",
+        "Deltoid tuberosity",
+        "Medial epicondyle"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is compressed at the level of the insertion of the coracobrachialis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797134690424.2454,
+      "question": "Rupture of the brachial artery in a supracondylar fracture can cause which condition?",
+      "options": [
+        "Volkmann's ischemic contracture",
+        "Carpal tunnel syndrome",
+        "Tennis elbow",
+        "Frozen shoulder"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Rupture in supracondylar fracture can cause Volkmann's ischemic contracture.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
