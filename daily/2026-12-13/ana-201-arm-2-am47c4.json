@@ -3,16 +3,438 @@
   "title": "ANA 201 : ARM 2",
   "subject": "ANA 201",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 30,
+  "defaultTimePerQuestion": 20,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
     "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 20
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1797177756046.3125,
+      "question": "The arterial anastomosis around the elbow connects branches of the brachial artery with branches of which arteries?",
+      "options": [
+        "Axillary and subclavian arteries",
+        "Radial and ulnar arteries",
+        "Median and radial arteries",
+        "Deep palmar and superficial palmar arches"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The anastomosis connects brachial artery branches with upper radial and ulnar branches.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.28,
+      "question": "In front of the medial epicondyle, which arteries anastomose?",
+      "options": [
+        "Radial collateral and radial recurrent",
+        "Inferior ulnar collateral and anterior ulnar recurrent",
+        "Posterior descending and interosseous recurrent",
+        "Middle collateral and transverse branch"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The inferior ulnar collateral and a branch of the superior ulnar collateral anastomose with the anterior ulnar recurrent.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.2542,
+      "question": "Behind the lateral epicondyle, which artery anastomoses with the interosseous recurrent artery?",
+      "options": [
+        "Radial collateral",
+        "Middle collateral",
+        "Posterior descending",
+        "Anterior descending"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The posterior descending branch of the profunda brachii anastomoses with the interosseous recurrent.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.6729,
+      "question": "Above the olecranon fossa, the middle collateral artery anastomoses with which vessel?",
+      "options": [
+        "Radial recurrent",
+        "Interosseous recurrent",
+        "Transverse branch of inferior ulnar collateral",
+        "Anterior ulnar recurrent"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The middle collateral artery anastomoses with the transverse branch of the inferior ulnar collateral.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.8853,
+      "question": "Which three large nerves traverse the arm?",
+      "options": [
+        "Axillary, radial, and musculocutaneous",
+        "Median, ulnar, and radial",
+        "Median, ulnar, and axillary",
+        "Radial, musculocutaneous, and axillary"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The three large nerves are the median, ulnar, and radial nerves.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.7625,
+      "question": "The median nerve arises from which cords of the brachial plexus?",
+      "options": [
+        "Lateral and medial cords",
+        "Posterior cord only",
+        "Medial and posterior cords",
+        "Lateral and posterior cords"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It arises from the lateral and medial cords.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.68,
+      "question": "In the upper arm, the median nerve is located in what relation to the brachial artery?",
+      "options": [
+        "Medial",
+        "Lateral",
+        "Posterior",
+        "Anterior"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The median nerve is lateral to the brachial artery in the upper part.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.3362,
+      "question": "Which branch does the median nerve give in the arm?",
+      "options": [
+        "Nerve to flexor carpi radialis",
+        "Nerve to pronator teres",
+        "Nerve to flexor pollicis longus",
+        "Nerve to palmaris longus"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It gives the nerve to pronator teres just above the elbow.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.2593,
+      "question": "The ulnar nerve arises from which cord of the brachial plexus?",
+      "options": [
+        "Lateral cord",
+        "Posterior cord",
+        "Medial cord",
+        "Anterior cord"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It arises from the medial cord.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.6724,
+      "question": "The ulnar nerve pierces the medial septum along with which artery?",
+      "options": [
+        "Superior ulnar collateral artery",
+        "Inferior ulnar collateral artery",
+        "Profunda brachii artery",
+        "Radial collateral artery"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It pierces the medial septum with the superior ulnar collateral artery.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.565,
+      "question": "How many branches does the ulnar nerve give in the arm?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "None"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The ulnar nerve gives no branches in the arm.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.051,
+      "question": "The radial nerve arises from which cord?",
+      "options": [
+        "Lateral cord",
+        "Posterior cord",
+        "Medial cord",
+        "Superior cord"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It arises from the posterior cord.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.7212,
+      "question": "The radial nerve enters the spiral groove between which two muscles?",
+      "options": [
+        "Long and lateral heads of triceps",
+        "Long and medial heads of triceps",
+        "Lateral and medial heads of triceps",
+        "Biceps and brachialis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It enters the spiral groove between the lateral and medial heads of the triceps.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.4944,
+      "question": "Which branch is given by the radial nerve in the axilla?",
+      "options": [
+        "Nerve to anconeus",
+        "Posterior cutaneous nerve of forearm",
+        "Posterior cutaneous nerve of arm",
+        "Lower lateral cutaneous nerve of arm"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In the axilla, it gives branches to the long and medial heads of triceps, plus the posterior cutaneous nerve of arm.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.3047,
+      "question": "Where does the radial nerve divide into superficial and deep branches?",
+      "options": [
+        "In the axilla",
+        "In the spiral groove",
+        "Between the brachialis and brachioradialis",
+        "In the cubital fossa"
+      ],
+      "correctAnswer": 2,
+      "explanation": "It pierces the lateral septum and divides between the brachialis and brachioradialis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.963,
+      "question": "The cubital fossa is homologous to which structure in the lower limb?",
+      "options": [
+        "Popliteal fossa",
+        "Femoral triangle",
+        "Adductor canal",
+        "Tarsal tunnel"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It corresponds to the popliteal fossa of the lower limb.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.891,
+      "question": "Which muscle forms the lateral boundary of the cubital fossa?",
+      "options": [
+        "Pronator teres",
+        "Brachioradialis",
+        "Brachialis",
+        "Supinator"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The lateral boundary is the medial border of the brachioradialis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.5051,
+      "question": "Which muscle forms the floor of the cubital fossa below?",
+      "options": [
+        "Brachialis",
+        "Supinator",
+        "Pronator teres",
+        "Biceps brachii"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The floor is formed by the brachialis above and supinator below.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.4966,
+      "question": "What reinforces the deep fascia in the roof of the cubital fossa?",
+      "options": [
+        "Bicipital aponeurosis",
+        "Palmar aponeurosis",
+        "Brachial fascia",
+        "Intermuscular septum"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The roof is reinforced by the bicipital aponeurosis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.4214,
+      "question": "From medial to lateral, what is the order of contents in the cubital fossa?",
+      "options": [
+        "Brachial artery, median nerve, biceps tendon, radial nerve",
+        "Median nerve, brachial artery, biceps tendon, radial nerve",
+        "Radial nerve, biceps tendon, brachial artery, median nerve",
+        "Biceps tendon, brachial artery, median nerve, radial nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The mnemonic MBBS stands for Median nerve, Brachial artery, Biceps tendon, Superficial radial nerve.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.3528,
+      "question": "Where does the brachial artery divide within the cubital fossa?",
+      "options": [
+        "At the medial epicondyle",
+        "At the radial neck",
+        "At the annular ligament",
+        "At the biceps insertion"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It terminates at the level of the neck of the radius.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.2556,
+      "question": "Which vein is preferred for venipuncture in the cubital fossa?",
+      "options": [
+        "Basilic vein",
+        "Cephalic vein",
+        "Median cubital vein",
+        "Median vein of the forearm"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The median cubital vein is preferred for blood draws and IV injections.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.29,
+      "question": "In supracondylar fractures, which structures in the cubital fossa are vulnerable?",
+      "options": [
+        "Radial and ulnar nerves",
+        "Brachial artery and median nerve",
+        "Biceps tendon and radial nerve",
+        "Ulnar artery and radial nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The brachial artery and median nerve are vulnerable in these fractures.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.099,
+      "question": "Which of the following is a primary content of the posterior compartment of the arm?",
+      "options": [
+        "Biceps brachii",
+        "Brachialis",
+        "Triceps brachii",
+        "Brachial artery"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The primary contents are the triceps brachii, radial nerve, and profunda brachii artery.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.2695,
+      "question": "Where does the long head of the triceps brachii originate?",
+      "options": [
+        "Infraglenoid tubercle",
+        "Supraglenoid tubercle",
+        "Oblique ridge above the spiral groove",
+        "Posterior humerus below the spiral groove"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The long head arises from the infraglenoid tubercle.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.211,
+      "question": "The deep head fibers inserting into the elbow capsule form what structure?",
+      "options": [
+        "Ligament of Struthers",
+        "Articularis cubiti",
+        "Anconeus",
+        "Bicipital aponeurosis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "These fibers form the articularis cubiti (subanconeus) to prevent capsular nipping.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.9133,
+      "question": "Which nerve supplies the triceps brachii?",
+      "options": [
+        "Median nerve",
+        "Ulnar nerve",
+        "Radial nerve",
+        "Musculocutaneous nerve"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The triceps brachii is supplied by the radial nerve (C7, C8).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.9553,
+      "question": "Why does a radial nerve injury in the radial groove not abolish elbow extension?",
+      "options": [
+        "The ulnar nerve compensates",
+        "The nerve to the long head arises in the axilla",
+        "The medial head is supplied by the median nerve",
+        "The triceps is a smooth muscle"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The branches to the long head and medial head arise in the axilla above the groove.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.7673,
+      "question": "The profunda brachii artery is the largest branch of which artery?",
+      "options": [
+        "Axillary artery",
+        "Brachial artery",
+        "Radial artery",
+        "Ulnar artery"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It is the largest branch of the brachial artery.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797177756046.57,
+      "question": "Which branch of the profunda brachii anastomoses with the posterior circumflex humeral artery?",
+      "options": [
+        "Nutrient artery",
+        "Anterior descending branch",
+        "Deltoid (ascending) branch",
+        "Posterior descending branch"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The deltoid (ascending) branch anastomoses with the posterior circumflex humeral artery.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
