@@ -1,0 +1,241 @@
+{
+  "title": "ELEMENTARY MATHEMATICS I",
+  "questions": [
+    {
+      "id": 1797182106454.884,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the value of <b>i<span style='vertical-align: super; font-size: 0.75em;'>3</span></b>?</div>",
+      "options": [
+        "1",
+        "&minus;1",
+        "i",
+        "&minus;i"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The powers of <b>i</b> follow a repeating cycle: i<span style='vertical-align: super; font-size: 0.75em;'>1</span> = i, i<span style='vertical-align: super; font-size: 0.75em;'>2</span> = &minus;1, i<span style='vertical-align: super; font-size: 0.75em;'>3</span> = &minus;i, i<span style='vertical-align: super; font-size: 0.75em;'>4</span> = 1.<br><br>Therefore, i<span style='vertical-align: super; font-size: 0.75em;'>3</span> = i<span style='vertical-align: super; font-size: 0.75em;'>2</span> &times; i = &minus;1 &times; i = <b>&minus;i</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.2114,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Find the conjugate of <b>(&minus;2 + 5i)</b>.</div>",
+      "options": [
+        "2 &minus; 5i",
+        "&minus;2 &minus; 5i",
+        "2 + 5i",
+        "5 &minus; 2i"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The conjugate of a complex number a + bi is a &minus; bi. You simply change the sign of the imaginary part.<br><br>Therefore, the conjugate of &minus;2 + 5i is <b>&minus;2 &minus; 5i</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.5303,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Calculate <b>(5 &minus; 2i) &minus; (3 + 4i)</b>.</div>",
+      "options": [
+        "2 &minus; 6i",
+        "2 + 2i",
+        "8 &minus; 6i",
+        "8 + 2i"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Subtract the real parts and the imaginary parts separately:<br><br>• Real parts: 5 &minus; 3 = 2<br>• Imaginary parts: &minus;2i &minus; 4i = &minus;6i<br><br>Combine them to get <b>2 &minus; 6i</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.6404,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Simplify <b>(2 &minus; i)(3 + i)</b>.</div>",
+      "options": [
+        "7 &minus; i",
+        "5 &minus; i",
+        "7 + i",
+        "6 &minus; i"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Expand using FOIL (First, Outer, Inner, Last):<br><br>= (2)(3) + (2)(i) + (&minus;i)(3) + (&minus;i)(i)<br>= 6 + 2i &minus; 3i &minus; i<span style='vertical-align: super; font-size: 0.75em;'>2</span><br><br>Since i<span style='vertical-align: super; font-size: 0.75em;'>2</span> = &minus;1, the last term becomes &minus;(&minus;1) = +1.<br>= 6 &minus; i + 1<br>= <b>7 &minus; i</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.8547,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the modulus of the complex number <b>z = &minus;8 + 6i</b>?</div>",
+      "options": [
+        "14",
+        "10",
+        "&radic;28",
+        "2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The modulus of z = a + bi is given by |z| = &radic;(a<span style='vertical-align: super; font-size: 0.75em;'>2</span> + b<span style='vertical-align: super; font-size: 0.75em;'>2</span>).<br><br>|z| = &radic;((&minus;8)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 6<span style='vertical-align: super; font-size: 0.75em;'>2</span>)<br>= &radic;(64 + 36)<br>= &radic;100<br>= <b>10</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.8289,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Given <b>P = {2, 3, 5, 7}</b> and <b>Q = {1, 2, 3, 4}</b>, find <b>P &cup; Q</b>.</div>",
+      "options": [
+        "{2, 3}",
+        "{1, 2, 3, 4, 5, 7}",
+        "{5, 7}",
+        "{1, 4}"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The union (P &cup; Q) contains all elements that are in P, in Q, or in both. We list each unique element once.<br><br>Combining the sets gives <b>{1, 2, 3, 4, 5, 7}</b>.<br><br>• Option A is the intersection (P &cap; Q).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.0933,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>In a class of 30 students, 18 study French, 15 study Spanish, and 8 study both. How many study neither?</div>",
+      "options": [
+        "5",
+        "8",
+        "3",
+        "7"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<b>Step 1: Find the number who study at least one language</b><br>n(F &cup; S) = n(F) + n(S) &minus; n(F &cap; S)<br>n(F &cup; S) = 18 + 15 &minus; 8 = 25.<br><br><b>Step 2: Subtract from the total</b><br>Neither = Total &minus; n(F &cup; S)<br>Neither = 30 &minus; 25 = <b>5</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.0688,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Evaluate <b>16<span style='vertical-align: super; font-size: 0.75em;'>&minus;3/4</span></b>.</div>",
+      "options": [
+        "&minus;<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>8</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>8</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>16</span></span>",
+        "8"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A negative fractional exponent means taking the reciprocal and the root:<br><br>16<span style='vertical-align: super; font-size: 0.75em;'>&minus;3/4</span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>16<span style='vertical-align: super; font-size: 0.75em;'>3/4</span></span></span><br><br>The denominator 4 means the 4th root of 16 is 2.<br>Then, raise 2 to the power of 3: 2<span style='vertical-align: super; font-size: 0.75em;'>3</span> = 8.<br><br>So, the result is <b>1/8</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.8025,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Solve for x: <b>3<span style='vertical-align: super; font-size: 0.75em;'>2x + 1</span> = 27</b>.</div>",
+      "options": [
+        "x = 1",
+        "x = 2",
+        "x = 3",
+        "x = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Express both sides with the same base. Since 27 = 3<span style='vertical-align: super; font-size: 0.75em;'>3</span>:<br><br>3<span style='vertical-align: super; font-size: 0.75em;'>2x + 1</span> = 3<span style='vertical-align: super; font-size: 0.75em;'>3</span><br><br>Equate the exponents:<br>2x + 1 = 3<br>2x = 2<br><b>x = 1</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.4949,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Evaluate <b>log<sub style='vertical-align: sub; font-size: 0.75em;'>5</sub>(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>25</span></span>)</b>.</div>",
+      "options": [
+        "2",
+        "&minus;2",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "&minus;<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "We ask: to what power must the base 5 be raised to get 1/25?<br><br>We know that 5<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 25, so 5<span style='vertical-align: super; font-size: 0.75em;'>&minus;2</span> = 1/25.<br><br>Therefore, log<sub style='vertical-align: sub; font-size: 0.75em;'>5</sub>(1/25) = <b>&minus;2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.1924,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Simplify <b>log<sub style='vertical-align: sub; font-size: 0.75em;'>2</sub> 32 &minus; log<sub style='vertical-align: sub; font-size: 0.75em;'>2</sub> 4</b>.</div>",
+      "options": [
+        "log<sub style='vertical-align: sub; font-size: 0.75em;'>2</sub> 28",
+        "3",
+        "7",
+        "2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Use the quotient rule for logarithms: log A &minus; log B = log(A/B).<br><br>log<sub style='vertical-align: sub; font-size: 0.75em;'>2</sub> 32 &minus; log<sub style='vertical-align: sub; font-size: 0.75em;'>2</sub> 4 = log<sub style='vertical-align: sub; font-size: 0.75em;'>2</sub>(32/4) = log<sub style='vertical-align: sub; font-size: 0.75em;'>2</sub> 8.<br><br>Since 2<span style='vertical-align: super; font-size: 0.75em;'>3</span> = 8, the answer is <b>3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.0918,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Solve for x: <b>log<sub style='vertical-align: sub; font-size: 0.75em;'>10</sub> x = &minus;2</b>.</div>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>100</span></span>",
+        "&minus;100",
+        "100",
+        "&minus;<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>100</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Convert the logarithmic equation to an exponential equation:<br><br>10<span style='vertical-align: super; font-size: 0.75em;'>&minus;2</span> = x<br><br>Recall that a negative exponent means taking the reciprocal:<br>x = 1 / 10<span style='vertical-align: super; font-size: 0.75em;'>2</span> = <b>1/100</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.801,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Simplify <b>&radic;72</b>.</div>",
+      "options": [
+        "6&radic;2",
+        "2&radic;6",
+        "8&radic;3",
+        "3&radic;8"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Find the largest perfect square factor of 72, which is 36.<br><br>&radic;72 = &radic;(36 &times; 2) = <b>6&radic;2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.5654,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Simplify <b>5&radic;3 &minus; 2&radic;3</b>.</div>",
+      "options": [
+        "3&radic;6",
+        "3&radic;3",
+        "7&radic;3",
+        "3"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Since the radicands (the numbers under the root) are the same, you simply subtract the coefficients.<br><br>(5 &minus; 2)&radic;3 = <b>3&radic;3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.5898,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Multiply and simplify: <b>(&radic;7 + 2)(&radic;7 &minus; 2)</b>.</div>",
+      "options": [
+        "3",
+        "11",
+        "7",
+        "5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "This is a difference of two squares: (a + b)(a &minus; b) = a<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; b<span style='vertical-align: super; font-size: 0.75em;'>2</span>.<br><br>(&radic;7)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; (2)<span style='vertical-align: super; font-size: 0.75em;'>2</span><br>= 7 &minus; 4<br>= <b>3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797182106464.3079,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Rationalize the denominator: <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>6</span><span style='display:block;padding:0 .35em;'>2 &minus; &radic;3</span></span></b>.</div>",
+      "options": [
+        "12 + 6&radic;3",
+        "12 &minus; 6&radic;3",
+        "6 + 3&radic;3",
+        "6 + 2&radic;3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Multiply the numerator and denominator by the conjugate of the denominator, (2 + &radic;3):<br><br><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>6(2 + &radic;3)</span><span style='display:block;padding:0 .35em;'>(2 &minus; &radic;3)(2 + &radic;3)</span></span><br><br>Denominator: 2<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; (&radic;3)<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 4 &minus; 3 = 1.<br>Numerator: 12 + 6&radic;3.<br><br>Result: <b>12 + 6&radic;3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ],
+  "settings": {
+    "canChangeTime": false,
+    "canPracticeMode": false,
+    "canSeeCorrection": false,
+    "canRetake": false,
+    "passMark": 50,
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 75
+  },
+  "defaultTimePerQuestion": 75,
+  "totalQuestions": 16
+}
