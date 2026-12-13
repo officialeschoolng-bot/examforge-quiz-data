@@ -198,20 +198,6 @@
       "points": 1
     },
     {
-      "id": 1797182106464.5898,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Multiply and simplify: <b>(&radic;7 + 2)(&radic;7 &minus; 2)</b>.</div>",
-      "options": [
-        "3",
-        "11",
-        "7",
-        "5"
-      ],
-      "correctAnswer": 0,
-      "explanation": "This is a difference of two squares: (a + b)(a &minus; b) = a<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; b<span style='vertical-align: super; font-size: 0.75em;'>2</span>.<br><br>(&radic;7)<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; (2)<span style='vertical-align: super; font-size: 0.75em;'>2</span><br>= 7 &minus; 4<br>= <b>3</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1797182571906.8938,
       "question": "<div style='font-size: 1.1em; font-weight: 600;'>Expand <b>(4 + &radic;3)(4 &minus; &radic;3)</b>.</div>",
       "options": [
@@ -324,20 +310,6 @@
       "points": 1
     },
     {
-      "id": 1797182571906.688,
-      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Is (x &minus; 1) a factor of the polynomial <b>P(x) = x<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 5x &minus; 2</b>?</div>",
-      "options": [
-        "Yes, because P(1) = 0",
-        "No, because P(1) &ne; 0",
-        "Yes, because P(&minus;1) = 0",
-        "No, because P(&minus;1) &ne; 0"
-      ],
-      "correctAnswer": 0,
-      "explanation": "By the Factor Theorem, (x &minus; 1) is a factor if P(1) = 0.<br><br>P(1) = (1)<span style='vertical-align: super; font-size: 0.75em;'>3</span> &minus; 4(1)<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 5(1) &minus; 2<br>= 1 &minus; 4 + 5 &minus; 2<br>= 0.<br><br><b>Yes, because P(1) = 0</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1797182571906.564,
       "question": "<div style='font-size: 1.1em; font-weight: 600;'>Find the remainder when <b>P(x) = 2x<span style='vertical-align: super; font-size: 0.75em;'>3</span> + x<span style='vertical-align: super; font-size: 0.75em;'>2</span> &minus; 3x + 4</b> is divided by (2x &minus; 1).</div>",
       "options": [
@@ -363,5 +335,5 @@
     "defaultTimePerQuestion": 75
   },
   "defaultTimePerQuestion": 75,
-  "totalQuestions": 25
+  "totalQuestions": 23
 }
