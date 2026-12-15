@@ -3,16 +3,438 @@
   "title": "ANA 201 : FOREARM 2",
   "subject": "ANA 201",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 30,
+  "defaultTimePerQuestion": 30,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
     "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 30
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1797334547056.8677,
+      "question": "Which of the following is the most medial of the deep muscles of the anterior forearm?",
+      "options": [
+        "Flexor pollicis longus",
+        "Flexor digitorum profundus",
+        "Pronator quadratus",
+        "Supinator"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The three deep muscles are flexor digitorum profundus (medial), flexor pollicis longus (lateral), and pronator quadratus (distal).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547056.5952,
+      "question": "Which muscle is the most bulky and powerful muscle of the forearm, providing the main gripping power to the hand?",
+      "options": [
+        "Flexor digitorum superficialis",
+        "Flexor carpi ulnaris",
+        "Flexor digitorum profundus",
+        "Flexor pollicis longus"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The flexor digitorum profundus is described as the most bulky and powerful muscle of the forearm and provides main hand gripping power.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547056.462,
+      "question": "The flexor digitorum profundus has a dual nerve supply. Which nerve supplies its lateral half?",
+      "options": [
+        "Ulnar nerve",
+        "Anterior interosseous nerve",
+        "Median nerve",
+        "Radial nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Its medial half is supplied by the ulnar nerve and its lateral half by the anterior interosseous nerve (a branch of the median nerve).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547056.9592,
+      "question": "The flexor digitorum profundus flexes which joints of the medial four digits?",
+      "options": [
+        "Proximal interphalangeal joints",
+        "Distal interphalangeal joints",
+        "Metacarpophalangeal joints",
+        "Carpometacarpal joints"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It primarily flexes the distal interphalangeal (DIP) joints of the medial four digits and assists in wrist flexion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547056.7544,
+      "question": "How is the flexor digitorum profundus clinically tested?",
+      "options": [
+        "Flex DIP joint while PIP joint is held extended",
+        "Flex PIP joint while DIP joint is held extended",
+        "Flex wrist against resistance",
+        "Oppose thumb and little finger"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The muscle is tested by asking the patient to flex the DIP joint while holding the PIP joint in extension.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547056.2058,
+      "question": "In the palm, the flexor digitorum profundus provides origin to which muscles?",
+      "options": [
+        "Thenar muscles",
+        "Lumbricals",
+        "Palmar interossei",
+        "Dorsal interossei"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The text notes that the flexor digitorum profundus provides origin to the lumbrical muscles in the palm.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547056.6929,
+      "question": "Where does the flexor pollicis longus originate?",
+      "options": [
+        "Upper two-thirds of the anterior surface of the radius",
+        "Posterior surface of the ulna",
+        "Medial epicondyle of humerus",
+        "Base of the first metacarpal"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It originates from the upper two-thirds of the anterior surface of the radius below the anterior oblique line and adjoining part of the interosseous membrane.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547056.3186,
+      "question": "Which nerve supplies the flexor pollicis longus?",
+      "options": [
+        "Ulnar nerve",
+        "Anterior interosseous nerve",
+        "Posterior interosseous nerve",
+        "Median nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The anterior interosseous nerve supplies the flexor pollicis longus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547056.448,
+      "question": "The flexor pollicis longus is the only muscle that flexes which joint of the thumb?",
+      "options": [
+        "Metacarpophalangeal joint",
+        "Carpometacarpal joint",
+        "Interphalangeal joint",
+        "Trapeziometacarpal joint"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The text states that the flexor pollicis longus is the only muscle that flexes the interphalangeal joint of the thumb.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547056.293,
+      "question": "Which nerve supplies the pronator quadratus?",
+      "options": [
+        "Anterior interosseous nerve",
+        "Ulnar nerve",
+        "Radial nerve",
+        "Median nerve directly"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The pronator quadratus is supplied by the anterior interosseous nerve.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547056.6235,
+      "question": "The pronator quadratus is the chief pronator of the forearm. When does the pronator teres assist it?",
+      "options": [
+        "During slow pronation only",
+        "Only in rapid and forceful pronation",
+        "During supination",
+        "During wrist flexion"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Pronator quadratus is the chief pronator, assisted by pronator teres only in rapid and forceful pronation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547056.31,
+      "question": "Which of the following is the larger terminal branch of the brachial artery?",
+      "options": [
+        "Radial artery",
+        "Ulnar artery",
+        "Common interosseous artery",
+        "Recurrent artery"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The ulnar artery is the larger terminal branch of the brachial artery.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.8176,
+      "question": "The ulnar artery divides into which two terminal branches in the hand?",
+      "options": [
+        "Superficial and deep branches",
+        "Radial and ulnar branches",
+        "Palmar and dorsal branches",
+        "Recurrent and carpal branches"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It terminates by dividing into a larger superficial branch (superficial palmar arch) and a smaller deep branch.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.5354,
+      "question": "The ulnar artery gives rise to which large branch that divides into anterior and posterior interosseous arteries?",
+      "options": [
+        "Radial recurrent artery",
+        "Common interosseous artery",
+        "Superficial palmar branch",
+        "Ulnar carpal branch"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The common interosseous artery arises from the upper ulnar artery and divides into anterior and posterior interosseous arteries.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.4885,
+      "question": "What is an aberrant superficial ulnar artery?",
+      "options": [
+        "A deep branch of the radial artery",
+        "A high-origin ulnar artery passing superficial to flexors",
+        "An enlarged interosseous artery",
+        "A branch of the median nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In about 2% of individuals, the ulnar artery arises high and passes superficial to flexors, risking accidental injection.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.053,
+      "question": "Where does the radial artery begin?",
+      "options": [
+        "Outer border of first rib",
+        "Cubital fossa at the level of the neck of the radius",
+        "Lower border of teres major",
+        "Medial epicondyle"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It begins in the cubital fossa at the level of the neck of the radius.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.6316,
+      "question": "How does the radial artery leave the forearm?",
+      "options": [
+        "Passes deep to the flexor retinaculum",
+        "Winds around the lateral aspect of the wrist to the anatomical snuffbox",
+        "Passes superficial to the pisiform",
+        "Passes between the two heads of pronator teres"
+      ],
+      "correctAnswer": 1,
+      "explanation": "It leaves the forearm by winding around the lateral aspect of the wrist to reach the anatomical snuff-box.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.127,
+      "question": "In the upper part of the forearm, the radial artery lies beneath which muscle?",
+      "options": [
+        "Pronator teres",
+        "Brachioradialis",
+        "Flexor carpi radialis",
+        "Flexor digitorum superficialis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In the upper part, it lies beneath the brachioradialis on the deep muscles of the forearm.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.8215,
+      "question": "When examining the radial pulse, why should the thumb not be used?",
+      "options": [
+        "It is too short",
+        "It has its own pulse which may be mistaken for the patient's pulse",
+        "It compresses the ulnar artery",
+        "It is insensitive"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The thumb has its own pulse, which may be mistaken for the patient's pulse.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.3862,
+      "question": "How long can forearm muscles tolerate ischemia before undergoing necrosis?",
+      "options": [
+        "2 hours",
+        "6 hours",
+        "12 hours",
+        "24 hours"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The text states muscles can tolerate ischemia up to 6 hours only before undergoing necrosis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.9888,
+      "question": "What deformity results from Volkmann's ischemic contracture?",
+      "options": [
+        "Wrist extension and finger extension",
+        "Flexion of wrist, extension of MP joints, and flexion of IP joints",
+        "Extension of wrist and flexion of MP joints",
+        "Radial deviation of fingers only"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The contracture is characterized by flexion of the wrist, extension of the MP joints, and flexion of the IP joints.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.1738,
+      "question": "Which nerve is the principal nerve of the front of the forearm?",
+      "options": [
+        "Ulnar nerve",
+        "Median nerve",
+        "Radial nerve",
+        "Musculocutaneous nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The median nerve is the principal nerve of the front of the forearm and supplies all muscles of the front of the forearm except medial half of flexor digitorum profundus and flexor carpi ulnaris.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.922,
+      "question": "The median nerve exits the cubital fossa by passing between the two heads of which muscle?",
+      "options": [
+        "Pronator teres",
+        "Flexor carpi ulnaris",
+        "Flexor digitorum superficialis",
+        "Supinator"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It leaves the cubital fossa by passing between the two heads of pronator teres.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.7476,
+      "question": "How far proximal to the flexor retinaculum does the median nerve emerge from behind the flexor digitorum superficialis?",
+      "options": [
+        "2 cm",
+        "5 cm",
+        "7.5 cm",
+        "10 cm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "About 5 cm proximal to the flexor retinaculum, the median nerve emerges from the lateral border of the FDS.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.4458,
+      "question": "The anterior interosseous nerve supplies which three muscles?",
+      "options": [
+        "Flexor pollicis longus, lateral half of FDP, pronator quadratus",
+        "Flexor carpi radialis, palmaris longus, FDS",
+        "Flexor carpi ulnaris, medial half of FDP",
+        "Supinator, abductor pollicis longus"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The anterior interosseous nerve supplies FPL, lateral half of FDP, and pronator quadratus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.98,
+      "question": "The ulnar nerve enters the forearm between the two heads of which muscle?",
+      "options": [
+        "Pronator teres",
+        "Flexor carpi ulnaris",
+        "Flexor digitorum superficialis",
+        "Supinator"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The ulnar nerve enters the front of the forearm by passing between the two heads of flexor carpi ulnaris.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.9587,
+      "question": "In the distal two-thirds of the forearm, what is the relationship of the ulnar artery to the ulnar nerve?",
+      "options": [
+        "Medial to the nerve",
+        "Lateral to the nerve",
+        "Deep to the nerve",
+        "Superficial to the nerve"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In the distal two-thirds of the forearm, the ulnar artery is lateral to the ulnar nerve.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.4397,
+      "question": "In front of the lateral epicondyle, the radial nerve divides into which two branches?",
+      "options": [
+        "Deep and superficial branches",
+        "Anterior and posterior branches",
+        "Medial and lateral branches",
+        "Superficial and cutaneous branches"
+      ],
+      "correctAnswer": 0,
+      "explanation": "It divides into two terminal branches: deep and superficial.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.9456,
+      "question": "Why is the lateral side of the anterior aspect of the forearm considered the surgical safe-side?",
+      "options": [
+        "There are no blood vessels there",
+        "Branches of the median nerve run mostly medially, and the superficial radial nerve is purely sensory",
+        "It has no nerves at all",
+        "The ulnar nerve is absent there"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The text states that median branches run medially and the superficial radial nerve is only sensory and lies deep to brachioradialis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797334547057.9001,
+      "question": "From lateral to medial, which structure lies immediately lateral to the tendon of flexor carpi radialis at the wrist?",
+      "options": [
+        "Radial artery",
+        "Ulnar artery",
+        "Median nerve",
+        "Palmaris longus tendon"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The radial artery is the most lateral structure in front of the wrist, lying just lateral to the flexor carpi radialis tendon.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
