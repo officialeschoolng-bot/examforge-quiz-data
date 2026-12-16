@@ -3,16 +3,578 @@
   "title": "JAMB MATHEMATICS 1.0",
   "subject": "MATHEMATICS",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 40,
+  "defaultTimePerQuestion": 45,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 45
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1797413133520.1611,
+      "question": "Express 231₄ in base ten.",
+      "options": [
+        "39",
+        "41",
+        "45",
+        "49"
+      ],
+      "correctAnswer": 2,
+      "explanation": "To convert a number from base four to base ten, multiply each digit by its corresponding power of 4, starting from the right with power zero. 231₄ = 2(4²) + 3(4¹) + 1(4⁰) = 2(16) + 3(4) + 1(1) = 32 + 12 + 1 = 45₁₀. Answer: 45",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.711,
+      "question": "Simplify: (3/4 ÷ 9/8) × 2/3.",
+      "options": [
+        "2/3",
+        "4/9",
+        "1/3",
+        "3/4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "When dividing fractions, multiply the first fraction by the reciprocal of the second. = (3/4 × 8/9) × 2/3 = (3 × 8 × 2)/(4 × 9 × 3). Cancel common factors: = 2/3 × 2/3 = 4/9. Answer: 4/9",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.813,
+      "question": "A trader bought an article for ₦8,000 and sold it for ₦9,200. Find the percentage profit.",
+      "options": [
+        "12%",
+        "15%",
+        "18%",
+        "20%"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Cost Price (CP) = ₦8,000, Selling Price (SP) = ₦9,200. Profit = SP - CP = 9,200 - 8,000 = ₦1,200. Percentage Profit = (Profit/Cost Price) × 100 = (1,200/8,000) × 100 = 15%. Answer: 15%",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.3196,
+      "question": "Simplify: 27^(2/3) × 16^(1/2).",
+      "options": [
+        "24",
+        "36",
+        "48",
+        "54"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Using fractional indices: a^(m/n) = (ⁿ√a)ᵐ. Therefore: 27^(2/3) = (∛27)² = 3² = 9. Also: 16^(1/2) = √16 = 4. Hence: 9 × 4 = 36. Answer: 36",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.2517,
+      "question": "If log₁₀ 2 = 0.3010 and log₁₀ 3 = 0.4771, evaluate log₁₀ 12.",
+      "options": [
+        "0.7781",
+        "1.0791",
+        "1.2552",
+        "1.4771"
+      ],
+      "correctAnswer": 1,
+      "explanation": "First, express 12 as a product of numbers whose logarithms are given. 12 = 3 × 2². Using the laws of logarithms: log (ab) = log a + log b; log (aⁿ) = n log a. Therefore: log 12 = log 3 + log 2² = log 3 + 2 log 2 = 0.4771 + 2(0.3010) = 0.4771 + 0.6020 = 1.0791. Answer: 1.0791",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.5823,
+      "question": "Rationalize the denominator of 5/(√3 + √2).",
+      "options": [
+        "5(√3 + √2)",
+        "5(√3 − √2)",
+        "√3 − √2",
+        "5/(√3 − √2)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "To rationalize the denominator, multiply the numerator and denominator by the conjugate of the denominator. The conjugate of (√3 + √2) is (√3 - √2). Therefore: = [5(√3 - √2)]/[(√3 + √2)(√3 - √2)]. Using (a + b)(a - b) = a² - b²: = 5(√3 - √2)/(3 - 2) = 5(√3 - √2)/1 = 5(√3 - √2). Answer: 5(√3 - √2)",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.5488,
+      "question": "Solve the equation 3x - 7 = 2x + 9.",
+      "options": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Given: 3x - 7 = 2x + 9. Collect the terms containing x on one side and the constants on the other. 3x - 2x = 9 + 7. x = 16. Answer: 16",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.4175,
+      "question": "Find the roots of x² - 7x + 12 = 0.",
+      "options": [
+        "2 and 6",
+        "3 and 4",
+        "−3 and −4",
+        "1 and 12"
+      ],
+      "correctAnswer": 1,
+      "explanation": "We need two numbers whose product is 12 and whose sum is -7. The numbers are -3 and -4. Therefore: x² - 7x + 12 = 0; x² - 3x - 4x + 12 = 0; (x - 3)(x - 4) = 0. Equating each factor to zero: x - 3 = 0 or x - 4 = 0; x = 3 or x = 4. Answer: 3 and 4",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.4543,
+      "question": "If 2x + y = 11 and x - y = 1, find the value of x.",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Given: 2x + y = 11 ...(1); x - y = 1 ...(2). Add the two equations to eliminate y. 2x + y + x - y = 11 + 1; 3x = 12; x = 12/3; x = 4. Answer: 4",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.977,
+      "question": "Solve the inequality 5 - 2x > 11.",
+      "options": [
+        "x > −3",
+        "x < −3",
+        "x > 3",
+        "x < 3"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Given: 5 - 2x > 11. Subtract 5 from both sides: -2x > 11 - 5; -2x > 6. Divide both sides by -2. Remember that dividing an inequality by a negative number reverses the inequality sign. x < 6/-2; x < -3. Answer: x < -3",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.7283,
+      "question": "If y varies directly as x and y = 18 when x = 6, find y when x = 10.",
+      "options": [
+        "24",
+        "27",
+        "30",
+        "36"
+      ],
+      "correctAnswer": 2,
+      "explanation": "For direct variation: y = kx, where k is the constant of variation. Given y = 18 and x = 6: 18 = 6k; k = 18/6 = 3. Therefore: y = 3x. When x = 10: y = 3 × 10 = 30. Answer: 30",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.998,
+      "question": "Find the 15th term of the arithmetic progression 4, 7, 10, 13, ...",
+      "options": [
+        "43",
+        "45",
+        "46",
+        "49"
+      ],
+      "correctAnswer": 2,
+      "explanation": "For an arithmetic progression: Tₙ = a + (n - 1)d. Where: a = first term = 4; d = common difference = 7 - 4 = 3; n = 15. Substitute: T₁₅ = 4 + (15 - 1)3 = 4 + 14(3) = 4 + 42 = 46. Answer: 46",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.5537,
+      "question": "Find the sum of the first 5 terms of the geometric progression 2, 6, 18, ...",
+      "options": [
+        "120",
+        "180",
+        "242",
+        "244"
+      ],
+      "correctAnswer": 2,
+      "explanation": "First, identify the terms: 2, 6, 18, 54, 162. The common ratio is: r = 6/2 = 3. The first five terms are: 2 + 6 + 18 + 54 + 162 = 242. Answer: 242",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.5728,
+      "question": "Given that U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}, A = {2, 4, 6, 8} and B = {2, 3, 5, 7}, find n(A ∪ B).",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The union of two sets contains all elements that belong to either set, without repetition. A = {2, 4, 6, 8}; B = {2, 3, 5, 7}. Therefore: A ∪ B = {2, 3, 4, 5, 6, 7, 8}. There are 7 distinct elements. Hence: n(A ∪ B) = 7. Answer: 7",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.8694,
+      "question": "In a class of 50 students, 30 offer Mathematics and 25 offer Physics. If 10 offer both subjects, how many offer neither subject?",
+      "options": [
+        "0",
+        "5",
+        "10",
+        "15"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Total students = 50; Mathematics = 30; Physics = 25; Both subjects = 10. Using the formula: n(M ∪ P) = n(M) + n(P) - n(M ∩ P) = 30 + 25 - 10 = 45. Students offering neither: = Total students - Students offering at least one subject = 50 - 45 = 5. Answer: 5",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.8943,
+      "question": "Given that f(x) = 2x² - 3x + 1, find f(2).",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Given: f(x) = 2x² - 3x + 1. To find f(2), substitute x = 2. f(2) = 2(2)² - 3(2) + 1 = 2(4) - 6 + 1 = 8 - 6 + 1 = 3. Answer: 3",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.2124,
+      "question": "Evaluate 3 ⊙ 4 if the binary operation is defined by a ⊙ b = a² + b.",
+      "options": [
+        "9",
+        "12",
+        "13",
+        "16"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Given: a ⊙ b = a² + b. To evaluate 3 ⊙ 4, substitute a = 3 and b = 4. 3 ⊙ 4 = 3² + 4 = 9 + 4 = 13. Answer: 13",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.8628,
+      "question": "The interior angles of a polygon add up to 1260°. How many sides has the polygon?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The sum of the interior angles of a polygon is: (n - 2) × 180°. Given that the sum is 1260°: (n - 2)180 = 1260. Divide both sides by 180: n - 2 = 1260/180; n - 2 = 7; n = 7 + 2; n = 9. Answer: 9 sides",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.552,
+      "question": "The exterior angle of a regular polygon is 30°. Find the number of sides.",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "15"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The sum of the exterior angles of any polygon is 360°. For a regular polygon: Exterior angle = 360°/Number of sides. Therefore: 30° = 360°/n. Cross multiply: 30n = 360; n = 360/30; n = 12. Answer: 12 sides",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.671,
+      "question": "A sector of a circle has radius 14 cm and an angle of 90° at the centre. Find its area. (Take π = 22/7).",
+      "options": [
+        "77 cm²",
+        "154 cm²",
+        "308 cm²",
+        "616 cm²"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Area of a sector: A = (θ/360°) × πr². Given: θ = 90°; r = 14 cm; π = 22/7. Substitute: A = (90/360) × 22/7 × 14 × 14 = 1/4 × 22/7 × 196 = 1/4 × 616 = 154 cm². Answer: 154 cm²",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.3984,
+      "question": "Find the volume of a cylinder of radius 7 cm and height 10 cm. (Take π = 22/7).",
+      "options": [
+        "770 cm³",
+        "1,100 cm³",
+        "1,540 cm³",
+        "3,080 cm³"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The volume of a cylinder is: V = πr²h. Given: r = 7 cm; h = 10 cm; π = 22/7. Substitute: V = 22/7 × 7² × 10 = 22/7 × 49 × 10 = 22 × 7 × 10 = 1,540 cm³. Answer: 1,540 cm³",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.4956,
+      "question": "A cone has a radius of 3 cm and a vertical height of 4 cm. Find its slant height.",
+      "options": [
+        "4 cm",
+        "5 cm",
+        "6 cm",
+        "7 cm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The radius, vertical height and slant height of a cone form a right-angled triangle. Using Pythagoras' theorem: l² = r² + h². Given: r = 3 cm; h = 4 cm. l² = 3² + 4² = 9 + 16 = 25; l = √25; l = 5 cm. Answer: 5 cm",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.3247,
+      "question": "Find the mean of the numbers 4, 6, 8, 10, 12 and 14.",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The mean is calculated by dividing the sum of all observations by the number of observations. Mean = Sum of observations/Number of observations = (4 + 6 + 8 + 10 + 12 + 14)/6 = 54/6 = 9. Answer: 9",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.1638,
+      "question": "Find the median of the following observations: 3, 7, 9, 11, 13, 15, 17, 19.",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The median is the middle value of an ordered set of observations. There are 8 observations, which is an even number. Therefore, the median is the average of the two middle values. The two middle values are 11 and 13. Median = (11 + 13)/2 = 24/2 = 12. Answer: 12",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.1516,
+      "question": "The mean of five numbers is 12. If four of the numbers are 8, 10, 14 and 15, find the fifth number.",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Mean = Sum of observations/Number of observations. Given: 12 = Sum of five numbers/5. Sum of five numbers = 12 × 5 = 60. Sum of the four known numbers: 8 + 10 + 14 + 15 = 47. Fifth number = 60 - 47 = 13. Answer: 13",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.968,
+      "question": "A fair die is thrown once. What is the probability of obtaining a prime number?",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A standard die has six possible outcomes: {1, 2, 3, 4, 5, 6}. The prime numbers among them are: {2, 3, 5}. Number of favourable outcomes = 3; Total possible outcomes = 6. Probability = Favourable outcomes/Total outcomes = 3/6 = 1/2. Answer: 1/2",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.327,
+      "question": "A bag contains 5 red balls, 3 blue balls and 2 green balls. If one ball is selected at random, find the probability that it is not blue.",
+      "options": [
+        "1/5",
+        "3/10",
+        "1/2",
+        "7/10"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Number of red balls = 5; Number of blue balls = 3; Number of green balls = 2. Total number of balls: = 5 + 3 + 2 = 10. Balls that are not blue are the red and green balls. Number of favourable outcomes: = 5 + 2 = 7. Probability = 7/10. Answer: 7/10",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.816,
+      "question": "Find the distance between the points (2, 3) and (5, 7).",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The distance between two points is given by: d = √[(x₂ - x₁)² + (y₂ - y₁)²]. Given: (x₁, y₁) = (2, 3); (x₂, y₂) = (5, 7). Substitute: d = √[(5 - 2)² + (7 - 3)²] = √[3² + 4²] = √(9 + 16) = √25 = 5. Answer: 5",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.6907,
+      "question": "Find the midpoint of the line joining (-2, 4) and (6, 8).",
+      "options": [
+        "(2, 5)",
+        "(2, 6)",
+        "(4, 6)",
+        "(4, 5)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The midpoint formula is: M = ((x₁ + x₂)/2, (y₁ + y₂)/2). Given: (x₁, y₁) = (-2, 4); (x₂, y₂) = (6, 8). Substitute: M = ((-2 + 6)/2, (4 + 8)/2) = (4/2, 12/2) = (2, 6). Answer: (2, 6)",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.437,
+      "question": "Find the gradient of the straight line passing through (2, 3) and (6, 11).",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The gradient of a straight line is: m = (y₂ - y₁)/(x₂ - x₁). Given: (x₁, y₁) = (2, 3); (x₂, y₂) = (6, 11). Substitute: m = (11 - 3)/(6 - 2) = 8/4 = 2. Answer: 2",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.834,
+      "question": "Find the equation of a straight line with gradient 3 passing through the point (2, 5).",
+      "options": [
+        "y = 3x - 1",
+        "y = 3x + 1",
+        "y = 2x + 3",
+        "y = 3x - 5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The equation of a straight line is: y - y₁ = m(x - x₁). Given: Gradient, m = 3; Point = (2, 5). Substitute: y - 5 = 3(x - 2). Expand: y - 5 = 3x - 6. Add 5 to both sides: y = 3x - 6 + 5; y = 3x - 1. Answer: y = 3x - 1",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.0764,
+      "question": "Find the value of sin 30° + cos 60°.",
+      "options": [
+        "0",
+        "1/2",
+        "1",
+        "√3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "From the standard trigonometric ratios: sin 30° = 1/2; cos 60° = 1/2. Therefore: sin 30° + cos 60° = 1/2 + 1/2 = 2/2 = 1. Answer: 1",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.9968,
+      "question": "If tan θ = 3/4, where θ is acute, find sin θ.",
+      "options": [
+        "3/5",
+        "4/5",
+        "3/4",
+        "4/3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Recall: tan θ = Opposite/Adjacent. Given: tan θ = 3/4. Therefore: Opposite side = 3; Adjacent side = 4. Using Pythagoras' theorem: Hypotenuse² = 3² + 4² = 9 + 16 = 25; Hypotenuse = 5. Now: sin θ = Opposite/Hypotenuse = 3/5. Answer: 3/5",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.9314,
+      "question": "A man walks 8 km east and then 6 km north. Find his distance from his starting point.",
+      "options": [
+        "8 km",
+        "10 km",
+        "12 km",
+        "14 km"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The eastward and northward movements form two perpendicular sides of a right-angled triangle. Using Pythagoras' theorem: Distance² = 8² + 6² = 64 + 36 = 100; Distance = √100 = 10 km. Answer: 10 km",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.152,
+      "question": "From a point on level ground, the angle of elevation of the top of a tower is 30°. If the point is 20√3 m from the foot of the tower, find its height.",
+      "options": [
+        "10 m",
+        "20 m",
+        "30 m",
+        "40 m"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Using the tangent ratio: tan θ = Opposite/Adjacent. Here: θ = 30°; Opposite = height of tower (h); Adjacent = 20√3 m. Therefore: tan 30° = h/(20√3). Since tan 30° = 1/√3: 1/√3 = h/(20√3). Cross multiply: h = 20√3/√3; h = 20 m. Answer: 20 m",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.903,
+      "question": "Differentiate y = 3x² - 5x + 4 with respect to x.",
+      "options": [
+        "6x - 5",
+        "3x - 5",
+        "6x + 4",
+        "3x² - 5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Differentiate each term separately using: d(xⁿ)/dx = nxⁿ⁻¹. For 3x²: 3 × 2x²⁻¹ = 6x. For -5x: -5 × 1x⁰ = -5. The derivative of a constant is zero. Therefore: dy/dx = 6x - 5 + 0 = 6x - 5. Answer: 6x - 5",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.2034,
+      "question": "Evaluate ∫(4x³ + 2x) dx.",
+      "options": [
+        "x⁴ + x² + C",
+        "4x⁴ + x² + C",
+        "x⁴ + 2x² + C",
+        "12x² + 2 + C"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Using the integration rule: ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C. Integrate each term: ∫(4x³ + 2x) dx = 4∫x³ dx + 2∫x dx = 4(x⁴/4) + 2(x²/2) + C = x⁴ + x² + C. Answer: x⁴ + x² + C",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133520.8083,
+      "question": "A matrix A is given by [2 3; 1 4]. Find the determinant of A.",
+      "options": [
+        "3",
+        "5",
+        "8",
+        "11"
+      ],
+      "correctAnswer": 1,
+      "explanation": "For a 2 × 2 matrix: | a b | | c d |, the determinant is: ad - bc. Given: | 2 3 | | 1 4 |. Therefore: Determinant = (2 × 4) - (3 × 1) = 8 - 3 = 5. Answer: 5",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133521.916,
+      "question": "If the bearing of B from A is 065°, find the bearing of A from B.",
+      "options": [
+        "115°",
+        "180°",
+        "245°",
+        "295°"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The reverse bearing is obtained by adding 180° to the original bearing. Original bearing = 065°. Reverse bearing = 065° + 180° = 245°. Since the result is less than 360°, no further adjustment is needed. Answer: 245°",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797413133521.7256,
+      "question": "A man invests ₦20,000 at 5% simple interest per annum for 3 years. Find the total amount at the end of the period.",
+      "options": [
+        "₦22,000",
+        "₦23,000",
+        "₦25,000",
+        "₦26,000"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Simple Interest is calculated using: I = (P × R × T)/100. Where: P = Principal = ₦20,000; R = Rate = 5%; T = Time = 3 years. Substitute: I = (20,000 × 5 × 3)/100 = 3,000. The total amount is: A = Principal + Interest = 20,000 + 3,000 = ₦23,000. Answer: ₦23,000",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
