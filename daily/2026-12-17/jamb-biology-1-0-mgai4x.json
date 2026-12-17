@@ -3,16 +3,578 @@
   "title": "JAMB BIOLOGY 1.0",
   "subject": "BIOLOGY",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 40,
+  "defaultTimePerQuestion": 30,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 30
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1797500129468.1228,
+      "question": "The use of a control experiment in scientific investigation is primarily to",
+      "options": [
+        "Increase the number of variables",
+        "Eliminate experimental errors completely",
+        "Provide a basis for comparison",
+        "Produce the expected result"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A control experiment provides a standard against which the effect of the tested variable can be compared.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129468.0935,
+      "question": "Which of the following is the correct sequence in the scientific method?",
+      "options": [
+        "Observation → Hypothesis → Experiment → Conclusion",
+        "Experiment → Observation → Conclusion → Hypothesis",
+        "Hypothesis → Conclusion → Observation → Experiment",
+        "Observation → Conclusion → Experiment → Hypothesis"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Scientific investigation generally begins with observation, followed by a hypothesis, experimentation and a conclusion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129468.57,
+      "question": "Which of the following characteristics distinguishes living organisms from non-living things?",
+      "options": [
+        "Crystallization",
+        "Irritability",
+        "Evaporation",
+        "Weathering"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Irritability is the ability of living organisms to respond to changes in their environment.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129468.7273,
+      "question": "A virus can reproduce only when it is",
+      "options": [
+        "Exposed to sunlight",
+        "Placed in water",
+        "Outside a living cell",
+        "Inside a living cell"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Viruses are obligate intracellular parasites and depend on living host cells for replication.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129468.7898,
+      "question": "Which of the following represents the correct order of organization in a complex organism?",
+      "options": [
+        "Cell → Tissue → Organ → System",
+        "Tissue → Cell → System → Organ",
+        "Organ → Tissue → Cell → System",
+        "Cell → Organ → Tissue → System"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Similar cells form tissues, tissues form organs, and organs work together in systems.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129468.086,
+      "question": "The presence of a peptidoglycan cell wall is characteristic of",
+      "options": [
+        "Fungi",
+        "Protozoa",
+        "Bacteria",
+        "Viruses"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Bacterial cell walls contain peptidoglycan, which distinguishes them from fungal and plant cell walls.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129468.812,
+      "question": "Which of the following organisms belongs to Kingdom Fungi?",
+      "options": [
+        "Spirogyra",
+        "Rhizopus",
+        "Euglena",
+        "Amoeba"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Rhizopus is a fungus that obtains nutrients saprophytically from decaying organic matter.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129468.3635,
+      "question": "The presence of chlorophyll and the ability to manufacture food are characteristic features of",
+      "options": [
+        "Animalia",
+        "Fungi",
+        "Monera",
+        "Plantae"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Members of Kingdom Plantae generally contain chlorophyll and manufacture food through photosynthesis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129468.8503,
+      "question": "Which of the following taxonomic categories is the smallest?",
+      "options": [
+        "Family",
+        "Genus",
+        "Species",
+        "Order"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Species is the basic unit of classification and consists of organisms capable of interbreeding to produce fertile offspring.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129468.3044,
+      "question": "The organelle responsible for the production of most ATP during aerobic respiration is the",
+      "options": [
+        "Ribosome",
+        "Mitochondrion",
+        "Lysosome",
+        "Golgi body"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The mitochondrion is the major site of aerobic respiration and ATP production in eukaryotic cells.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.0437,
+      "question": "A plant cell placed in a concentrated salt solution will",
+      "options": [
+        "Become turgid",
+        "Undergo division",
+        "Become plasmolysed",
+        "Increase in volume"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Water leaves the cell by osmosis, causing the protoplast to shrink away from the cell wall.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.0637,
+      "question": "Which of the following structures controls the movement of substances into and out of a cell?",
+      "options": [
+        "Cell membrane",
+        "Cell wall",
+        "Nucleolus",
+        "Cytoplasm"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The cell membrane is selectively permeable and regulates the movement of substances across it.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.3962,
+      "question": "The enzyme responsible for the breakdown of starch into maltose is",
+      "options": [
+        "Lipase",
+        "Pepsin",
+        "Maltase",
+        "Amylase"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Amylase hydrolyses starch into simpler sugars, mainly maltose.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.0596,
+      "question": "Which of the following organisms obtains its food through saprophytic nutrition?",
+      "options": [
+        "Cassytha",
+        "Rhizopus",
+        "Sundew",
+        "Euglena"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Rhizopus feeds on dead and decaying organic materials by secreting digestive enzymes externally.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.6318,
+      "question": "The main function of bile in the digestion of fats is to",
+      "options": [
+        "Emulsify fats",
+        "Digest proteins",
+        "Hydrolyse starch",
+        "Absorb amino acids"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Bile breaks large fat globules into smaller droplets, increasing the surface area available for lipase action.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.8596,
+      "question": "The movement of manufactured food from the leaves to other parts of a plant is known as",
+      "options": [
+        "Transpiration",
+        "Diffusion",
+        "Translocation",
+        "Guttation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Translocation is the movement of organic nutrients through the phloem from sources to storage or growing regions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.4211,
+      "question": "Which of the following blood components is primarily responsible for clotting?",
+      "options": [
+        "Red blood cells",
+        "Platelets",
+        "Plasma",
+        "Lymphocytes"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Platelets initiate blood clotting by helping to form a platelet plug and activate clotting mechanisms.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.9568,
+      "question": "In mammals, oxygenated blood returns from the lungs to the heart through the",
+      "options": [
+        "Pulmonary artery",
+        "Vena cava",
+        "Aorta",
+        "Pulmonary vein"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The pulmonary veins transport oxygenated blood from the lungs into the left atrium.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.167,
+      "question": "The final products of aerobic respiration in living cells are",
+      "options": [
+        "Ethanol and oxygen",
+        "Glucose and water",
+        "Carbon dioxide and water",
+        "Lactic acid and glucose"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Aerobic respiration completely breaks down glucose in the presence of oxygen, producing carbon dioxide, water and energy.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.8997,
+      "question": "The structure responsible for gaseous exchange in the lungs of mammals is the",
+      "options": [
+        "Bronchus",
+        "Alveolus",
+        "Trachea",
+        "Diaphragm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Alveoli provide a large, moist surface with thin walls and a rich blood supply for efficient gaseous exchange.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.6396,
+      "question": "The functional unit of the mammalian kidney is the",
+      "options": [
+        "Neuron",
+        "Alveolus",
+        "Nephron",
+        "Villus"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The nephron performs filtration, selective reabsorption and secretion during urine formation.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.8882,
+      "question": "Which of the following nitrogenous wastes requires the least amount of water for elimination?",
+      "options": [
+        "Ammonia",
+        "Urea",
+        "Uric acid",
+        "Amino acid"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Uric acid is relatively insoluble and can be excreted as a semi-solid paste, conserving water.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.372,
+      "question": "The hormone responsible for lowering blood glucose concentration is",
+      "options": [
+        "Adrenaline",
+        "Insulin",
+        "Thyroxine",
+        "Glucagon"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Insulin promotes glucose uptake by cells and its conversion to glycogen, thereby reducing blood glucose.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.8945,
+      "question": "The part of the brain responsible for maintaining balance and muscular coordination is the",
+      "options": [
+        "Cerebrum",
+        "Medulla",
+        "Hypothalamus",
+        "Cerebellum"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The cerebellum coordinates voluntary muscular activities and maintains posture and balance.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.5703,
+      "question": "During the transmission of a nerve impulse, the movement of which ions is mainly responsible for depolarization?",
+      "options": [
+        "Sodium ions",
+        "Calcium ions",
+        "Chloride ions",
+        "Magnesium ions"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The opening of voltage-gated sodium channels allows sodium ions to enter the neurone, causing depolarization.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.39,
+      "question": "The correct pathway of a reflex action is",
+      "options": [
+        "Receptor → Motor neurone → Brain → Effector",
+        "Effector → Sensory neurone → Spinal cord → Receptor",
+        "Receptor → Sensory neurone → Relay neurone → Motor neurone → Effector",
+        "Sensory neurone → Receptor → Motor neurone → Effector"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A reflex arc carries impulses from a receptor through sensory and relay neurones to a motor neurone and finally to an effector.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.5542,
+      "question": "The joint that permits movement in only one plane is the",
+      "options": [
+        "Pivot joint",
+        "Hinge joint",
+        "Gliding joint",
+        "Ball-and-socket joint"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Hinge joints, such as the elbow and knee, allow movement mainly in one plane.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.3857,
+      "question": "Which of the following tissues provides mechanical support and flexibility to young plant stems?",
+      "options": [
+        "Epidermis",
+        "Xylem",
+        "Collenchyma",
+        "Phloem"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Collenchyma consists of living cells with unevenly thickened walls that provide flexible support to growing plant parts.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.7417,
+      "question": "Double fertilization in flowering plants involves the fusion of",
+      "options": [
+        "Two male gametes with two egg cells",
+        "One male gamete with the egg and another with the polar nuclei",
+        "Two egg cells with one male gamete",
+        "Two polar nuclei with two egg cells"
+      ],
+      "correctAnswer": 1,
+      "explanation": "One male gamete fuses with the egg to form a zygote, while the other fuses with the polar nuclei to form the endosperm nucleus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.4214,
+      "question": "Which of the following conditions is essential for seed germination?",
+      "options": [
+        "Continuous exposure to light",
+        "High soil salinity",
+        "Complete submergence",
+        "Adequate moisture"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Water activates enzymes and metabolic processes necessary for the resumption of growth in a dormant seed.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.2268,
+      "question": "The plant hormone that promotes cell elongation and phototropic response is",
+      "options": [
+        "Auxin",
+        "Insulin",
+        "Thyroxine",
+        "Adrenaline"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Auxin stimulates cell elongation and accumulates on the shaded side of shoots, causing them to bend towards light.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.265,
+      "question": "Which of the following processes directly increases the number of cells during growth?",
+      "options": [
+        "Diffusion",
+        "Osmosis",
+        "Mitosis",
+        "Transpiration"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Mitosis produces two genetically identical daughter cells, increasing cell number during growth.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.8325,
+      "question": "An organism with two identical alleles for a particular characteristic is described as",
+      "options": [
+        "Heterozygous",
+        "Homozygous",
+        "Hybrid",
+        "Recessive"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A homozygous organism possesses two identical alleles, such as TT or tt, for a particular gene.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.3665,
+      "question": "In a monohybrid cross between two heterozygous tall plants, the probability of obtaining a dwarf offspring is",
+      "options": [
+        "75%",
+        "50%",
+        "100%",
+        "25%"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Tt × Tt produces TT, Tt, Tt and tt. Only one of the four possible genotypes is dwarf, giving 1/4 × 100 = 25%.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.725,
+      "question": "Which of the following human blood groups is regarded as the universal recipient for red blood cell transfusion?",
+      "options": [
+        "AB positive",
+        "O negative",
+        "A positive",
+        "B negative"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Individuals with AB-positive blood can generally receive red blood cells from all ABO and Rh blood groups.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.116,
+      "question": "The sex of a human child is determined by the",
+      "options": [
+        "Mother's ovum",
+        "Mother's chromosome",
+        "Father's sperm",
+        "Mother's blood group"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The ovum always carries an X chromosome, while the sperm carries either X or Y, determining the child's chromosomal sex.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.463,
+      "question": "The relationship between an alga and a fungus in a lichen is an example of",
+      "options": [
+        "Parasitism",
+        "Mutualism",
+        "Predation",
+        "Competition"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The alga manufactures food through photosynthesis, while the fungus provides water, minerals and protection.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.7922,
+      "question": "In an ecosystem, the primary source of energy for most food chains is",
+      "options": [
+        "Soil",
+        "Water",
+        "Wind",
+        "Sunlight"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Producers capture solar energy through photosynthesis and convert it into chemical energy.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.1033,
+      "question": "The gradual replacement of one community by another in an ecosystem is known as",
+      "options": [
+        "Succession",
+        "Migration",
+        "Eutrophication",
+        "Stratification"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Ecological succession is the gradual and orderly change in the species composition of a community over time.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797500129469.4255,
+      "question": "The most appropriate immediate action when a person sustains severe external bleeding is to",
+      "options": [
+        "Apply direct pressure to the wound",
+        "Wash the wound continuously",
+        "Massage the affected area",
+        "Encourage vigorous movement"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Firm direct pressure helps control bleeding by compressing damaged blood vessels and promoting clot formation.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
