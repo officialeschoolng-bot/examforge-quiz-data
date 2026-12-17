@@ -3,16 +3,438 @@
   "title": "ANA 201 : FOREARM 3",
   "subject": "ANA 201",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 30,
+  "defaultTimePerQuestion": 40,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 40
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1797507409089.1868,
+      "question": "Which of the following structures is found on the back of the forearm?",
+      "options": [
+        "Flexor muscles",
+        "Posterior interosseous nerve",
+        "Median nerve",
+        "Brachial artery"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The posterior forearm contains muscles, the posterior interosseous nerve, and the interosseous arteries.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.705,
+      "question": "The muscles of the back of the forearm are divided into which groups?",
+      "options": [
+        "Medial and lateral",
+        "Anterior and posterior",
+        "Superficial and deep",
+        "Proximal and distal"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Posterior forearm muscles are anatomically classified into superficial and deep groups.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.5867,
+      "question": "How many muscles are found in the superficial group of the posterior forearm?",
+      "options": [
+        "Five",
+        "Six",
+        "Eight",
+        "Seven"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The superficial group consists of seven muscles arranged into lateral and posterior groups.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.4849,
+      "question": "Which muscle of the superficial posterior forearm originates from the upper lateral supracondylar ridge?",
+      "options": [
+        "Brachioradialis",
+        "Anconeus",
+        "Extensor carpi ulnaris",
+        "Supinator"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Brachioradialis originates from the upper lateral supracondylar ridge of the humerus and inserts into the distal radius.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.852,
+      "question": "Which nerve supplies the brachioradialis muscle?",
+      "options": [
+        "Median nerve",
+        "Ulnar nerve",
+        "Radial nerve",
+        "Musculocutaneous nerve"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Brachioradialis receives its motor supply directly from the radial nerve.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.1187,
+      "question": "The primary action of brachioradialis is to perform which movement?",
+      "options": [
+        "Extends the wrist",
+        "Flexes the elbow",
+        "Adducts the thumb",
+        "Extends the fingers"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Brachioradialis flexes the elbow most effectively when the forearm is in the midprone position.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.1638,
+      "question": "Extensor carpi radialis longus inserts into which metacarpal?",
+      "options": [
+        "First metacarpal",
+        "Third metacarpal",
+        "Fifth metacarpal",
+        "Second metacarpal"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Extensor carpi radialis longus inserts into the base of the second metacarpal and extends and abducts the wrist.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.5352,
+      "question": "Which nerve supplies extensor carpi radialis brevis?",
+      "options": [
+        "Posterior interosseous nerve",
+        "Median nerve",
+        "Ulnar nerve",
+        "Musculocutaneous nerve"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Extensor carpi radialis brevis is supplied by the posterior interosseous nerve and primarily extends the wrist.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.018,
+      "question": "Extensor digitorum inserts into the medial four digits through which structure?",
+      "options": [
+        "Flexor retinaculum",
+        "Palmar aponeurosis",
+        "Extensor expansion",
+        "Annular ligament"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Extensor digitorum sends tendons to the medial four digits through their extensor expansions.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.4155,
+      "question": "Which superficial posterior forearm muscle specifically extends the little finger?",
+      "options": [
+        "Extensor carpi ulnaris",
+        "Extensor digiti minimi",
+        "Extensor indicis",
+        "Extensor pollicis brevis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Extensor digiti minimi extends the little finger and assists in wrist extension.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.4177,
+      "question": "Which muscle extends and adducts the wrist?",
+      "options": [
+        "Extensor carpi radialis longus",
+        "Brachioradialis",
+        "Extensor digitorum",
+        "Extensor carpi ulnaris"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Extensor carpi ulnaris produces wrist extension and adduction.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.0566,
+      "question": "The anconeus muscle originates from which anatomical landmark?",
+      "options": [
+        "Lateral epicondyle",
+        "Medial epicondyle",
+        "Coracoid process",
+        "Radial tuberosity"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Anconeus originates from the lateral epicondyle and inserts into the olecranon and upper ulna.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.851,
+      "question": "Which of the following describes the action of anconeus?",
+      "options": [
+        "Powerful elbow flexion",
+        "Thumb extension",
+        "Weak elbow extension",
+        "Wrist abduction"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Anconeus assists the triceps brachii in extending the elbow, although its action is relatively weak.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.738,
+      "question": "Which group contains only muscles arising from the common extensor origin?",
+      "options": [
+        "Brachioradialis, anconeus and supinator",
+        "Extensor digitorum, extensor digiti minimi and extensor carpi ulnaris",
+        "Abductor pollicis longus, extensor indicis and supinator",
+        "Extensor pollicis brevis, brachioradialis and anconeus"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Extensor digitorum, extensor digiti minimi, extensor carpi ulnaris and extensor carpi radialis brevis arise from the common extensor origin.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.7837,
+      "question": "Which statement correctly describes the superficial muscles of the posterior forearm?",
+      "options": [
+        "Only three cross the elbow",
+        "None cross the elbow",
+        "Only deep muscles cross the elbow",
+        "All seven cross the elbow joint"
+      ],
+      "correctAnswer": 3,
+      "explanation": "All seven superficial posterior forearm muscles cross the elbow joint, unlike the deep group.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.4858,
+      "question": "How many muscles belong to the deep group of the posterior forearm?",
+      "options": [
+        "Five",
+        "Four",
+        "Six",
+        "Seven"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The deep posterior forearm contains five muscles arranged from above downward.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.5886,
+      "question": "Which of the following is responsible for supination of the forearm?",
+      "options": [
+        "Pronator quadratus",
+        "Extensor indicis",
+        "Supinator",
+        "Brachioradialis"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Supinator rotates the radius laterally over the ulna to produce supination.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.6296,
+      "question": "Which three deep posterior forearm muscles are described as outcropping muscles?",
+      "options": [
+        "Supinator, extensor indicis and anconeus",
+        "Abductor pollicis longus, extensor pollicis brevis and extensor pollicis longus",
+        "Extensor digitorum, extensor indicis and supinator",
+        "Brachioradialis, supinator and extensor digiti minimi"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The three thumb muscles emerge as outcropping muscles from the deep posterior forearm.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.9355,
+      "question": "Abductor pollicis longus inserts into which structure?",
+      "options": [
+        "Distal phalanx of thumb",
+        "Proximal phalanx of thumb",
+        "Second metacarpal",
+        "Base of first metacarpal"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Abductor pollicis longus inserts into the base of the first metacarpal and abducts the thumb.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.7568,
+      "question": "Extensor pollicis brevis primarily extends which part of the thumb?",
+      "options": [
+        "Proximal phalanx",
+        "Distal phalanx",
+        "First metacarpal only",
+        "Distal interphalangeal joint"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Extensor pollicis brevis inserts into the proximal phalanx and extends the thumb at its metacarpophalangeal and carpometacarpal joints.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.7046,
+      "question": "Which muscle inserts into the distal phalanx of the thumb?",
+      "options": [
+        "Abductor pollicis longus",
+        "Extensor pollicis brevis",
+        "Extensor pollicis longus",
+        "Extensor indicis"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Extensor pollicis longus inserts into the distal phalanx and extends the thumb.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.602,
+      "question": "Which muscle is responsible for extending the index finger?",
+      "options": [
+        "Extensor digiti minimi",
+        "Extensor indicis",
+        "Extensor carpi ulnaris",
+        "Extensor pollicis longus"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Extensor indicis inserts into the index finger extensor expansion and extends the index finger.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.5698,
+      "question": "Which statement correctly describes the deep posterior forearm muscles?",
+      "options": [
+        "They all cross the elbow joint",
+        "They arise from the humerus alone",
+        "They receive direct median nerve supply",
+        "None crosses the elbow joint"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The deep muscles arise from the radius, ulna and interosseous membrane, and none crosses the elbow joint.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.59,
+      "question": "The extensor retinaculum primarily prevents which condition?",
+      "options": [
+        "Bowstringing of extensor tendons",
+        "Dislocation of the radius",
+        "Compression of the median nerve",
+        "Rupture of flexor tendons"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The extensor retinaculum holds the extensor tendons close to the wrist and prevents bowstringing during extension.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.482,
+      "question": "Medially, the extensor retinaculum attaches to which group of bones?",
+      "options": [
+        "Radius, scaphoid and lunate",
+        "Scaphoid, trapezium and pisiform",
+        "Ulnar styloid, triquetral and pisiform",
+        "Lunate, capitate and hamate"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Its medial attachment includes the ulnar styloid process, triquetral and pisiform.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.7808,
+      "question": "How many osseofibrous compartments are formed by the extensor retinaculum?",
+      "options": [
+        "Four",
+        "Six",
+        "Five",
+        "Seven"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Five septa divide the extensor retinaculum into six compartments lined by synovial sheaths.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.439,
+      "question": "Which tendons pass through the first compartment of the extensor retinaculum?",
+      "options": [
+        "Extensor digitorum and extensor indicis",
+        "Extensor carpi radialis longus and brevis",
+        "Extensor pollicis longus and extensor indicis",
+        "Abductor pollicis longus and extensor pollicis brevis"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The first compartment contains the tendons of abductor pollicis longus and extensor pollicis brevis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.1213,
+      "question": "Which structures pass through the fourth compartment of the extensor retinaculum?",
+      "options": [
+        "Extensor digitorum, extensor indicis, posterior interosseous nerve and anterior interosseous artery",
+        "Extensor carpi ulnaris and extensor digiti minimi",
+        "Abductor pollicis longus and extensor pollicis brevis",
+        "Extensor carpi radialis longus and extensor carpi radialis brevis"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The fourth compartment transmits extensor digitorum, extensor indicis, the posterior interosseous nerve and anterior interosseous artery.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.4138,
+      "question": "The posterior interosseous nerve is the deep terminal branch of which nerve?",
+      "options": [
+        "Median nerve",
+        "Ulnar nerve",
+        "Radial nerve",
+        "Musculocutaneous nerve"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The posterior interosseous nerve arises in the cubital fossa as the deep terminal branch of the radial nerve.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797507409089.622,
+      "question": "Why does injury to the posterior interosseous nerve usually not produce wrist drop?",
+      "options": [
+        "The median nerve compensates",
+        "Extensor carpi radialis longus remains functional",
+        "Extensor digitorum is unaffected",
+        "The ulnar nerve supplies wrist extension"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Extensor carpi radialis longus receives direct radial nerve supply and remains functional, preserving wrist extension despite posterior interosseous nerve injury.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
