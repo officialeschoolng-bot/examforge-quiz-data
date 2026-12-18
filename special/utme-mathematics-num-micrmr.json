@@ -3,7 +3,7 @@
   "title": "UTME MATHEMATICS - NUMBER BASES, INDICES, LOGARITHM & LOGICAL REASONING",
   "subject": "Mathematics",
   "description": "",
-  "totalQuestions": 40,
+  "totalQuestions": 38,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -16,34 +16,6 @@
     "defaultTimePerQuestion": 60
   },
   "questions": [
-    {
-      "id": 1797609408545.0376,
-      "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 1999</div><br>What is the answer when 2434<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub> is divided by 42<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub>?",
-      "options": [
-        "23<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub>",
-        "35<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub>",
-        "52<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub>",
-        "55<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub>"
-      ],
-      "correctAnswer": 1,
-      "explanation": "Convert to base 10: 2434<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub> = 2×6<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> + 4×6<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 3×6 + 4 = 432 + 144 + 18 + 4 = 598. And 42<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub> = 4×6 + 2 = 26. 598 ÷ 26 = 23. Convert 23<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>10</sub> to base 6: 23 ÷ 6 = 3 remainder 5; 3 ÷ 6 = 0 remainder 3 → 35<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797609408545.2407,
-      "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 1999</div><br>If 2<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub> × (Y3)<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub> = 3<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub> × (Y3)<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>, find the value of Y.",
-      "options": [
-        "4",
-        "3",
-        "2",
-        "1"
-      ],
-      "correctAnswer": 3,
-      "explanation": "Convert to base 10: 2×1×(Y×9 + 3) = 3×1×(Y×5 + 3). 2(9Y + 3) = 3(5Y + 3) → 18Y + 6 = 15Y + 9 → 3Y = 3 → Y = 1.",
-      "difficulty": "easy",
-      "points": 1
-    },
     {
       "id": 1797609408545.869,
       "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2000</div><br>If P344<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub> − 23P2<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub> = 2PP2<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub>, find the value of the digit P.",
