@@ -3,7 +3,7 @@
   "title": "UTME MATHEMATICS - NUMBER BASES, INDICES, LOGARITHM & LOGICAL REASONING",
   "subject": "Mathematics",
   "description": "",
-  "totalQuestions": 33,
+  "totalQuestions": 40,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -478,6 +478,104 @@
       ],
       "correctAnswer": 2,
       "explanation": "Wednesday + 1 day = Thursday, + 2 = Friday, + 3 = <b>Saturday</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797610462984.253,
+      "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2021</div><br>Simplify 2log <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>5</span></span> − log<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>72</span><span style='display:block;padding:0 .35em;'>125</span></span> + log 9.",
+      "options": [
+        "1 − 4 log3",
+        "−1 + 2 log 3",
+        "−1 + 5 log2",
+        "1 − 2log 2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Use log laws to combine into a single logarithm:<br><br>2log<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>5</span></span> = log(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>25</span></span>)<br><br>Combine: log[<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>25</span></span> × 9 × <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>125</span><span style='display:block;padding:0 .35em;'>72</span></span>] = log(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>2</span></span>) = log(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>10</span><span style='display:block;padding:0 .35em;'>4</span></span>) = log10 − log4 = 1 − 2log2.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797610462984.7087,
+      "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2025</div><br>Simplify −log<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important; margin-right:2px;'>10</sub> 0.00001.",
+      "options": [
+        "−5",
+        "−4",
+        "5",
+        "4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Write 0.00001 as a power of 10:<br>0.00001 = 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−5</sup>.<br><br>So, log<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>10</sub>(10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−5</sup>) = −5.<br><br>Therefore, −(−5) = 5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797610462984.6108,
+      "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 1997</div><br>Evaluate 64.764<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> − 35.236<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> correct to 3 significant figures.",
+      "options": [
+        "2960",
+        "2950",
+        "2860",
+        "2850"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Use difference of two squares: a<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> − b<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = (a − b)(a + b).<br><br>(64.764 − 35.236)(64.764 + 35.236)<br>= 29.528 × 100<br>= 2952.8<br><br>To 3 significant figures, this is 2950.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797610462985.7622,
+      "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2025</div><br>Express <sup style='font-size:0.75em; vertical-align:super; line-height:1;'>4</sup>√0.16 in standard form.",
+      "options": [
+        "2 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>2</span></span></sup>",
+        "2 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>",
+        "2 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−2</sup>",
+        "2 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>2</span></span></sup>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Convert 0.16 to standard form:<br>0.16 = 16 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−2</sup>.<br><br><sup style='font-size:0.75em; vertical-align:super; line-height:1;'>4</sup>√0.16 = (16 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−2</sup>)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>4</span></span></sup><br><br>= 16<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>4</span></span></sup> × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−2 × <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>4</span></span></sup><br><br>= 2 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>2</span></span></sup>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797610714389.6677,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Simplify: <b>2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> × 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></b></div>",
+      "options": [
+        "16",
+        "32",
+        "64",
+        "12"
+      ],
+      "correctAnswer": 1,
+      "explanation": "When multiplying terms with the same base, you add the exponents:<br><br>2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> × 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3 + 2</sup> = 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>5</sup><br><br>Since 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>5</sup> = 2 × 2 × 2 × 2 × 2 = <b>32</b>.<br><br>• Option A (16) is 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>4</sup>.<br>• Option C (64) is 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>6</sup>.<br>• Option D (12) comes from multiplying 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> × 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> incorrectly as 3 × 4.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797610714389.058,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Simplify: <b>5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>4</sup> ÷ 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></b></div>",
+      "options": [
+        "5",
+        "25",
+        "125",
+        "10"
+      ],
+      "correctAnswer": 1,
+      "explanation": "When dividing terms with the same base, you subtract the exponents:<br><br>5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>4</sup> ÷ 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>4 − 2</sup> = 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup><br><br>Since 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = 5 × 5 = <b>25</b>.<br><br>• Option A (5) is 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>1</sup>.<br>• Option C (125) is 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797610714389.413,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Evaluate: <b>2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup></b></div>",
+      "options": [
+        "&minus;6",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>8</span></span>",
+        "&minus;8",
+        "8"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A negative exponent means taking the reciprocal:<br><br>2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup></span></span><br><br>Since 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> = 8, the answer is <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>8</span></span></b>.<br><br>• Option A (&minus;6) is a trap from multiplying 2 × &minus;3.<br>• Option C (&minus;8) confuses negative exponent with negative sign.",
       "difficulty": "easy",
       "points": 1
     }
