@@ -3,17 +3,368 @@
   "title": "MTH 101 - PARTIAL FRACTIONS",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 0,
+  "totalQuestions": 25,
   "defaultTimePerQuestion": 75,
   "settings": {
     "canChangeTime": false,
     "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": false,
+    "canRetake": true,
     "passMark": 50,
     "shuffleQuestions": true,
     "shuffleOptions": true,
     "defaultTimePerQuestion": 75
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1797625456250.1277,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>A rational function <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>P(x)</span><span style='display:block;padding:0 .35em;'>Q(x)</span></span></b> is said to be proper if:</div>",
+      "options": [
+        "Degree of P(x) = Degree of Q(x)",
+        "Degree of P(x) < Degree of Q(x)",
+        "Degree of P(x) > Degree of Q(x)",
+        "P(x) is a constant"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A rational function is <b>proper</b> when the degree of the numerator is strictly less than the degree of the denominator, i.e., <b>deg P(x) < deg Q(x)</b>.<br><br>• Option A is a constant/equal degree case.<br>• Option C is an <i>improper</i> rational function.<br>• Option D is a special case of a proper fraction but not the general definition.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.5,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Which of the following rational functions is improper?</div>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2x + 1</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 1</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)(x + 2)</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 3</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> &minus; 1</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "An improper fraction has the degree of the numerator greater than or equal to the degree of the denominator.<br><br>In Option C, numerator degree = 2 and denominator degree = 1, so it is <b>improper</b>.<br><br>• Options A, B, and D all have numerator degree less than denominator degree (proper).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.029,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the first step when resolving an improper rational fraction into partial fractions?</div>",
+      "options": [
+        "Factorize the numerator",
+        "Perform polynomial long division",
+        "Take the derivative of the denominator",
+        "Add the denominators"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Before decomposing an improper rational function, you must first <b>perform polynomial long division</b> to express it as a polynomial plus a proper rational remainder.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.7275,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>The correct partial fraction form for <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)(x + 3)</span></span></b> is:</div>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 3</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 3</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Ax + B</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)(x + 3)</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Bx</span><span style='display:block;padding:0 .35em;'>x + 3</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "For distinct linear factors in the denominator, each factor gets a constant numerator:<br><br><b>A ÷ (x &minus; 1) + B ÷ (x + 3)</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.7107,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>The correct partial fraction decomposition form for <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3x + 2</span><span style='display:block;padding:0 .35em;'>(x + 2)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span></b> is:</div>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>(x + 2)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x + 2</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>(x + 2)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x + 2</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 2</span></span> + C",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Ax + B</span><span style='display:block;padding:0 .35em;'>(x + 2)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "For a repeated linear factor (x + 2)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>, the correct form includes one term for each power:<br><br><b>A ÷ (x + 2) + B ÷ (x + 2)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.7239,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>The correct partial fraction setup for <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 1</span><span style='display:block;padding:0 .35em;'>(x &minus; 4)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>3</sup></span></span></b> is:</div>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 4</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>(x &minus; 4)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>C</span><span style='display:block;padding:0 .35em;'>(x &minus; 4)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>3</sup></span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>(x &minus; 4)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>3</sup></span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>(x &minus; 4)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>(x &minus; 4)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>3</sup></span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Ax<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + Bx + C</span><span style='display:block;padding:0 .35em;'>(x &minus; 4)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>3</sup></span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "For a repeated linear denominator (x &minus; 4)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>3</sup>, we need three terms:<br><br><b>A ÷ (x &minus; 4) + B ÷ (x &minus; 4)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + C ÷ (x &minus; 4)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>3</sup></b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.448,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>The correct partial fraction setup for <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 2</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)(x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4)</span></span></b> is:</div>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Bx + C</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Bx + C</span><span style='display:block;padding:0 .35em;'>(x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Ax + B</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>C</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "We have a distinct linear factor (x &minus; 1) and an irreducible quadratic factor (x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4).<br><br>For the linear factor use A; for the quadratic factor use a linear numerator Bx + C.<br><br>Form: <b>A ÷ (x &minus; 1) + (Bx + C) ÷ (x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4)</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.9924,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the correct partial fraction form for <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>(x + 4)</span></span></b>?</div>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>C</span><span style='display:block;padding:0 .35em;'>x + 4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>(x + 4)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Ax + B</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>C</span><span style='display:block;padding:0 .35em;'>x + 4</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The repeated factor (x &minus; 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> contributes two terms, and the distinct linear factor (x + 4) contributes one:<br><br><b>A ÷ (x &minus; 1) + B ÷ (x &minus; 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + C ÷ (x + 4)</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.4688,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>What is the correct partial fraction form for <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3x + 1</span><span style='display:block;padding:0 .35em;'>(x + 1)(x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 2x + 2)</span></span></b>?</div>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x + 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Bx + C</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 2x + 2</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x + 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 2x + 2</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>(x + 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Bx + C</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 2x + 2</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Ax + B</span><span style='display:block;padding:0 .35em;'>x + 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>C</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 2x + 2</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The denominator has a distinct linear factor (x + 1) and an irreducible quadratic factor (x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 2x + 2).<br><br>Form: <b>A ÷ (x + 1) + (Bx + C) ÷ (x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 2x + 2)</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.8318,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Resolve <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 1</span></span></b> into partial fractions. The value of A in <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 1</span></span> is:</div>",
+      "options": [
+        "5",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "&minus;<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>5</span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Factor the denominator: x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 1 = (x &minus; 1)(x + 1).<br><br>5 = A(x + 1) + B(x &minus; 1).<br>Put x = 1: 5 = 2A &rarr; A = <b>5 ÷ 2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.9624,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>In <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 1</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 1</span></span></b>, the value of B is:</div>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "&minus;<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "5",
+        "&minus;5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Using 5 = A(x + 1) + B(x &minus; 1).<br>Put x = &minus;1: 5 = &minus;2B &rarr; B = <b>&minus;5 ÷ 2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.6025,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>7x + 3</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)(x + 2)</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 2</span></span></b>, find A + B.</div>",
+      "options": [
+        "7",
+        "3",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>10</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "7x + 3 = A(x + 2) + B(x &minus; 1).<br>Put x = 1: 10 = 3A &rarr; A = 10 ÷ 3.<br>Put x = &minus;2: &minus;11 = &minus;3B &rarr; B = 11 ÷ 3.<br><br>A + B = (10 + 11) ÷ 3 = 21 ÷ 3 = <b>7</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.126,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3x + 5</span><span style='display:block;padding:0 .35em;'>(x &minus; 2)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 2</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>(x &minus; 2)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span></b>, find the values of A and B.</div>",
+      "options": [
+        "A = 3, B = 11",
+        "A = 3, B = 5",
+        "A = 11, B = 3",
+        "A = 2, B = 5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "3x + 5 = A(x &minus; 2) + B.<br><br>Comparing coefficients: A = 3.<br>Put x = 2: 6 + 5 = B &rarr; B = 11.<br><br>So <b>A = 3, B = 11</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.7786,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>In <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4x &minus; 3</span><span style='display:block;padding:0 .35em;'>(x + 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x + 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>(x + 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span></b>, the value of B is:</div>",
+      "options": [
+        "4",
+        "&minus;3",
+        "7",
+        "&minus;7"
+      ],
+      "correctAnswer": 3,
+      "explanation": "4x &minus; 3 = A(x + 1) + B.<br><br>Put x = &minus;1:<br>4(&minus;1) &minus; 3 = B<br>&minus;4 &minus; 3 = <b>&minus;7</b>.<br><br>Thus, B = &minus;7.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.3167,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Resolve <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x + 4</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)(x + 2)</span></span></b> into partial fractions. Find A in <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 2</span></span>.</div>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "1",
+        "5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "x + 4 = A(x + 2) + B(x &minus; 1).<br><br>Put x = 1:<br>1 + 4 = A(1 + 2)<br>5 = 3A<br><b>A = 5 ÷ 3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.309,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2x + 5</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 3x + 2</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x + 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 2</span></span></b>, find A &minus; B.</div>",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "&minus;1"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Factor x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 3x + 2 = (x + 1)(x + 2).<br><br>2x + 5 = A(x + 2) + B(x + 1).<br>Put x = &minus;1: 3 = A.<br>Put x = &minus;2: 1 = &minus;B &rarr; B = &minus;1.<br><br>A &minus; B = 3 &minus; (&minus;1) = <b>4</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.8723,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Using comparing coefficients on <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5x + 2</span><span style='display:block;padding:0 .35em;'>(x &minus; 3)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 3</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>(x &minus; 3)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span></b>, find B.</div>",
+      "options": [
+        "5",
+        "2",
+        "17",
+        "&minus;15"
+      ],
+      "correctAnswer": 2,
+      "explanation": "5x + 2 = A(x &minus; 3) + B.<br><br>Put x = 3:<br>5(3) + 2 = B<br>15 + 2 = <b>17</b>.<br><br>Thus, B = 17.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.7422,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 2</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>3</sup></span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>C</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>3</sup></span></span></b>, find the value of C.</div>",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 2 = A(x &minus; 1)<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + B(x &minus; 1) + C.<br><br>Put x = 1:<br>1<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 2 = C<br>1 + 2 = <b>3</b>.<br><br>Thus, C = 3.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.3535,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>In <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>6x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 11x + 1</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)(x + 1)(x &minus; 2)</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>C</span><span style='display:block;padding:0 .35em;'>x &minus; 2</span></span></b>, find A.</div>",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "&minus;2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "6x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 11x + 1 = A(x + 1)(x &minus; 2) + B(x &minus; 1)(x &minus; 2) + C(x &minus; 1)(x + 1).<br><br>Put x = 1:<br>6(1) &minus; 11(1) + 1 = A(2)(&minus;1)<br>6 &minus; 11 + 1 = &minus;2A<br>&minus;4 = &minus;2A &rarr; A = <b>2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.58,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>For the same decomposition <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>6x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 11x + 1</span><span style='display:block;padding:0 .35em;'>(x &minus; 1)(x + 1)(x &minus; 2)</span></span></b>, find B.</div>",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "&minus;3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Put x = &minus;1:<br>6(1) &minus; 11(&minus;1) + 1 = B(&minus;2)(&minus;3)<br>6 + 11 + 1 = 6B<br>18 = 6B &rarr; B = <b>3</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456250.5183,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>If <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x + 3</span><span style='display:block;padding:0 .35em;'>(x + 1)(x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 1)</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x + 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Bx + C</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 1</span></span></b>, find the value of B.</div>",
+      "options": [
+        "1",
+        "&minus;1",
+        "2",
+        "&minus;2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "x + 3 = A(x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 1) + (Bx + C)(x + 1).<br><br>Put x = &minus;1: 2 = 2A &rarr; A = 1.<br>Comparing coefficients of x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>: 0 = A + B &rarr; B = &minus;A = <b>&minus;1</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456251.536,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>When <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 2x + 1</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span></b> is divided first before resolving into partial fractions, the remainder term is:</div>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Divide x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 2x + 1 by x &minus; 1:<br><br>(x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 2x + 1) ÷ (x &minus; 1) = x + 3 + <b>4 ÷ (x &minus; 1)</b>.<br><br>Check: (x &minus; 1)(x + 3) + 4 = x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 2x &minus; 3 + 4 = x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 2x + 1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456251.057,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>For <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 3</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 1</span></span> = 2 + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 1</span></span></b>, find A + B.</div>",
+      "options": [
+        "5",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "0",
+        "&minus;<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>2</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "2x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 3 = 2(x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 1) + 5.<br>So, 2x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 3 ÷ (x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 1) = 2 + 5 ÷ (x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 1).<br><br>Resolve 5 ÷ (x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 1): A = 5 ÷ 2, B = &minus;5 ÷ 2.<br>Thus, A + B = <b>0</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456251.1843,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>For <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 1</span><span style='display:block;padding:0 .35em;'>x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 1</span></span> = 3 + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 1</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 1</span></span></b>, find the values of A and B.</div>",
+      "options": [
+        "A = 2, B = &minus;2",
+        "A = &minus;2, B = 2",
+        "A = 1, B = &minus;1",
+        "A = 2, B = 2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "3x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 1 = 3(x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 1) + 4.<br>So, 4 ÷ (x<sup style='font-size:0.7em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &minus; 1) = A ÷ (x &minus; 1) + B ÷ (x + 1).<br><br>4 = A(x + 1) + B(x &minus; 1).<br>Put x = 1: 4 = 2A &rarr; A = 2.<br>Put x = &minus;1: 4 = &minus;2B &rarr; B = &minus;2.<br><br>So <b>A = 2, B = &minus;2</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797625456251.549,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Using the substitution method on <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2x + 1</span><span style='display:block;padding:0 .35em;'>(x &minus; 2)(x + 5)</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>A</span><span style='display:block;padding:0 .35em;'>x &minus; 2</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>B</span><span style='display:block;padding:0 .35em;'>x + 5</span></span></b>, find the value of A.</div>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>7</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>7</span><span style='display:block;padding:0 .35em;'>5</span></span>",
+        "&minus;<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>7</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>9</span><span style='display:block;padding:0 .35em;'>7</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "2x + 1 = A(x + 5) + B(x &minus; 2).<br><br>Put x = 2:<br>2(2) + 1 = A(2 + 5)<br>5 = 7A<br><b>A = 5 ÷ 7</b>.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
