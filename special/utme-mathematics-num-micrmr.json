@@ -3,7 +3,7 @@
   "title": "UTME MATHEMATICS - NUMBER BASES, INDICES, LOGARITHM & LOGICAL REASONING",
   "subject": "Mathematics",
   "description": "",
-  "totalQuestions": 38,
+  "totalQuestions": 33,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -16,20 +16,6 @@
     "defaultTimePerQuestion": 60
   },
   "questions": [
-    {
-      "id": 1797609408545.869,
-      "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2000</div><br>If P344<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub> − 23P2<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub> = 2PP2<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub>, find the value of the digit P.",
-      "options": [
-        "2",
-        "3",
-        "4",
-        "5"
-      ],
-      "correctAnswer": 3,
-      "explanation": "Write each in base 10: P344<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub> = 216P + 136; 23P2<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub> = 542 + 6P; 2PP2<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>6</sub> = 434 + 42P. So 216P + 136 − (542 + 6P) = 434 + 42P → 210P − 406 = 434 + 42P → 168P = 840 → P = 5.",
-      "difficulty": "easy",
-      "points": 1
-    },
     {
       "id": 1797609408545.809,
       "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2000</div><br>Change 71<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>10</sub> to base 8.",
@@ -83,20 +69,6 @@
       ],
       "correctAnswer": 3,
       "explanation": "Base 9 subtraction: 18630<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub> − 16418<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub> = 2211<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797609408546.2102,
-      "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2010</div><br>Find r, if 6r7<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>8</sub> = 511<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub>.",
-      "options": [
-        "3",
-        "2",
-        "6",
-        "5"
-      ],
-      "correctAnswer": 0,
-      "explanation": "6×8<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + r×8 + 7 = 6×64 + 8r + 7 = 391 + 8r. And 5×9<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 1×9 + 1 = 405 + 9 + 1 = 415. So 391 + 8r = 415 → 8r = 24 → r = 3.",
       "difficulty": "easy",
       "points": 1
     },
@@ -411,20 +383,6 @@
       "points": 1
     },
     {
-      "id": 1797609408547.3628,
-      "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2021</div><br>Find the mean deviation of 1, 2, 3 and 4.",
-      "options": [
-        "1.0",
-        "1.5",
-        "2.0",
-        "2.5"
-      ],
-      "correctAnswer": 0,
-      "explanation": "Mean = 2.5. Deviations: 1.5, 0.5, 0.5, 1.5; sum = 4. Mean deviation = 4 ÷ 4 = 1.0.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1797609408547.0662,
       "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2021</div><br>Simplify and express in standard form <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>0.00275 × 0.00640</span><span style='display:block;padding:0 .35em;'>0.025 × 0.08</span></span>.",
       "options": [
@@ -435,20 +393,6 @@
       ],
       "correctAnswer": 2,
       "explanation": "Numerator = 0.00275 × 0.0064 = 1.76 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−5</sup>. Denominator = 0.025 × 0.08 = 2 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup>. Quotient = 8.8 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797609408547.595,
-      "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2021</div><br>Factorize completely 81a<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>4</sup> − 16b<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>4</sup>.",
-      "options": [
-        "(3a + 2b)(2a − 3b)(9a<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4b<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>)",
-        "(3a − 2b)(2a − 3b)(4a<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> − 9b<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>)",
-        "(3a − 2b)(3a + 2b)(9a<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4b<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>)",
-        "(6a − 2b)(8a − 3b)(4a<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> − 9b<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>)"
-      ],
-      "correctAnswer": 2,
-      "explanation": "Same as earlier: (9a<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4b<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>)(3a − 2b)(3a + 2b).",
       "difficulty": "easy",
       "points": 1
     },
@@ -519,20 +463,6 @@
       ],
       "correctAnswer": 1,
       "explanation": "64 = (<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−6</sup>. So t − 1 = −6 → t = −5.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1797609408547.3577,
-      "question": "<div style='display:inline-block; font-size:0.75em; font-weight:600; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 1979</div><br>Find the value of log<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important; margin-right:2px;'>10</sub>(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>40</span></span>), given that log<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important; margin-right:2px;'>10</sub>4 = 0.6021.",
-      "options": [
-        "1.3979",
-        "2.3979",
-        "−1.6021",
-        "2.6021"
-      ],
-      "correctAnswer": 2,
-      "explanation": "log(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>40</span></span>) = log1 − log40 = 0 − (log4 + log10) = −(0.6021 + 1) = −1.6021.",
       "difficulty": "easy",
       "points": 1
     },
