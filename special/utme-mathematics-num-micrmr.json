@@ -3,8 +3,8 @@
   "title": "UTME MATHEMATICS - NUMBER BASES, INDICES, LOGARITHM & LOGICAL REASONING",
   "subject": "Mathematics",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 45,
+  "totalQuestions": 53,
+  "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
     "canPracticeMode": false,
@@ -13,7 +13,753 @@
     "passMark": 50,
     "shuffleQuestions": true,
     "shuffleOptions": true,
-    "defaultTimePerQuestion": 45
+    "defaultTimePerQuestion": 60
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1797608479851.8035,
+      "question": "What is the answer when 2434<span style='vertical-align: sub; font-size: 0.75em;'>6</span> is divided by 42<span style='vertical-align: sub; font-size: 0.75em;'>6</span>?",
+      "options": [
+        "23<span style='vertical-align: sub; font-size: 0.75em;'>6</span>",
+        "35<span style='vertical-align: sub; font-size: 0.75em;'>6</span>",
+        "52<span style='vertical-align: sub; font-size: 0.75em;'>6</span>",
+        "55<span style='vertical-align: sub; font-size: 0.75em;'>6</span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Convert to base 10: 2434<span style='vertical-align: sub; font-size: 0.75em;'>6</span> = 2×6<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 4×6<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 3×6 + 4 = 432+144+18+4 = 598. And 42<span style='vertical-align: sub; font-size: 0.75em;'>6</span> = 4×6 + 2 = 26. 598 ÷ 26 = 23. Convert 23<span style='vertical-align: sub; font-size: 0.75em;'>10</span> to base 6: 23 ÷ 6 = 3 remainder 5; 3 ÷ 6 = 0 remainder 3 → 35<span style='vertical-align: sub; font-size: 0.75em;'>6</span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.2017,
+      "question": "If 2<span style='vertical-align: sub; font-size: 0.75em;'>9</span> × (Y3)<span style='vertical-align: sub; font-size: 0.75em;'>9</span> = 3<span style='vertical-align: sub; font-size: 0.75em;'>5</span> × (Y3)<span style='vertical-align: sub; font-size: 0.75em;'>5</span>, find the value of Y.",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Convert to base 10: 2×1×(Y×9+3) = 3×1×(Y×5+3). 2(9Y+3)=3(5Y+3) → 18Y+6=15Y+9 → 3Y=3 → Y=1.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.4863,
+      "question": "If P344<span style='vertical-align: sub; font-size: 0.75em;'>6</span> − 23P2<span style='vertical-align: sub; font-size: 0.75em;'>6</span> = 2PP2<span style='vertical-align: sub; font-size: 0.75em;'>6</span>, find the value of the digit P.",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Write each in base 10: P344<span style='vertical-align: sub; font-size: 0.75em;'>6</span> = 216P+136; 23P2<span style='vertical-align: sub; font-size: 0.75em;'>6</span> = 542+6P; 2PP2<span style='vertical-align: sub; font-size: 0.75em;'>6</span> = 434+42P. So 216P+136−(542+6P)=434+42P → 210P−406=434+42P → 168P=840 → P=5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.4365,
+      "question": "Change 71<span style='vertical-align: sub; font-size: 0.75em;'>10</span> to base 8.",
+      "options": [
+        "107<span style='vertical-align: sub; font-size: 0.75em;'>8</span>",
+        "106<span style='vertical-align: sub; font-size: 0.75em;'>8</span>",
+        "71<span style='vertical-align: sub; font-size: 0.75em;'>8</span>",
+        "17<span style='vertical-align: sub; font-size: 0.75em;'>8</span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "71 ÷ 8 = 8 remainder 7; 8 ÷ 8 = 1 remainder 0; 1 ÷ 8 = 0 remainder 1. Reading remainders upwards gives 107<span style='vertical-align: sub; font-size: 0.75em;'>8</span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.9797,
+      "question": "Add 1101<span style='vertical-align: sub; font-size: 0.75em;'>2</span>, 10111<span style='vertical-align: sub; font-size: 0.75em;'>2</span> and 111<span style='vertical-align: sub; font-size: 0.75em;'>2</span>.",
+      "options": [
+        "111011<span style='vertical-align: sub; font-size: 0.75em;'>2</span>",
+        "110110<span style='vertical-align: sub; font-size: 0.75em;'>2</span>",
+        "101011<span style='vertical-align: sub; font-size: 0.75em;'>2</span>",
+        "101010<span style='vertical-align: sub; font-size: 0.75em;'>2</span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Convert to base 10: 1101<span style='vertical-align: sub; font-size: 0.75em;'>2</span>=13, 10111<span style='vertical-align: sub; font-size: 0.75em;'>2</span>=23, 111<span style='vertical-align: sub; font-size: 0.75em;'>2</span>=7. Sum = 43. 43<span style='vertical-align: sub; font-size: 0.75em;'>10</span> = 101011<span style='vertical-align: sub; font-size: 0.75em;'>2</span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.0815,
+      "question": "If 55<span style='vertical-align: sub; font-size: 0.75em;'>x</span> + 52<span style='vertical-align: sub; font-size: 0.75em;'>x</span> = 77<span style='vertical-align: sub; font-size: 0.75em;'>10</span>, find x.",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "10"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In base 10: (5x+5)+(5x+2)=77 → 10x+7=77 → 10x=70 → x=7.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.4941,
+      "question": "Subtract 16418<span style='vertical-align: sub; font-size: 0.75em;'>9</span> from 18630<span style='vertical-align: sub; font-size: 0.75em;'>9</span>.",
+      "options": [
+        "1121<span style='vertical-align: sub; font-size: 0.75em;'>9</span>",
+        "2112<span style='vertical-align: sub; font-size: 0.75em;'>9</span>",
+        "2113<span style='vertical-align: sub; font-size: 0.75em;'>9</span>",
+        "2211<span style='vertical-align: sub; font-size: 0.75em;'>9</span>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Base 9 subtraction: 18630<span style='vertical-align: sub; font-size: 0.75em;'>9</span> − 16418<span style='vertical-align: sub; font-size: 0.75em;'>9</span> = 2211<span style='vertical-align: sub; font-size: 0.75em;'>9</span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.9468,
+      "question": "Find r, if 6r7<span style='vertical-align: sub; font-size: 0.75em;'>8</span> = 511<span style='vertical-align: sub; font-size: 0.75em;'>9</span>.",
+      "options": [
+        "3",
+        "2",
+        "6",
+        "5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "6×8<span style='vertical-align: super; font-size: 0.75em;'>2</span>+r×8+7 = 6×64+8r+7 = 391+8r. And 5×9<span style='vertical-align: super; font-size: 0.75em;'>2</span>+1×9+1 = 405+9+1 = 415. So 391+8r=415 → 8r=24 → r=3.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.6458,
+      "question": "Evaluate (212)<span style='vertical-align: sub; font-size: 0.75em;'>3</span> − (121)<span style='vertical-align: sub; font-size: 0.75em;'>3</span> + (222)<span style='vertical-align: sub; font-size: 0.75em;'>3</span>.",
+      "options": [
+        "(313)<span style='vertical-align: sub; font-size: 0.75em;'>3</span>",
+        "(1000)<span style='vertical-align: sub; font-size: 0.75em;'>3</span>",
+        "(1020)<span style='vertical-align: sub; font-size: 0.75em;'>3</span>",
+        "(1222)<span style='vertical-align: sub; font-size: 0.75em;'>3</span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Convert to base 10: 212<span style='vertical-align: sub; font-size: 0.75em;'>3</span>=23, 121<span style='vertical-align: sub; font-size: 0.75em;'>3</span>=16, 222<span style='vertical-align: sub; font-size: 0.75em;'>3</span>=26. 23−16+26=33. 33<span style='vertical-align: sub; font-size: 0.75em;'>10</span> = 1020<span style='vertical-align: sub; font-size: 0.75em;'>3</span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.2646,
+      "question": "Evaluate (101<span style='vertical-align: sub; font-size: 0.75em;'>two</span>)<span style='vertical-align: super; font-size: 0.75em;'>3</span>.",
+      "options": [
+        "111101<span style='vertical-align: sub; font-size: 0.75em;'>two</span>",
+        "11111101<span style='vertical-align: sub; font-size: 0.75em;'>two</span>",
+        "1111101<span style='vertical-align: sub; font-size: 0.75em;'>two</span>",
+        "11001<span style='vertical-align: sub; font-size: 0.75em;'>two</span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "101<span style='vertical-align: sub; font-size: 0.75em;'>two</span> = 5. 5<span style='vertical-align: super; font-size: 0.75em;'>3</span> = 125. 125<span style='vertical-align: sub; font-size: 0.75em;'>10</span> = 1111101<span style='vertical-align: sub; font-size: 0.75em;'>two</span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.4314,
+      "question": "The equivalent of (10110.011)<span style='vertical-align: sub; font-size: 0.75em;'>2</span> in base 10 is?",
+      "options": [
+        "26.325",
+        "24.372",
+        "42.443",
+        "22.375"
+      ],
+      "correctAnswer": 3,
+      "explanation": "10110.011<span style='vertical-align: sub; font-size: 0.75em;'>2</span> = 1×2<span style='vertical-align: super; font-size: 0.75em;'>4</span> + 0×2<span style='vertical-align: super; font-size: 0.75em;'>3</span> + 1×2<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 1×2<span style='vertical-align: super; font-size: 0.75em;'>1</span> + 0×2<span style='vertical-align: super; font-size: 0.75em;'>0</span> + 0×2<span style='vertical-align: super; font-size: 0.75em;'>−1</span> + 1×2<span style='vertical-align: super; font-size: 0.75em;'>−2</span> + 1×2<span style='vertical-align: super; font-size: 0.75em;'>−3</span> = 16+4+2+0.25+0.125 = 22.375.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.6555,
+      "question": "Divide 1101001<span style='vertical-align: sub; font-size: 0.75em;'>two</span> by 101<span style='vertical-align: sub; font-size: 0.75em;'>two</span>.",
+      "options": [
+        "11101<span style='vertical-align: sub; font-size: 0.75em;'>two</span>",
+        "111<span style='vertical-align: sub; font-size: 0.75em;'>two</span>",
+        "10111<span style='vertical-align: sub; font-size: 0.75em;'>two</span>",
+        "10101<span style='vertical-align: sub; font-size: 0.75em;'>two</span>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "1101001<span style='vertical-align: sub; font-size: 0.75em;'>two</span> = 64+32+8+1 = 105. 101<span style='vertical-align: sub; font-size: 0.75em;'>two</span> = 5. 105 ÷ 5 = 21. 21<span style='vertical-align: sub; font-size: 0.75em;'>10</span> = 10101<span style='vertical-align: sub; font-size: 0.75em;'>two</span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.0918,
+      "question": "Find the value of y if 402<span style='vertical-align: sub; font-size: 0.75em;'>y</span> = 102<span style='vertical-align: sub; font-size: 0.75em;'>ten</span>.",
+      "options": [
+        "4",
+        "2",
+        "5",
+        "3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "4y<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 0y + 2 = 102 → 4y<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 100 → y<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 25 → y=5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.5469,
+      "question": "Convert the number 10111.11<span style='vertical-align: sub; font-size: 0.75em;'>two</span> to a mixed number.",
+      "options": [
+        "23 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "23 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "22 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "24 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>4</span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "10111.11<span style='vertical-align: sub; font-size: 0.75em;'>two</span> = 16+0+4+2+1 + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span> = 23 + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>4</span></span> = 23 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>4</span></span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.239,
+      "question": "Subtract 14256<span style='vertical-align: sub; font-size: 0.75em;'>seven</span> from 20045<span style='vertical-align: sub; font-size: 0.75em;'>seven</span>.",
+      "options": [
+        "1256<span style='vertical-align: sub; font-size: 0.75em;'>seven</span>",
+        "2456<span style='vertical-align: sub; font-size: 0.75em;'>seven</span>",
+        "1356<span style='vertical-align: sub; font-size: 0.75em;'>seven</span>",
+        "2465<span style='vertical-align: sub; font-size: 0.75em;'>seven</span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Base 7 subtraction: 20045<span style='vertical-align: sub; font-size: 0.75em;'>seven</span> − 14256<span style='vertical-align: sub; font-size: 0.75em;'>seven</span> = 2456<span style='vertical-align: sub; font-size: 0.75em;'>seven</span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.8337,
+      "question": "Convert 137 to base 5.",
+      "options": [
+        "1022<span style='vertical-align: sub; font-size: 0.75em;'>5</span>",
+        "2102<span style='vertical-align: sub; font-size: 0.75em;'>5</span>",
+        "2210<span style='vertical-align: sub; font-size: 0.75em;'>5</span>",
+        "2201<span style='vertical-align: sub; font-size: 0.75em;'>5</span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "137÷5=27 r2; 27÷5=5 r2; 5÷5=1 r0; 1÷5=0 r1 → 1022<span style='vertical-align: sub; font-size: 0.75em;'>5</span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.5088,
+      "question": "If x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 4 = 0, then x ?",
+      "options": [
+        "4",
+        "−4",
+        "2",
+        "−2",
+        "None of the above"
+      ],
+      "correctAnswer": 4,
+      "explanation": "x<span style='vertical-align: super; font-size: 0.75em;'>2</span> + 4 = 0 → x<span style='vertical-align: super; font-size: 0.75em;'>2</span> = −4. No real number squared gives a negative result, so none of the above.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.4385,
+      "question": "Find the value of (4<span style='vertical-align: super; font-size: 0.75em;'><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>2</span></span></span>)<span style='vertical-align: super; font-size: 0.75em;'>6</span>",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "6",
+        "64"
+      ],
+      "correctAnswer": 4,
+      "explanation": "4<span style='vertical-align: super; font-size: 0.75em;'>1/2</span> = 2; (2)<span style='vertical-align: super; font-size: 0.75em;'>6</span> = 64.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.7131,
+      "question": "Factorize completely 81a<span style='vertical-align: super; font-size: 0.75em;'>4</span> − 16b<span style='vertical-align: super; font-size: 0.75em;'>4</span>.",
+      "options": [
+        "(3a+2b)(2a−3b)(9a<span style='vertical-align: super; font-size: 0.75em;'>2</span>+4b<span style='vertical-align: super; font-size: 0.75em;'>2</span>)",
+        "(3a−2b)(2a−3b)(4a<span style='vertical-align: super; font-size: 0.75em;'>2</span>−9b<span style='vertical-align: super; font-size: 0.75em;'>2</span>)",
+        "(3a−2b)(3a+2b)(9a<span style='vertical-align: super; font-size: 0.75em;'>2</span>+4b<span style='vertical-align: super; font-size: 0.75em;'>2</span>)",
+        "(6a−2b)(8a−3b)(4a<span style='vertical-align: super; font-size: 0.75em;'>3</span>−9b<span style='vertical-align: super; font-size: 0.75em;'>2</span>)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "81a<span style='vertical-align: super; font-size: 0.75em;'>4</span>−16b<span style='vertical-align: super; font-size: 0.75em;'>4</span> = (9a<span style='vertical-align: super; font-size: 0.75em;'>2</span>)<span style='vertical-align: super; font-size: 0.75em;'>2</span>−(4b<span style='vertical-align: super; font-size: 0.75em;'>2</span>)<span style='vertical-align: super; font-size: 0.75em;'>2</span> = (9a<span style='vertical-align: super; font-size: 0.75em;'>2</span>+4b<span style='vertical-align: super; font-size: 0.75em;'>2</span>)(9a<span style='vertical-align: super; font-size: 0.75em;'>2</span>−4b<span style='vertical-align: super; font-size: 0.75em;'>2</span>) = (9a<span style='vertical-align: super; font-size: 0.75em;'>2</span>+4b<span style='vertical-align: super; font-size: 0.75em;'>2</span>)(3a−2b)(3a+2b).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.7773,
+      "question": "Correct 241.34(3×10<span style='vertical-align: super; font-size: 0.75em;'>−3</span>)<span style='vertical-align: super; font-size: 0.75em;'>2</span> to 4 significant figures.",
+      "options": [
+        "0.0014",
+        "0.001448",
+        "0.0022",
+        "0.002172"
+      ],
+      "correctAnswer": 3,
+      "explanation": "(3×10<span style='vertical-align: super; font-size: 0.75em;'>−3</span>)<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 9×10<span style='vertical-align: super; font-size: 0.75em;'>−6</span>. 241.34×9×10<span style='vertical-align: super; font-size: 0.75em;'>−6</span> = 2172.06×10<span style='vertical-align: super; font-size: 0.75em;'>−6</span> = 0.00217206 → 0.002172 (4 s.f.).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.679,
+      "question": "If <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>(a<span style='vertical-align: super; font-size: 0.75em;'>2</span>b<span style='vertical-align: super; font-size: 0.75em;'>−3</span>c)<span style='vertical-align: super; font-size: 0.75em;'>3/4</span></span><span style='display:block;padding:0 .35em;'>a<span style='vertical-align: super; font-size: 0.75em;'>−1</span>b<span style='vertical-align: super; font-size: 0.75em;'>4</span>c<span style='vertical-align: super; font-size: 0.75em;'>5</span></span></span> = a<span style='vertical-align: super; font-size: 0.75em;'>p</span>b<span style='vertical-align: super; font-size: 0.75em;'>q</span>c<span style='vertical-align: super; font-size: 0.75em;'>r</span>, what is p+2q?",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>25</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "−10"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Simplify exponents: a<span style='vertical-align: super; font-size: 0.75em;'>3/2+1</span> b<span style='vertical-align: super; font-size: 0.75em;'>−9/4−4</span> c<span style='vertical-align: super; font-size: 0.75em;'>3/4−5</span> = a<span style='vertical-align: super; font-size: 0.75em;'>5/2</span> b<span style='vertical-align: super; font-size: 0.75em;'>−25/4</span> c<span style='vertical-align: super; font-size: 0.75em;'>−17/4</span>. p=5/2, q=−25/4. p+2q = 5/2 + 2(−25/4) = 5/2 − 25/2 = −20/2 = −10.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.0378,
+      "question": "If 314<span style='vertical-align: sub; font-size: 0.75em;'>10</span> − 256<span style='vertical-align: sub; font-size: 0.75em;'>7</span> = 340<span style='vertical-align: sub; font-size: 0.75em;'>x</span>, find x.",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correctAnswer": 0,
+      "explanation": "256<span style='vertical-align: sub; font-size: 0.75em;'>7</span> = 2×49+5×7+6 = 139. 314−139=175. 340<span style='vertical-align: sub; font-size: 0.75em;'>x</span> = 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span>+4x. So 3x<span style='vertical-align: super; font-size: 0.75em;'>2</span>+4x−175=0 → (x−7)(3x+25)=0 → x=7.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.7488,
+      "question": "Simplify <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3(2<span style='vertical-align: super; font-size: 0.75em;'>n+1</span>) − 4(2<span style='vertical-align: super; font-size: 0.75em;'>n−1</span>)</span><span style='display:block;padding:0 .35em;'>2<span style='vertical-align: super; font-size: 0.75em;'>n+1</span> − 2<span style='vertical-align: super; font-size: 0.75em;'>n</span></span></span>.",
+      "options": [
+        "2<span style='vertical-align: super; font-size: 0.75em;'>n+1</span>",
+        "2<span style='vertical-align: super; font-size: 0.75em;'>n−1</span>",
+        "4",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Factor 2<span style='vertical-align: super; font-size: 0.75em;'>n</span>: numerator = 2<span style='vertical-align: super; font-size: 0.75em;'>n</span>(3×2 − 4×1/2) = 2<span style='vertical-align: super; font-size: 0.75em;'>n</span>(6−2)=4×2<span style='vertical-align: super; font-size: 0.75em;'>n</span>. denominator = 2<span style='vertical-align: super; font-size: 0.75em;'>n</span>(2−1)=2<span style='vertical-align: super; font-size: 0.75em;'>n</span>. quotient = 4.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.6707,
+      "question": "Evaluate log<span style='vertical-align: sub; font-size: 0.75em;'>√2</span>4 + log<span style='vertical-align: sub; font-size: 0.75em;'>1/2</span>16 − log<span style='vertical-align: sub; font-size: 0.75em;'>4</span>32.",
+      "options": [
+        "−5.5",
+        "−2.5",
+        "2.5",
+        "5.5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "log<span style='vertical-align: sub; font-size: 0.75em;'>√2</span>4 = log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>4 ÷ log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>√2 = 2 ÷ 1/2 = 4. log<span style='vertical-align: sub; font-size: 0.75em;'>1/2</span>16 = log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>16 ÷ log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>(1/2) = 4 ÷ (−1) = −4. log<span style='vertical-align: sub; font-size: 0.75em;'>4</span>32 = log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>32 ÷ log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>4 = 5 ÷ 2 = 5/2. Sum = 4 − 4 − 5/2 = −5/2 = −2.5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.454,
+      "question": "Simplify 16<span style='vertical-align: super; font-size: 0.75em;'>−1/2</span> × 4<span style='vertical-align: super; font-size: 0.75em;'>−1/2</span> × 27<span style='vertical-align: super; font-size: 0.75em;'>1/3</span>.",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>8</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>2</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "16<span style='vertical-align: super; font-size: 0.75em;'>−1/2</span> = 1/4; 4<span style='vertical-align: super; font-size: 0.75em;'>−1/2</span> = 1/2; 27<span style='vertical-align: super; font-size: 0.75em;'>1/3</span> = 3. Product = (1/4)(1/2)(3) = 3/8.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.804,
+      "question": "If log<span style='vertical-align: sub; font-size: 0.75em;'>x<span style='vertical-align: super; font-size: 0.75em;'>1/2</span></span>64 = 3, find x.",
+      "options": [
+        "4",
+        "16",
+        "32",
+        "64"
+      ],
+      "correctAnswer": 1,
+      "explanation": "(x<span style='vertical-align: super; font-size: 0.75em;'>1/2</span>)<span style='vertical-align: super; font-size: 0.75em;'>3</span> = 64 → x<span style='vertical-align: super; font-size: 0.75em;'>3/2</span> = 64 → x = 64<span style='vertical-align: super; font-size: 0.75em;'>2/3</span> = (4<span style='vertical-align: super; font-size: 0.75em;'>3</span>)<span style='vertical-align: super; font-size: 0.75em;'>2/3</span> = 4<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 16.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.514,
+      "question": "Solve 5<span style='vertical-align: super; font-size: 0.75em;'>2(x−1)</span> × 5<span style='vertical-align: super; font-size: 0.75em;'>x+1</span> = 0.04.",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>5</span></span>",
+        "−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "5<span style='vertical-align: super; font-size: 0.75em;'>2x−2+x+1</span> = 5<span style='vertical-align: super; font-size: 0.75em;'>3x−1</span> = 0.04 = 5<span style='vertical-align: super; font-size: 0.75em;'>−2</span>. So 3x−1 = −2 → 3x = −1 → x = −1/3.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.0771,
+      "question": "Evaluate (81/16)<span style='vertical-align: super; font-size: 0.75em;'>−1/4</span> × 2<span style='vertical-align: super; font-size: 0.75em;'>−1</span>.",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "3",
+        "6",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>6</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "(81/16)<span style='vertical-align: super; font-size: 0.75em;'>−1/4</span> = (16/81)<span style='vertical-align: super; font-size: 0.75em;'>1/4</span> = 2/3. Then ×2<span style='vertical-align: super; font-size: 0.75em;'>−1</span> = 1/2 gives (2/3)(1/2) = 1/3.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479851.5015,
+      "question": "Simplify (3/4 of 4/9 ÷ 9 1/2) ÷ 1 5/19.",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>5</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>36</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>25</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "3/4 of 4/9 = 1/3. 9 1/2 = 19/2. 1/3 ÷ 19/2 = 2/57. 1 5/19 = 24/19. (2/57) ÷ (24/19) = (2/57)×(19/24) = 38/1368 = 1/36.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.6587,
+      "question": "Correct 241.34(3×10<span style='vertical-align: super; font-size: 0.75em;'>−3</span>)<span style='vertical-align: super; font-size: 0.75em;'>2</span> to 4 significant figures.",
+      "options": [
+        "0.0014",
+        "0.001448",
+        "0.0022",
+        "0.002172"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Same as previous: (3×10<span style='vertical-align: super; font-size: 0.75em;'>−3</span>)<span style='vertical-align: super; font-size: 0.75em;'>2</span>=9×10<span style='vertical-align: super; font-size: 0.75em;'>−6</span>. 241.34×9×10<span style='vertical-align: super; font-size: 0.75em;'>−6</span>=0.00217206 → 0.002172.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.9573,
+      "question": "Find the mean deviation of 1, 2, 3 and 4.",
+      "options": [
+        "1.0",
+        "1.5",
+        "2.0",
+        "2.5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Mean = 2.5. Deviations: 1.5, 0.5, 0.5, 1.5; sum = 4. Mean deviation = 4 ÷ 4 = 1.0.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.5686,
+      "question": "Simplify and express in standard form <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>0.00275 × 0.00640</span><span style='display:block;padding:0 .35em;'>0.025 × 0.08</span></span>.",
+      "options": [
+        "8.8×10<span style='vertical-align: super; font-size: 0.75em;'>−1</span>",
+        "8.8×10<span style='vertical-align: super; font-size: 0.75em;'>−2</span>",
+        "8.8×10<span style='vertical-align: super; font-size: 0.75em;'>−3</span>",
+        "8.8×10<span style='vertical-align: super; font-size: 0.75em;'>3</span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Numerator = 0.00275×0.0064 = 1.76×10<span style='vertical-align: super; font-size: 0.75em;'>−5</span>. Denominator = 0.025×0.08 = 2×10<span style='vertical-align: super; font-size: 0.75em;'>−3</span>. Quotient = 8.8×10<span style='vertical-align: super; font-size: 0.75em;'>−3</span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.2307,
+      "question": "Factorize completely 81a<span style='vertical-align: super; font-size: 0.75em;'>4</span> − 16b<span style='vertical-align: super; font-size: 0.75em;'>4</span>.",
+      "options": [
+        "(3a+2b)(2a−3b)(9a<span style='vertical-align: super; font-size: 0.75em;'>2</span>+4b<span style='vertical-align: super; font-size: 0.75em;'>2</span>)",
+        "(3a−2b)(2a−3b)(4a<span style='vertical-align: super; font-size: 0.75em;'>2</span>−9b<span style='vertical-align: super; font-size: 0.75em;'>2</span>)",
+        "(3a−2b)(3a+2b)(9a<span style='vertical-align: super; font-size: 0.75em;'>2</span>+4b<span style='vertical-align: super; font-size: 0.75em;'>2</span>)",
+        "(6a−2b)(8a−3b)(4a<span style='vertical-align: super; font-size: 0.75em;'>3</span>−9b<span style='vertical-align: super; font-size: 0.75em;'>2</span>)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Same as earlier: (9a<span style='vertical-align: super; font-size: 0.75em;'>2</span>+4b<span style='vertical-align: super; font-size: 0.75em;'>2</span>)(3a−2b)(3a+2b).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.251,
+      "question": "Solve for k in the equation (1/8)<span style='vertical-align: super; font-size: 0.75em;'>k+2</span> = 1.",
+      "options": [
+        "2",
+        "−4",
+        "−2",
+        "4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "(1/8)<span style='vertical-align: super; font-size: 0.75em;'>k+2</span> = (1/8)<span style='vertical-align: super; font-size: 0.75em;'>0</span> → k+2=0 → k=−2.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.5344,
+      "question": "Evaluate 16<span style='vertical-align: super; font-size: 0.75em;'>0.16</span> × 16<span style='vertical-align: super; font-size: 0.75em;'>0.04</span> × 2<span style='vertical-align: super; font-size: 0.75em;'>0.2</span>.",
+      "options": [
+        "2",
+        "0",
+        "2<span style='vertical-align: super; font-size: 0.75em;'>0</span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "16=2<span style='vertical-align: super; font-size: 0.75em;'>4</span>; product = 2<span style='vertical-align: super; font-size: 0.75em;'>4(0.16)+4(0.04)+0.2</span> = 2<span style='vertical-align: super; font-size: 0.75em;'>0.64+0.16+0.2</span> = 2<span style='vertical-align: super; font-size: 0.75em;'>1</span> = 2.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.257,
+      "question": "Solve 16<span style='vertical-align: super; font-size: 0.75em;'>x</span> = 0.25.",
+      "options": [
+        "−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "16<span style='vertical-align: super; font-size: 0.75em;'>x</span> = 1/4 = 4<span style='vertical-align: super; font-size: 0.75em;'>−1</span>; (4<span style='vertical-align: super; font-size: 0.75em;'>2</span>)<span style='vertical-align: super; font-size: 0.75em;'>x</span> = 4<span style='vertical-align: super; font-size: 0.75em;'>−1</span> → 2x=−1 → x=−1/2.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.8481,
+      "question": "Find x if <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>16<span style='vertical-align: super; font-size: 0.75em;'>2+x</span></span><span style='display:block;padding:0 .35em;'>4</span></span> = 64<span style='vertical-align: super; font-size: 0.75em;'>x</span>.",
+      "options": [
+        "3",
+        "−3",
+        "5",
+        "−5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "16<span style='vertical-align: super; font-size: 0.75em;'>2+x</span> = 4×64<span style='vertical-align: super; font-size: 0.75em;'>x</span> → 4<span style='vertical-align: super; font-size: 0.75em;'>2(2+x)</span> = 4<span style='vertical-align: super; font-size: 0.75em;'>1</span>×4<span style='vertical-align: super; font-size: 0.75em;'>3x</span> → 4+2x = 1+3x → x=3.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.8071,
+      "question": "Find the value of t for which (1/2)<span style='vertical-align: super; font-size: 0.75em;'>t−1</span> = 64.",
+      "options": [
+        "−6",
+        "−5",
+        "−7",
+        "−4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "64 = (1/2)<span style='vertical-align: super; font-size: 0.75em;'>−6</span>. So t−1 = −6 → t = −5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.1738,
+      "question": "Find the value of log<span style='vertical-align: sub; font-size: 0.75em;'>10</span>(1/40), given that log<span style='vertical-align: sub; font-size: 0.75em;'>10</span>4 = 0.6021.",
+      "options": [
+        "1.3979",
+        "2.3979",
+        "−1.6021",
+        "2.6021"
+      ],
+      "correctAnswer": 2,
+      "explanation": "log(1/40) = log1 − log40 = 0 − (log4 + log10) = −(0.6021+1) = −1.6021.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.6074,
+      "question": "Find x if log<span style='vertical-align: sub; font-size: 0.75em;'>9</span>x = 1.5.",
+      "options": [
+        "72.0",
+        "27.0",
+        "36.0",
+        "3.5",
+        "24.5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "x = 9<span style='vertical-align: super; font-size: 0.75em;'>1.5</span> = 9<span style='vertical-align: super; font-size: 0.75em;'>3/2</span> = (√9)<span style='vertical-align: super; font-size: 0.75em;'>3</span> = 3<span style='vertical-align: super; font-size: 0.75em;'>3</span> = 27.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.9934,
+      "question": "If log<span style='vertical-align: sub; font-size: 0.75em;'>8</span>10 = X, evaluate log<span style='vertical-align: sub; font-size: 0.75em;'>8</span>5 in terms of X.",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span> X",
+        "X − <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "X − <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "X − <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "log<span style='vertical-align: sub; font-size: 0.75em;'>8</span>5 = log<span style='vertical-align: sub; font-size: 0.75em;'>8</span>(10/2) = log<span style='vertical-align: sub; font-size: 0.75em;'>8</span>10 − log<span style='vertical-align: sub; font-size: 0.75em;'>8</span>2 = X − 1/3.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.787,
+      "question": "Evaluate 5<span style='vertical-align: super; font-size: 0.75em;'>−3log<span style='vertical-align: sub; font-size: 0.75em;'>5</span>2</span> × 2<span style='vertical-align: super; font-size: 0.75em;'>2log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>3</span>.",
+      "options": [
+        "8",
+        "1 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>8</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>5</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>8</span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "5<span style='vertical-align: super; font-size: 0.75em;'>−3log<span style='vertical-align: sub; font-size: 0.75em;'>5</span>2</span> = 5<span style='vertical-align: super; font-size: 0.75em;'>log<span style='vertical-align: sub; font-size: 0.75em;'>5</span>2<span style='vertical-align: super; font-size: 0.75em;'>−3</span></span> = 2<span style='vertical-align: super; font-size: 0.75em;'>−3</span> = 1/8. 2<span style='vertical-align: super; font-size: 0.75em;'>2log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>3</span> = 2<span style='vertical-align: super; font-size: 0.75em;'>log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>3<span style='vertical-align: super; font-size: 0.75em;'>2</span></span> = 3<span style='vertical-align: super; font-size: 0.75em;'>2</span> = 9. Product = 9/8 = 1 1/8.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.4924,
+      "question": "Evaluate log<span style='vertical-align: sub; font-size: 0.75em;'>√2</span>4 + log<span style='vertical-align: sub; font-size: 0.75em;'>1/2</span>16 − log<span style='vertical-align: sub; font-size: 0.75em;'>4</span>32.",
+      "options": [
+        "−5.5",
+        "−2.5",
+        "2.5",
+        "5.5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "As earlier: 4 + (−4) − 5/2 = −2.5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.6597,
+      "question": "If log<span style='vertical-align: sub; font-size: 0.75em;'>x<span style='vertical-align: super; font-size: 0.75em;'>1/2</span></span>64 = 3, find x.",
+      "options": [
+        "4",
+        "16",
+        "32",
+        "64"
+      ],
+      "correctAnswer": 1,
+      "explanation": "(x<span style='vertical-align: super; font-size: 0.75em;'>1/2</span>)<span style='vertical-align: super; font-size: 0.75em;'>3</span> = 64 → x<span style='vertical-align: super; font-size: 0.75em;'>3/2</span> = 64 → x = 64<span style='vertical-align: super; font-size: 0.75em;'>2/3</span> = 16.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.5396,
+      "question": "If log<span style='vertical-align: sub; font-size: 0.75em;'>10</span>2 = 0.3010 and log<span style='vertical-align: sub; font-size: 0.75em;'>10</span>7 = 0.8451, evaluate log<span style='vertical-align: sub; font-size: 0.75em;'>10</span>280.",
+      "options": [
+        "3.4471",
+        "2.4471",
+        "1.4471",
+        "1.4071"
+      ],
+      "correctAnswer": 1,
+      "explanation": "log280 = log(7×4×10) = log7 + 2log2 + log10 = 0.8451 + 2(0.3010) + 1 = 2.4471.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.8938,
+      "question": "Simplify 2log(2/5) − log(72/125) + log9.",
+      "options": [
+        "1 − 4log3",
+        "−1 + 2log3",
+        "−1 + 5log2",
+        "1 − 2log2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Combine: log((4/25)×(9×125/72)) = log(2.5) = log(5/2) = log10 − log4 = 1 − 2log2.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.818,
+      "question": "Find x if log<span style='vertical-align: sub; font-size: 0.75em;'>9</span>x = 1.5.",
+      "options": [
+        "27",
+        "15",
+        "3.5",
+        "32"
+      ],
+      "correctAnswer": 0,
+      "explanation": "x = 9<span style='vertical-align: super; font-size: 0.75em;'>1.5</span> = 27.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.932,
+      "question": "Evaluate log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>8√2.",
+      "options": [
+        "3.0",
+        "4.5",
+        "3.5",
+        "2.5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "8√2 = 2<span style='vertical-align: super; font-size: 0.75em;'>3</span>×2<span style='vertical-align: super; font-size: 0.75em;'>1/2</span> = 2<span style='vertical-align: super; font-size: 0.75em;'>7/2</span>. log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>2<span style='vertical-align: super; font-size: 0.75em;'>7/2</span> = 7/2 = 3.5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.767,
+      "question": "Find the value of y if log(y+8) + log(y−8) = 2log3 + 2log5.",
+      "options": [
+        "y = ±5",
+        "y = ±10",
+        "y = ±17",
+        "y = ±13"
+      ],
+      "correctAnswer": 2,
+      "explanation": "log((y+8)(y−8)) = log(3<span style='vertical-align: super; font-size: 0.75em;'>2</span>×5<span style='vertical-align: super; font-size: 0.75em;'>2</span>) = log225. y<span style='vertical-align: super; font-size: 0.75em;'>2</span>−64=225 → y<span style='vertical-align: super; font-size: 0.75em;'>2</span>=289 → y=±17.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.8918,
+      "question": "Solve the logarithmic equation log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>(6−x) = 3 − log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>x.",
+      "options": [
+        "x = 4 or 2",
+        "x = −4 or −2",
+        "x = −4 or 2",
+        "x = 4 or −2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>(6−x)+log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>x = 3 → log<span style='vertical-align: sub; font-size: 0.75em;'>2</span>(x(6−x)) = 3 → x(6−x)=8 → x<span style='vertical-align: super; font-size: 0.75em;'>2</span>−6x+8=0 → (x−2)(x−4)=0 → x=2 or 4.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.324,
+      "question": "Simplify −log<span style='vertical-align: sub; font-size: 0.75em;'>10</span>0.00001.",
+      "options": [
+        "−5",
+        "−4",
+        "5",
+        "4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "0.00001 = 10<span style='vertical-align: super; font-size: 0.75em;'>−5</span>; log = −5; −log = 5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.8394,
+      "question": "Evaluate 64.764<span style='vertical-align: super; font-size: 0.75em;'>2</span> − 35.236<span style='vertical-align: super; font-size: 0.75em;'>2</span> correct to 3 significant figures.",
+      "options": [
+        "2960",
+        "2950",
+        "2860",
+        "2850"
+      ],
+      "correctAnswer": 1,
+      "explanation": "(64.764−35.236)(64.764+35.236) = 29.528×100 = 2952.8 → 2950 to 3 s.f.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797608479852.2356,
+      "question": "Express √[4]{0.16} in standard form.",
+      "options": [
+        "2×10<span style='vertical-align: super; font-size: 0.75em;'>−1/2</span>",
+        "2×10<span style='vertical-align: super; font-size: 0.75em;'>2</span>",
+        "2×10<span style='vertical-align: super; font-size: 0.75em;'>−2</span>",
+        "2×10<span style='vertical-align: super; font-size: 0.75em;'>1/2</span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "(0.16)<span style='vertical-align: super; font-size: 0.75em;'>1/4</span> = (16×10<span style='vertical-align: super; font-size: 0.75em;'>−2</span>)<span style='vertical-align: super; font-size: 0.75em;'>1/4</span> = 2×10<span style='vertical-align: super; font-size: 0.75em;'>−2/4</span> = 2×10<span style='vertical-align: super; font-size: 0.75em;'>−1/2</span>.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
