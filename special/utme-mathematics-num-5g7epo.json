@@ -3,16 +3,582 @@
   "title": "UTME MATHEMATICS - NUMBER BASES, INDICES, LOGARITHM & LOGICAL REASONING 1",
   "subject": "Mathematics",
   "description": "",
-  "totalQuestions": 0,
+  "totalQuestions": 40,
   "defaultTimePerQuestion": 60,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 60
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1797671487618.2622,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2000</div><br>Change 71<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>10</sub> to base 8.",
+      "options": [
+        "107<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>8</sub>",
+        "106<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>8</sub>",
+        "71<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>8</sub>",
+        "17<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>8</sub>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "71 ÷ 8 = 8 remainder 7; 8 ÷ 8 = 1 remainder 0; 1 ÷ 8 = 0 remainder 1. Reading remainders upwards gives 107<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>8</sub>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.2876,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2008</div><br>Add 1101<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>2</sub>, 10111<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>2</sub> and 111<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>2</sub>.",
+      "options": [
+        "111011<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>2</sub>",
+        "110110<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>2</sub>",
+        "101011<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>2</sub>",
+        "101010<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>2</sub>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Convert to base 10: 1101<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>2</sub> = 13, 10111<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>2</sub> = 23, 111<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>2</sub> = 7. Sum = 43. 43<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>10</sub> = 101011<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>2</sub>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.123,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2009</div><br>If 55<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>x</sub> + 52<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>x</sub> = 77<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>10</sub>, find x.",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "10"
+      ],
+      "correctAnswer": 2,
+      "explanation": "In base 10: (5x + 5) + (5x + 2) = 77 → 10x + 7 = 77 → 10x = 70 → x = 7.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.6907,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2009</div><br>Subtract 16418<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub> from 18630<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub>.",
+      "options": [
+        "1121<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub>",
+        "2112<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub>",
+        "2113<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub>",
+        "2211<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Base 9 subtraction: 18630<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub> − 16418<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub> = 2211<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>9</sub>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.746,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2020</div><br>Evaluate (212)<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>3</sub> − (121)<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>3</sub> + (222)<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>3</sub>.",
+      "options": [
+        "(313)<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>3</sub>",
+        "(1000)<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>3</sub>",
+        "(1020)<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>3</sub>",
+        "(1222)<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>3</sub>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Convert to base 10: 212<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>3</sub> = 23, 121<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>3</sub> = 16, 222<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>3</sub> = 26. 23 − 16 + 26 = 33. 33<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>10</sub> = 1020<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>3</sub>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.4458,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2022</div><br>Evaluate (101<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub>)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup>.",
+      "options": [
+        "111101<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub>",
+        "11111101<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub>",
+        "1111101<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub>",
+        "11001<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "101<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub> = 5. 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> = 125. 125<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>10</sub> = 1111101<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.4548,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2022</div><br>The equivalent of (10110.011)<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>2</sub> in base 10 is?",
+      "options": [
+        "26.325",
+        "24.372",
+        "42.443",
+        "22.375"
+      ],
+      "correctAnswer": 3,
+      "explanation": "10110.011<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>2</sub> = 1×2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>4</sup> + 0×2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> + 1×2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 1×2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>1</sup> + 0×2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>0</sup> + 0×2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−1</sup> + 1×2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−2</sup> + 1×2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup> = 16 + 4 + 2 + 0.25 + 0.125 = 22.375.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.785,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2023</div><br>Divide 1101001<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub> by 101<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub>.",
+      "options": [
+        "11101<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub>",
+        "111<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub>",
+        "10111<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub>",
+        "10101<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "1101001<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub> = 64 + 32 + 8 + 1 = 105. 101<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub> = 5. 105 ÷ 5 = 21. 21<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>10</sub> = 10101<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.3118,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2023</div><br>Find the value of y if 402<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>y</sub> = 102<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>ten</sub>.",
+      "options": [
+        "4",
+        "2",
+        "5",
+        "3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "4y<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 0y + 2 = 102 → 4y<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = 100 → y<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = 25 → y = 5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.6497,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2024</div><br>Convert the number 10111.11<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub> to a mixed number.",
+      "options": [
+        "23 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "23 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "22 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "24 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>4</span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "10111.11<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>two</sub> = 16 + 0 + 4 + 2 + 1 + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span> = 23 + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>4</span></span> = 23 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>4</span></span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.1897,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2024</div><br>Subtract 14256<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>seven</sub> from 20045<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>seven</sub>.",
+      "options": [
+        "1256<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>seven</sub>",
+        "2456<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>seven</sub>",
+        "1356<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>seven</sub>",
+        "2465<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>seven</sub>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Base 7 subtraction: 20045<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>seven</sub> − 14256<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>seven</sub> = 2456<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>seven</sub>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.7573,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2025</div><br>Convert 137 to base 5.",
+      "options": [
+        "1022<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>",
+        "2102<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>",
+        "2210<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>",
+        "2201<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "137 ÷ 5 = 27 remainder 2; 27 ÷ 5 = 5 remainder 2; 5 ÷ 5 = 1 remainder 0; 1 ÷ 5 = 0 remainder 1 → 1022<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.344,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 1978</div><br>If x<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4 = 0, then x ?",
+      "options": [
+        "4",
+        "−4",
+        "2",
+        "−2",
+        "None of the above"
+      ],
+      "correctAnswer": 4,
+      "explanation": "x<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4 = 0 → x<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = −4. No real number squared gives a negative result, so none of the above.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.372,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 1990</div><br>Correct 241.34(3 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup>)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> to 4 significant figures.",
+      "options": [
+        "0.0014",
+        "0.001448",
+        "0.0022",
+        "0.002172"
+      ],
+      "correctAnswer": 3,
+      "explanation": "(3 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup>)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = 9 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−6</sup>. 241.34 × 9 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−6</sup> = 2172.06 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−6</sup> = 0.00217206 → 0.002172 (4 s.f.).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.0671,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2000</div><br>If 314<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>10</sub> − 256<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>7</sub> = 340<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>x</sub>, find x.",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correctAnswer": 0,
+      "explanation": "256<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>7</sub> = 2×49 + 5×7 + 6 = 139. 314 − 139 = 175. 340<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>x</sub> = 3x<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4x. So 3x<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 4x − 175 = 0 → (x − 7)(3x + 25) = 0 → x = 7.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.212,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2000</div><br>Simplify <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3(2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>n+1</sup>) − 4(2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>n−1</sup>)</span><span style='display:block;padding:0 .35em;'>2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>n+1</sup> − 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>n</sup></span></span>.",
+      "options": [
+        "2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>n+1</sup>",
+        "2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>n−1</sup>",
+        "4",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Factor 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>n</sup>: numerator = 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>n</sup>(3×2 − 4×<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>) = 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>n</sup>(6 − 2) = 4×2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>n</sup>. denominator = 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>n</sup>(2 − 1) = 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>n</sup>. quotient = 4.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.7917,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2009</div><br>Solve 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2(x−1)</sup> × 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>x+1</sup> = 0.04.",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>5</span></span>",
+        "−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2x−2+x+1</sup> = 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3x−1</sup> = 0.04 = 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−2</sup>. So 3x − 1 = −2 → 3x = −1 → x = −<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.369,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2010</div><br>Evaluate (<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>81</span><span style='display:block;padding:0 .35em;'>16</span></span>)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>4</span></span></sup> × 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−1</sup>.",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "3",
+        "6",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>6</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>81</span><span style='display:block;padding:0 .35em;'>16</span></span>)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>4</span></span></sup> = (<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>16</span><span style='display:block;padding:0 .35em;'>81</span></span>)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>4</span></span></sup> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>3</span></span>. Then × 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−1</sup> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span> gives (<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>3</span></span>)(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>) = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.4187,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2010</div><br>Simplify (<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>4</span></span> of <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>9</span></span> ÷ 9 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>) ÷ 1 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>19</span></span>.",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>5</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>36</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>25</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>4</span></span> of <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>9</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>. 9 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>19</span><span style='display:block;padding:0 .35em;'>2</span></span>. <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span> ÷ <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>19</span><span style='display:block;padding:0 .35em;'>2</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>57</span></span>. 1 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>19</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>24</span><span style='display:block;padding:0 .35em;'>19</span></span>. (<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>57</span></span>) ÷ (<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>24</span><span style='display:block;padding:0 .35em;'>19</span></span>) = (<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>57</span></span>) × (<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>19</span><span style='display:block;padding:0 .35em;'>24</span></span>) = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>38</span><span style='display:block;padding:0 .35em;'>1368</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>36</span></span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.3499,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2021</div><br>Correct 241.34(3 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup>)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> to 4 significant figures.",
+      "options": [
+        "0.0014",
+        "0.001448",
+        "0.0022",
+        "0.002172"
+      ],
+      "correctAnswer": 3,
+      "explanation": "(3 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup>)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = 9 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−6</sup>. 241.34 × 9 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−6</sup> = 0.00217206 → 0.002172.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.4675,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2021</div><br>Simplify and express in standard form <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>0.00275 × 0.00640</span><span style='display:block;padding:0 .35em;'>0.025 × 0.08</span></span>.",
+      "options": [
+        "8.8 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−1</sup>",
+        "8.8 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−2</sup>",
+        "8.8 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup>",
+        "8.8 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Numerator = 0.00275 × 0.0064 = 1.76 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−5</sup>. Denominator = 0.025 × 0.08 = 2 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup>. Quotient = 8.8 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.2393,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2023</div><br>Evaluate 16<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>0.16</sup> × 16<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>0.04</sup> × 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>0.2</sup>.",
+      "options": [
+        "2",
+        "0",
+        "2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>0</sup>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "16 = 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>4</sup>; product = 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>4(0.16) + 4(0.04) + 0.2</sup> = 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>0.64 + 0.16 + 0.2</sup> = 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>1</sup> = 2.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.9282,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2024</div><br>Solve 16<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>x</sup> = 0.25.",
+      "options": [
+        "−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "16<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>x</sup> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span> = 4<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−1</sup>; (4<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>x</sup> = 4<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−1</sup> → 2x = −1 → x = −<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487618.8455,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2024</div><br>Find x if <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>16<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2+x</sup></span><span style='display:block;padding:0 .35em;'>4</span></span> = 64<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>x</sup>.",
+      "options": [
+        "3",
+        "−3",
+        "5",
+        "−5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "16<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2+x</sup> = 4 × 64<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>x</sup> → 4<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2(2+x)</sup> = 4<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>1</sup> × 4<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3x</sup> → 4 + 2x = 1 + 3x → x = 3.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487619.9768,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 1985</div><br>Find x if log<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important; margin-right:2px;'>9</sub>x = 1.5.",
+      "options": [
+        "72.0",
+        "27.0",
+        "36.0",
+        "3.5",
+        "24.5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "x = 9<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>1.5</sup> = 9<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>3</span><span style='display:block;padding:0 .2em;'>2</span></span></sup> = (√9)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> = 3<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> = 27.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487619.3901,
+      "question": "A is taller than B, and B is taller than C. Who is the shortest?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "Cannot be determined"
+      ],
+      "correctAnswer": 2,
+      "explanation": "From the order A > B > C, the shortest person is clearly <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487619.5447,
+      "question": "If today is Wednesday, what day will it be three days from today?",
+      "options": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Wednesday + 1 day = Thursday, + 2 = Friday, + 3 = <b>Saturday</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487619.1333,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2021</div><br>Simplify 2log <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>5</span></span> − log<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>72</span><span style='display:block;padding:0 .35em;'>125</span></span> + log 9.",
+      "options": [
+        "1 − 4 log3",
+        "−1 + 2 log 3",
+        "−1 + 5 log2",
+        "1 − 2log 2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Use log laws to combine into a single logarithm:<br><br>2log<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>5</span></span> = log(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>25</span></span>)<br><br>Combine: log[<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>25</span></span> × 9 × <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>125</span><span style='display:block;padding:0 .35em;'>72</span></span>] = log(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>2</span></span>) = log(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>10</span><span style='display:block;padding:0 .35em;'>4</span></span>) = log10 − log4 = 1 − 2log2.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487619.207,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2025</div><br>Simplify −log<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important; margin-right:2px;'>10</sub> 0.00001.",
+      "options": [
+        "−5",
+        "−4",
+        "5",
+        "4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Write 0.00001 as a power of 10:<br>0.00001 = 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−5</sup>.<br><br>So, log<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>10</sub>(10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−5</sup>) = −5.<br><br>Therefore, −(−5) = 5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487677.6592,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 1997</div><br>Evaluate 64.764<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> − 35.236<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> correct to 3 significant figures.",
+      "options": [
+        "2960",
+        "2950",
+        "2860",
+        "2850"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Use difference of two squares: a<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> − b<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = (a − b)(a + b).<br><br>(64.764 − 35.236)(64.764 + 35.236)<br>= 29.528 × 100<br>= 2952.8<br><br>To 3 significant figures, this is 2950.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487677.5593,
+      "question": "<div style='display:inline-block; font-size:12px; font-weight:500; border:1px solid currentColor; padding:2px 6px; border-radius:4px; margin-bottom:8px;'>JAMB 2025</div><br>Express <sup style='font-size:0.75em; vertical-align:super; line-height:1;'>4</sup>√0.16 in standard form.",
+      "options": [
+        "2 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>2</span></span></sup>",
+        "2 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>",
+        "2 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−2</sup>",
+        "2 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>2</span></span></sup>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Convert 0.16 to standard form:<br>0.16 = 16 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−2</sup>.<br><br><sup style='font-size:0.75em; vertical-align:super; line-height:1;'>4</sup>√0.16 = (16 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−2</sup>)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>4</span></span></sup><br><br>= 16<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>4</span></span></sup> × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−2 × <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>4</span></span></sup><br><br>= 2 × 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1px solid currentColor;padding:0 .2em;'>1</span><span style='display:block;padding:0 .2em;'>2</span></span></sup>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487677.1213,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Simplify: <b>2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> × 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></b></div>",
+      "options": [
+        "16",
+        "32",
+        "64",
+        "12"
+      ],
+      "correctAnswer": 1,
+      "explanation": "When multiplying terms with the same base, you add the exponents:<br><br>2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> × 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3 + 2</sup> = 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>5</sup><br><br>Since 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>5</sup> = 2 × 2 × 2 × 2 × 2 = <b>32</b>.<br><br>• Option A (16) is 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>4</sup>.<br>• Option C (64) is 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>6</sup>.<br>• Option D (12) comes from multiplying 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> × 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> incorrectly as 3 × 4.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487677.5664,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Simplify: <b>5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>4</sup> ÷ 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup></b></div>",
+      "options": [
+        "5",
+        "25",
+        "125",
+        "10"
+      ],
+      "correctAnswer": 1,
+      "explanation": "When dividing terms with the same base, you subtract the exponents:<br><br>5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>4</sup> ÷ 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>4 − 2</sup> = 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup><br><br>Since 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = 5 × 5 = <b>25</b>.<br><br>• Option A (5) is 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>1</sup>.<br>• Option C (125) is 5<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487677.4902,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Evaluate: <b>2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup></b></div>",
+      "options": [
+        "&minus;6",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>8</span></span>",
+        "&minus;8",
+        "8"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A negative exponent means taking the reciprocal:<br><br>2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−3</sup> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup></span></span><br><br>Since 2<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>3</sup> = 8, the answer is <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>8</span></span></b>.<br><br>• Option A (&minus;6) is a trap from multiplying 2 × &minus;3.<br>• Option C (&minus;8) confuses negative exponent with negative sign.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487677.3132,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1979</div><br>Find the value of (4<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>1/2</sup>)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>6</sup>",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "6",
+        "64"
+      ],
+      "correctAnswer": 4,
+      "explanation": "4<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>1/2</sup> = 2; (2)<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>6</sup> = 64.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487677.3538,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br>Find the value of t for which <span style='display:inline-flex; align-items:center; vertical-align:middle; line-height:1; margin:0 2px;'><span style='font-size:2.2em; font-weight:300; line-height:0.8;'> ( </span><span style='display:inline-block; text-align:center; font-size:0.85em; line-height:1.1;'><span style='display:block; border-bottom:1.5px solid currentColor; padding:0 4px;'>1</span><span style='display:block; padding:0 4px;'>2</span></span><span style='font-size:2.2em; font-weight:300; line-height:0.8;'> ) </span><span style='font-size:0.65em; font-weight:700; margin-bottom:18px; line-height:1;'>t−1</span></span> = 64.",
+      "options": [
+        "−6",
+        "−5",
+        "−7",
+        "−4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "64 = <span style='display:inline-flex; align-items:center; vertical-align:middle; line-height:1; margin:0 2px;'><span style='font-size:1.8em; font-weight:300; line-height:0.8;'> ( </span><span style='display:inline-block; text-align:center; font-size:0.85em; line-height:1.1;'><span style='display:block; border-bottom:1.2px solid currentColor; padding:0 3px;'>1</span><span style='display:block; padding:0 3px;'>2</span></span><span style='font-size:1.8em; font-weight:300; line-height:0.8;'> ) </span><span style='font-size:0.65em; font-weight:700; margin-bottom:14px; line-height:1;'>&minus;6</span></span>. So t − 1 = −6 → t = −5.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487677.1843,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2022</div><br>Solve for k in the equation <span style='display:inline-flex; align-items:center; vertical-align:middle; line-height:1; margin:0 2px;'><span style='font-size:2.2em; font-weight:300; line-height:0.8;'> ( </span><span style='display:inline-block; text-align:center; font-size:0.85em; line-height:1.1;'><span style='display:block; border-bottom:1.5px solid currentColor; padding:0 4px;'>1</span><span style='display:block; padding:0 4px;'>8</span></span><span style='font-size:2.2em; font-weight:300; line-height:0.8;'> ) </span><span style='font-size:0.65em; font-weight:700; margin-bottom:18px; line-height:1;'>k+2</span></span> = 1.",
+      "options": [
+        "2",
+        "−4",
+        "−2",
+        "4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<span style='display:inline-flex; align-items:center; vertical-align:middle; line-height:1; margin:0 2px;'><span style='font-size:1.8em; font-weight:300; line-height:0.8;'> ( </span><span style='display:inline-block; text-align:center; font-size:0.85em; line-height:1.1;'><span style='display:block; border-bottom:1.2px solid currentColor; padding:0 3px;'>1</span><span style='display:block; padding:0 3px;'>8</span></span><span style='font-size:1.8em; font-weight:300; line-height:0.8;'> ) </span><span style='font-size:0.65em; font-weight:700; margin-bottom:14px; line-height:1;'>k+2</span></span> = <span style='display:inline-flex; align-items:center; vertical-align:middle; line-height:1; margin:0 2px;'><span style='font-size:1.8em; font-weight:300; line-height:0.8;'> ( </span><span style='display:inline-block; text-align:center; font-size:0.85em; line-height:1.1;'><span style='display:block; border-bottom:1.2px solid currentColor; padding:0 3px;'>1</span><span style='display:block; padding:0 3px;'>8</span></span><span style='font-size:1.8em; font-weight:300; line-height:0.8;'> ) </span><span style='font-size:0.65em; font-weight:700; margin-bottom:14px; line-height:1;'>0</span></span> → k + 2 = 0 → k = −2.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487678.6692,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2008</div><br>Simplify 16<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−1/2</sup> × 4<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−1/2</sup> × 27<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>1/3</sup>.",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>8</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>2</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "16<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−1/2</sup> = 1/4; 4<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>−1/2</sup> = 1/2; 27<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>1/3</sup> = 3. Product = (1/4)(1/2)(3) = 3/8.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487678.1733,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Evaluate <b>log<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important; margin-right:2px;'>3</sub>27</b>.</div>",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "9",
+        "27"
+      ],
+      "correctAnswer": 1,
+      "explanation": "3",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797671487678.024,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Convert <b>23<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>10</sub></b> to base 5.</div>",
+      "options": [
+        "43<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>",
+        "34<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>",
+        "23<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>",
+        "42<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Divide 23 by 5 repeatedly:<br><br>23 ÷ 5 = 4 remainder <b>3</b><br>4 ÷ 5 = 0 remainder <b>4</b><br><br>Reading the remainders from bottom to top gives <b>43<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub></b>.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
