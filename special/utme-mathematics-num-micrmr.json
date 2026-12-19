@@ -567,16 +567,16 @@
       "points": 1
     },
     {
-      "id": 1797668443871.8257,
-      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1999</div><br>If <span style='display:inline-block; text-align:center; vertical-align:middle; margin:0 3px;'><span style='display:block; border-bottom:1.5px solid currentColor; padding:0 6px 2px 6px;'>(a<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>2</sup>b<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>&minus;3</sup>c)<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>3/4</sup></span><span style='display:block; padding:2px 6px 0 6px;'>a<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>&minus;1</sup>b<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>4</sup>c<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>5</sup></span></span> = a<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>p</sup>b<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>q</sup>c<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>r</sup>, what is p + 2q?",
+      "id": 1797668723317.5112,
+      "question": "<div style='font-size: 1.1em; font-weight: 600;'>Convert <b>23<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>10</sub></b> to base 5.</div>",
       "options": [
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>2</span></span>",
-        "&minus;<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>4</span></span>",
-        "&minus;<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>25</span><span style='display:block;padding:0 .35em;'>4</span></span>",
-        "&minus;10"
+        "43<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>",
+        "34<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>",
+        "23<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>",
+        "42<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub>"
       ],
-      "correctAnswer": 3,
-      "explanation": "Simplify exponents: a<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>3/2 + 1</sup> b<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>&minus;9/4 &minus; 4</sup> c<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>3/4 &minus; 5</sup> = a<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>5/2</sup> b<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>&minus;25/4</sup> c<sup style='font-size:0.75em !important; vertical-align:super !important; line-height:0 !important;'>&minus;17/4</sup>.<br><br>p = 5/2, q = &minus;25/4<br>p + 2q = 5/2 + 2(&minus;25/4) = 5/2 &minus; 25/2 = &minus;20/2 = &minus;10.",
+      "correctAnswer": 0,
+      "explanation": "Divide 23 by 5 repeatedly:<br><br>23 ÷ 5 = 4 remainder <b>3</b><br>4 ÷ 5 = 0 remainder <b>4</b><br><br>Reading the remainders from bottom to top gives <b>43<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>5</sub></b>.",
       "difficulty": "easy",
       "points": 1
     }
