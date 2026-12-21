@@ -3,7 +3,7 @@
   "title": "UTME PHYSICS - MEASUREMENTS AND UNITS, MOTION, FRICTION, PROJECTILES, WORK, ENERGY AND POWER 2",
   "subject": "Physics",
   "description": "",
-  "totalQuestions": 32,
+  "totalQuestions": 39,
   "defaultTimePerQuestion": 45,
   "settings": {
     "canChangeTime": false,
@@ -462,6 +462,106 @@
       ],
       "correctAnswer": 0,
       "explanation": "The effective force pushing the object forward is the horizontal component of the applied force:<br><br>F<sub>x</sub> = F cos &theta;<br><br>F<sub>x</sub> = 50 &times; cos 60&deg; = 50 &times; 0.5 = <b>25.00 N</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797851014932.685,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 1997</div><br><p>Two blocks of the same dimension, one steel and the other wooden are dropped simultaneously from the same height. If they fall freely neglecting air resistance the?</p>",
+      "options": [
+        "Two blocks hit the ground simultaneously because they have the same acceleration",
+        "Two blocks reach the ground at the same time because their dimensions are the same",
+        "Wooden block being lighter than the steel block reaches the ground first",
+        "Steel block reaches the ground first because it is denser than the wooden block",
+        "Steel block takes half as much time as the wooden block to reach the ground because it is more massive than the wooden block"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>In free fall without air resistance, all objects have the same acceleration due to gravity, g, independent of mass. Therefore both blocks hit the ground simultaneously. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797851014932.21,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2005</div><br><p>A body of mass 25kg, moving at 3ms<sup>-1</sup> on a rough horizontal floor, is at rest after sliding through a distance of 2.50m on the floor. Calculate the coefficient of sliding friction. [g = 10.0ms<sup>-2</sup>]</p>",
+      "options": [
+        "0.09",
+        "0.18",
+        "0.36",
+        "0.54"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Using v<sup>2</sup> = u<sup>2</sup> + 2as: a = (0<sup>2</sup> - 3<sup>2</sup>)/(2 × 2.5) = 1.8 m/s<sup>2</sup> (magnitude). F = ma = 25 × 1.8 = 45 N. Normal reaction R = mg = 25 × 10 = 250 N. Coefficient of friction μ = F/R = 45/250 = <b>0.18</b>. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797851014932.123,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2008</div><br><p>A ball is dropped and it hits the floor at a point A. It rebounds upward to a point B. While moving from A to B its?</p>",
+      "options": [
+        "kinetic energy is increasing",
+        "potential energy is increasing",
+        "potential energy is decreasing",
+        "kinetic energy remains constant"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>From A to B the ball moves upward, so its height increases. Its gravitational potential energy increases while its kinetic energy decreases. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797851014932.1611,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2009</div><br><p>A moving body accelerates when it?</p>",
+      "options": [
+        "changes its direction at constant speed",
+        "maintains a constant linear speed",
+        "covers equal distances in equal times in a straight line",
+        "is acted upon by balanced forces",
+        "none of the above"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Acceleration is any change in velocity. Velocity includes both speed and direction. A body accelerates if it changes direction even at constant speed. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797851014932.0068,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2018</div><br><p>A body of mass <strong>m</strong> moving around a circle of radius <strong>r</strong> with a uniform speed <strong>v</strong> experiences a centripetal force <strong>F.</strong> The work done by the centripetal force on it is</p>",
+      "options": [
+        "Fv",
+        "zero",
+        "Fmr",
+        "<span>Fr/m</span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>The centripetal force is directed toward the centre of the circle, while displacement is along the tangent. The angle between force and displacement is 90&deg;, so work done = Fs cos 90&deg; = 0. Therefore work done by the centripetal force is <b>zero</b>. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797851014932.492,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2024</div><br><p>A body moves with uniform velocity when the resultant force on it is</p>",
+      "options": [
+        "greater than the frictional force acting on it",
+        "less than the frictional force acting on it",
+        "equal to zero",
+        "equal to unity"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>Uniform velocity means zero acceleration. By Newton's first law, this occurs when the resultant (net) force on the body is zero. Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797851014932.1467,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2025</div><br><p>A car travelling at a uniform speed of 120km/hr passes two stations in 4minutes. Calculate the distance between the two stations.</p>",
+      "options": [
+        "15km",
+        "30km",
+        "8km",
+        "22km"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>Time = 4 minutes = 4/60 h = 0.0667 h. Distance = speed × time = 120 × 4/60 = <b>8 km</b>. Correct option: <b>C</b>.</p>",
       "difficulty": "easy",
       "points": 1
     }
