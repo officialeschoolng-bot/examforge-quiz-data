@@ -3,16 +3,270 @@
   "title": "UTME PHYSICS - MEASUREMENTS AND UNITS, MOTION, FRICTION, PROJECTILES, WORK, ENERGY AND POWER 2",
   "subject": "Physics",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 18,
+  "defaultTimePerQuestion": 45,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 45
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1797847889153.4136,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>The friction due to air mass can be reduced by",
+      "options": [
+        "streaming",
+        "lubricating",
+        "propeller",
+        "polishing"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<b>Streaming</b> (streamlining) refers to giving an object an aerodynamic shape to minimize air resistance (drag).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889153.9497,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>A wheelbarrow inclined at 60&deg; to the horizontal is pushed with a force of 150 N. What is the horizontal component of the applied force?",
+      "options": [
+        "130 N",
+        "75 N",
+        "60 N",
+        "50 N"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Horizontal component F<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>x</sub> = F cos &theta;<br><br>F<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>x</sub> = 150 &times; cos 60&deg; = 150 &times; 0.5 = <b>75 N</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889153.073,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>The moon's acceleration due to gravity is <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>6</span></span> of the earth's value. The weight of a bowling ball on the moon would be",
+      "options": [
+        "6 times its weight on the earth",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>6</span></span> of its weight on the earth",
+        "36 times its weight on the earth",
+        "equal to its weight on the earth"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Weight W = mg. Since g<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>moon</sub> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>6</span></span>g<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>earth</sub>, the weight on the moon is <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>6</span></span> of its weight on Earth</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889153.5862,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>If a body in linear motion changes from point P to Q, the motion is",
+      "options": [
+        "Translational",
+        "Rotational",
+        "Simple harmonic",
+        "Circular"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Movement from point P to Q in a straight line is <b>translational motion</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.9866,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>The degree of precision of a vernier caliper is",
+      "options": [
+        "0.005 cm",
+        "0.01 cm",
+        "0.1 cm",
+        "1.0 cm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A standard vernier caliper has a least count (degree of precision) of <b>0.01 cm</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.5593,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>The energy in a moving car is an example of",
+      "options": [
+        "Mechanical energy",
+        "Electrical energy",
+        "Potential energy",
+        "Kinetic energy"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A moving car possesses <b>kinetic energy</b>, the energy due to motion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.5151,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>What is the least possible error encountered when taking measurement with a metre rule?",
+      "options": [
+        "1.1 mm",
+        "0.5 mm",
+        "0.2 mm",
+        "0.1 mm"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The smallest division on a metre rule is 1 mm. The least possible error is half of this division: &plusmn;0.05 cm = <b>0.5 mm</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.1094,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>A body is whirled in a horizontal circle at the rate of 800 revolutions per minute. Determine the angular velocity",
+      "options": [
+        "100&pi; rad s<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;1</sup>",
+        "33.3&pi; rad s<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;1</sup>",
+        "29.5&pi; rad s<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;1</sup>",
+        "26.7&pi; rad s<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;1</sup>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "&omega; = 2&pi;f<br>f = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>800</span><span style='display:block;padding:0 .35em;'>60</span></span> &asymp; 13.33 rev/s<br><br>&omega; = 2&pi; &times; 13.33 &asymp; <b>26.7&pi; rad s<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;1</sup></b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.0764,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>Using the diagram above, the effective force pushing it forward at an angle of 60&deg; is",
+      "options": [
+        "25.00 N",
+        "28.87 N",
+        "38.50 N",
+        "43.30 N"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Effective forward force = horizontal component F<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>x</sub> = F cos &theta;<br><br>F<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>x</sub> = 50 &times; cos 60&deg; = 50 &times; 0.5 = <b>25.00 N</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.6697,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>What will be the weight of a man of mass 60 kg standing in a lift if the lift is descending vertically at 3 ms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup>?",
+      "options": [
+        "780 N",
+        "546 N",
+        "660 N",
+        "420 N"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Apparent weight when descending with acceleration a:<br>W = m(g &minus; a) = 60(10 &minus; 3) = 60 &times; 7 = <b>420 N</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.8506,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>The tangential force acting on an object that opposes it from sliding freely on the adjacent surface is called",
+      "options": [
+        "Normal force",
+        "Friction force",
+        "Weight",
+        "Upthrust"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The tangential force that opposes sliding between surfaces in contact is the <b>friction force</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.0686,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>A body is pulled on a horizontal surface with a rope inclined at 30&deg; to the vertical. If the effective force pulling the body along the horizontal surface is 15 N, calculate the tension on the rope.",
+      "options": [
+        "30 N",
+        "60 N",
+        "22.5 N",
+        "75 N"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The angle to the vertical is 30&deg;, so the horizontal component is F<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>x</sub> = T sin 30&deg;.<br><br>15 = T &times; sin 30&deg; = T &times; 0.5<br>T = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>15</span><span style='display:block;padding:0 .35em;'>0.5</span></span> = <b>30 N</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.9846,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>If the displacement of a car is proportional to the square of time, then the car is moving with",
+      "options": [
+        "Uniform acceleration",
+        "Uniform velocity",
+        "Increasing acceleration",
+        "Decreasing acceleration"
+      ],
+      "correctAnswer": 0,
+      "explanation": "s &prop; t<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> &rArr; s = kt<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>.<br><br>Comparing with s = ut + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>at<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>, acceleration a = 2k (constant). Thus, it moves with <b>uniform acceleration</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.7693,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>Two points on a velocity-time graph have coordinates (2 s, 5 m/s) and (4 s, 15 m/s). Calculate the mean acceleration",
+      "options": [
+        "5.0 ms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup>",
+        "0.83 ms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup>",
+        "1.5 ms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup>",
+        "2.0 ms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Mean acceleration = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&Delta;v</span><span style='display:block;padding:0 .35em;'>&Delta;t</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>15 &minus; 5</span><span style='display:block;padding:0 .35em;'>4 &minus; 2</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>10</span><span style='display:block;padding:0 .35em;'>2</span></span> = <b>5.0 ms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup></b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.5898,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>An air force jet flying with a speed of 335 m/s went past an anti-aircraft gun. How far is the aircraft 5 s later when the gun was fired?",
+      "options": [
+        "838 m",
+        "1675 m",
+        "670 m",
+        "3350 m"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Distance = speed &times; time<br><br>d = 335 &times; 5 = <b>1675 m</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.9072,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>The dimension of power is",
+      "options": [
+        "ML<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>T<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;3</sup>",
+        "ML<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>1</sup>T<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>",
+        "ML<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>T<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup>",
+        "MLT<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Power = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>Work done</span><span style='display:block;padding:0 .35em;'>Time</span></span><br><br>Work = Force &times; distance = MLT<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup> &times; L = ML<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>T<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup><br>Time = T<br><br>Power = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>ML<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>T<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup></span><span style='display:block;padding:0 .35em;'>T</span></span> = <b>ML<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>T<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;3</sup></b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.2263,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br>The dimensional symbol of tension in a string is expressed as",
+      "options": [
+        "L T<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup>",
+        "M<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> L<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;1</sup> T<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup>",
+        "M L T<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>",
+        "M L T<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Tension is a force. The dimensional formula for force is <b>[M L T<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup>]</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797847889154.8135,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br>A body is moving initially at 4 m/s. If its impulse after accelerating at 5 ms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup> for 2 s is 60 kgms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;1</sup>. What is its mass?",
+      "options": [
+        "3 kg",
+        "4 kg",
+        "6 kg",
+        "5 kg"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Final velocity: v = u + at = 4 + 5(2) = 14 m/s.<br><br>Impulse = change in momentum:<br>&Delta;p = m(v &minus; u) = 60<br>m(14 &minus; 4) = 60<br>10m = 60<br>m = <b>6 kg</b>.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
