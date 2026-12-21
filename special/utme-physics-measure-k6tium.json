@@ -3,7 +3,7 @@
   "title": "UTME PHYSICS - MEASUREMENTS AND UNITS, MOTION, FRICTION, PROJECTILES, WORK, ENERGY AND POWER 2",
   "subject": "Physics",
   "description": "",
-  "totalQuestions": 39,
+  "totalQuestions": 40,
   "defaultTimePerQuestion": 45,
   "settings": {
     "canChangeTime": false,
@@ -562,6 +562,20 @@
       ],
       "correctAnswer": 2,
       "explanation": "<p>Time = 4 minutes = 4/60 h = 0.0667 h. Distance = speed × time = 120 × 4/60 = <b>8 km</b>. Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797851311831.4165,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2021</div><br><div style='max-width:320px;color:currentColor;margin:10px auto;'><svg viewBox='0 0 320 220' width='100%' style='display:block;overflow:visible;'><line x1='50' y1='180' x2='280' y2='180' stroke='currentColor' stroke-width='2'/><line x1='50' y1='180' x2='50' y2='30' stroke='currentColor' stroke-width='2'/><line x1='100' y1='140' x2='100' y2='180' stroke='currentColor' stroke-width='1.2' stroke-dasharray='4,4'/><line x1='200' y1='80' x2='200' y2='180' stroke='currentColor' stroke-width='1.2' stroke-dasharray='4,4'/><line x1='200' y1='80' x2='50' y2='80' stroke='currentColor' stroke-width='1.2' stroke-dasharray='4,4'/><polyline points='50,140 100,140 200,80' fill='none' stroke='currentColor' stroke-width='2.5' stroke-linejoin='round'/><text x='50' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='14' fill='currentColor'>v</text><text x='292' y='185' text-anchor='middle' font-family='Georgia,serif' font-size='14' fill='currentColor'>t</text><text x='36' y='196' font-family='Georgia,serif' font-size='13' fill='currentColor'>O</text><text x='38' y='145' text-anchor='end' font-family='Georgia,serif' font-size='13' fill='currentColor'>4</text><text x='38' y='85' text-anchor='end' font-family='Georgia,serif' font-size='13' fill='currentColor'>10</text><text x='100' y='200' text-anchor='middle' font-family='Georgia,serif' font-size='13' fill='currentColor'>4</text><text x='200' y='200' text-anchor='middle' font-family='Georgia,serif' font-size='13' fill='currentColor'>12</text></svg></div><p>The diagram above illustrates the velocity-time graph of a body. Calculate the distance covered by the body during the motion.</p>",
+      "options": [
+        "15m",
+        "84m",
+        "72m",
+        "48m"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>Distance covered = area under the velocity-time graph.</p><p>D = area of rectangle + area of trapezium<br>D = (4 &times; 4) + 1/2(4 + 10) &times; 8<br>D = 16 + 56<br>D = <b>72 m</b>. Correct option: <b>C</b>.</p>",
       "difficulty": "easy",
       "points": 1
     }
