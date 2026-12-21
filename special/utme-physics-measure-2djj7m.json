@@ -3,7 +3,7 @@
   "title": "UTME PHYSICS - MEASUREMENTS AND UNITS, MOTION, FRICTION, PROJECTILES, WORK, ENERGY AND POWER",
   "subject": "Physics",
   "description": "",
-  "totalQuestions": 38,
+  "totalQuestions": 40,
   "defaultTimePerQuestion": 45,
   "settings": {
     "canChangeTime": false,
@@ -548,6 +548,34 @@
       ],
       "correctAnswer": 1,
       "explanation": "Acceleration is defined as the rate of change of velocity. A bus is accelerating when it is <b>changing its velocity</b> (speed, direction, or both).",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797849911033.8918,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br><div style='max-width:460px;color:currentColor;margin:8px auto;'><svg viewBox='0 0 460 180' width='100%' style='display:block;overflow:visible;'><line x1='40' y1='150' x2='420' y2='150' stroke='currentColor' stroke-width='2.5' stroke-linecap='round'/><rect x='140' y='90' width='100' height='60' fill='rgba(128,128,128,0.2)' stroke='currentColor' stroke-width='2.2'/><text x='190' y='125' text-anchor='middle' font-family='Georgia,serif' font-size='14' font-weight='bold' fill='currentColor'>P</text><text x='190' y='80' text-anchor='middle' font-family='Georgia,serif' font-size='13' fill='currentColor'>27.3 kg</text><rect x='240' y='90' width='70' height='60' fill='rgba(128,128,128,0.2)' stroke='currentColor' stroke-width='2.2'/><text x='275' y='125' text-anchor='middle' font-family='Georgia,serif' font-size='14' font-weight='bold' fill='currentColor'>Q</text><text x='275' y='80' text-anchor='middle' font-family='Georgia,serif' font-size='13' fill='currentColor'>6.2 kg</text><line x1='80' y1='120' x2='140' y2='120' stroke='currentColor' stroke-width='2.8'/><polygon points='140,120 130,114 130,126' fill='currentColor'/><text x='110' y='110' text-anchor='middle' font-family='Georgia,serif' font-size='13' font-weight='bold' fill='currentColor'>F = 100 N</text></svg></div>Two boxes P and Q of masses 27.3 kg and 6.2 kg respectively are on a smooth horizontal surface. If a force of 100 N is applied to P as shown, what is the force exerted by P on Q?",
+      "options": [
+        "18.5 N",
+        "100 N",
+        "81.5 N",
+        "6.2 N"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Total mass = 27.3 + 6.2 = 33.5 kg.<br>Acceleration a = F / m<sub>total</sub> = 100 / 33.5 &asymp; 2.985 ms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup>.<br><br>The force on Q is the only horizontal force accelerating Q:<br>F<sub>PQ</sub> = m<sub>Q</sub>a = 6.2 &times; 2.985 &asymp; <b>18.5 N</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797849911033.1702,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2021</div><br><div style='max-width:440px;color:currentColor;margin:8px auto;'><svg viewBox='0 0 440 260' width='100%' style='display:block;overflow:visible;'><line x1='50' y1='220' x2='410' y2='220' stroke='currentColor' stroke-width='2.2'/><line x1='50' y1='220' x2='50' y2='30' stroke='currentColor' stroke-width='2.2'/><polyline points='50,220 137.5,40 312.5,40 400,220' fill='none' stroke='currentColor' stroke-width='2.8' stroke-linejoin='round'/><line x1='137.5' y1='40' x2='137.5' y2='220' stroke='currentColor' stroke-width='1.2' stroke-dasharray='4,4'/><line x1='312.5' y1='40' x2='312.5' y2='220' stroke='currentColor' stroke-width='1.2' stroke-dasharray='4,4'/><text x='50' y='238' text-anchor='middle' font-family='Georgia,serif' font-size='12' fill='currentColor'>0</text><text x='137.5' y='238' text-anchor='middle' font-family='Georgia,serif' font-size='12' fill='currentColor'>5</text><text x='312.5' y='238' text-anchor='middle' font-family='Georgia,serif' font-size='12' fill='currentColor'>15</text><text x='400' y='238' text-anchor='middle' font-family='Georgia,serif' font-size='12' fill='currentColor'>20</text><text x='40' y='44' text-anchor='end' font-family='Georgia,serif' font-size='12' fill='currentColor'>20</text><text x='430' y='225' font-family='Georgia,serif' font-size='13' fill='currentColor'>t (s)</text><text x='60' y='25' font-family='Georgia,serif' font-size='13' fill='currentColor'>v (m/s)</text></svg></div>The diagram above illustrates the velocity-time graph of a body. Calculate the distance covered by the body during the motion.",
+      "options": [
+        "300 m",
+        "200 m",
+        "250 m",
+        "400 m"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Distance = area under the velocity-time graph.<br><br>• Triangle from t = 0 to 5 s: <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span> &times; 5 &times; 20 = 50 m<br>• Rectangle from t = 5 to 15 s: 10 &times; 20 = 200 m<br>• Triangle from t = 15 to 20 s: <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span> &times; 5 &times; 20 = 50 m<br><br>Total distance = 50 + 200 + 50 = <b>300 m</b>.",
       "difficulty": "easy",
       "points": 1
     }
