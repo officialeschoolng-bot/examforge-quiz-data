@@ -3,7 +3,7 @@
   "title": "UTME PHYSICS - MEASUREMENTS AND UNITS, MOTION, FRICTION, PROJECTILES, WORK, ENERGY AND POWER 2",
   "subject": "Physics",
   "description": "",
-  "totalQuestions": 18,
+  "totalQuestions": 27,
   "defaultTimePerQuestion": 45,
   "settings": {
     "canChangeTime": false,
@@ -129,20 +129,6 @@
       "points": 1
     },
     {
-      "id": 1797847889154.0764,
-      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>Using the diagram above, the effective force pushing it forward at an angle of 60&deg; is",
-      "options": [
-        "25.00 N",
-        "28.87 N",
-        "38.50 N",
-        "43.30 N"
-      ],
-      "correctAnswer": 0,
-      "explanation": "Effective forward force = horizontal component F<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>x</sub> = F cos &theta;<br><br>F<sub style='font-size:0.65em !important; vertical-align:sub !important; line-height:1 !important;'>x</sub> = 50 &times; cos 60&deg; = 50 &times; 0.5 = <b>25.00 N</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1797847889154.6697,
       "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>What will be the weight of a man of mass 60 kg standing in a lift if the lift is descending vertically at 3 ms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup>?",
       "options": [
@@ -255,16 +241,157 @@
       "points": 1
     },
     {
-      "id": 1797847889154.8135,
-      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br>A body is moving initially at 4 m/s. If its impulse after accelerating at 5 ms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup> for 2 s is 60 kgms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;1</sup>. What is its mass?",
+      "id": 1797848154211.1033,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1978</div><br>The frictional force between two bodies?",
       "options": [
-        "3 kg",
-        "4 kg",
-        "6 kg",
-        "5 kg"
+        "exists only when there is relative motion or tendency for motion",
+        "acts so as to oppose the motion",
+        "depends on the normal reaction between the two surfaces",
+        "is relatively independent of the area in contact",
+        "has all of these characteristics"
+      ],
+      "correctAnswer": 4,
+      "explanation": "Frictional force is the opposing force that arises between two surfaces in contact. It acts when there is relative motion or a tendency for motion, opposes motion, depends on the normal reaction, and is relatively independent of the apparent area of contact. Therefore, <b>all of these characteristics</b> apply.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797848154211.3594,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br>The terminal velocity of a ball-bearing falling through a viscous fluid is reached when the?",
+      "options": [
+        "upthrust is equal to the weight of the ball",
+        "ball accelerates uniformly",
+        "upthrust is equal to the velocity of the ball",
+        "velocity is uniform"
+      ],
+      "correctAnswer": 3,
+      "explanation": "At terminal velocity, the net force on the ball-bearing is zero, so its acceleration is zero and its <b>velocity is uniform</b>.<br><br>Weight is balanced by the upthrust plus the viscous drag; therefore, upthrust alone is not equal to weight.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797848154211.896,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2021</div><br>When the brakes in a car are applied, the frictional force on the tyres is?",
+      "options": [
+        "a disadvantage because it is in the direction of the motion of the car",
+        "a disadvantage because it is in the opposite direction of the motion of the car",
+        "an advantage because it is in the direction of the motion of the car",
+        "an advantage because it is in the opposite direction of the motion of the car"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Frictional force between the brake pads/tyres and the road <b>opposes motion</b>. It is an <b>advantage</b> because it slows down or stops the car.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797848154211.0183,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2022</div><br>Tyres are treaded to?",
+      "options": [
+        "increase weight of tyres",
+        "increase friction",
+        "increase its longevity",
+        "look good"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Tyre treads increase traction between the tyres and the road. They channel water away and improve grip, so they are designed to <b>increase friction</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797848154211.4023,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2022</div><br>If an object just begins to slide on a surface inclined at 30&deg; to the horizontal, the coefficient of friction is?",
+      "options": [
+        "&radic;3",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&radic;3</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>&radic;2</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>&radic;3</span></span>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "At the point of just beginning to slide on an incline at angle &theta;:<br><br>Limiting friction = mg sin &theta;<br>Normal reaction = mg cos &theta;<br><br>&mu; = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>mg sin &theta;</span><span style='display:block;padding:0 .35em;'>mg cos &theta;</span></span> = tan &theta;<br><br>For &theta; = 30&deg;:<br>&mu; = tan 30&deg; = <b><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>&radic;3</span></span></b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797848154211.1956,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br>A 400 N box is being pushed across a level floor at a constant speed by a force P of 100 N at an angle of 30.0&deg; to the horizontal. What is the coefficient of kinetic friction between the box and the floor?",
+      "options": [
+        "0.19",
+        "0.24",
+        "0.40",
+        "0.22"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Resolve the pushing force P:<br>Horizontal component = P cos 30&deg; = 100 &times; <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&radic;3</span><span style='display:block;padding:0 .35em;'>2</span></span> = 50&radic;3 N<br>Vertical component = P sin 30&deg; = 100 &times; 0.5 = 50 N<br><br>Since the box moves at constant speed, horizontal friction balances the horizontal push:<br>f = P cos 30&deg; = 50&radic;3 N<br><br>Normal reaction:<br>R = W + P sin 30&deg; = 400 + 50 = 450 N<br><br>Coefficient of kinetic friction:<br>&mu;<sub>k</sub> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>f</span><span style='display:block;padding:0 .35em;'>R</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>50&radic;3</span><span style='display:block;padding:0 .35em;'>450</span></span> &asymp; <b>0.19</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797848154211.8289,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>The friction due to air mass can be reduced by",
+      "options": [
+        "streaming",
+        "lubricating",
+        "propeller",
+        "polishing"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<b>Streaming</b> (streamlining) refers to giving an object a streamlined or aerodynamic shape to minimize air resistance (drag) as it moves through air.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797848154211.9287,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>The tangential force acting on an object that opposes it from sliding freely on the adjacent surface is called",
+      "options": [
+        "Normal force",
+        "Friction force",
+        "Weight",
+        "Upthrust"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The tangential force acting on an object that opposes it from sliding freely on the adjacent surface is called <b>friction force</b>. It acts parallel to the surface in contact.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797848154211.8857,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br>A force 18 N pulls a 40 kg mass on a horizontal floor at 0.3 ms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup>. Find the coefficient of friction.",
+      "options": [
+        "0.003",
+        "0.015",
+        "0.300",
+        "0.600"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Net force producing acceleration:<br>F<sub>net</sub> = ma = 40 &times; 0.3 = 12 N<br><br>Friction = applied force &minus; net force:<br>f = 18 &minus; 12 = 6 N<br><br>Normal reaction on a horizontal floor:<br>R = mg = 40 &times; 10 = 400 N<br><br>Coefficient of friction:<br>&mu; = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>f</span><span style='display:block;padding:0 .35em;'>R</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>6</span><span style='display:block;padding:0 .35em;'>400</span></span> = <b>0.015</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797848154211.904,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br>The tangential force acting on an object that opposes it from sliding freely on the adjacent surface is called",
+      "options": [
+        "Weight",
+        "Upthrust",
+        "Frictional force",
+        "Normal force"
       ],
       "correctAnswer": 2,
-      "explanation": "Final velocity: v = u + at = 4 + 5(2) = 14 m/s.<br><br>Impulse = change in momentum:<br>&Delta;p = m(v &minus; u) = 60<br>m(14 &minus; 4) = 60<br>10m = 60<br>m = <b>6 kg</b>.",
+      "explanation": "The tangential force acting on an object that opposes it from sliding freely on the adjacent surface is called <b>frictional force</b>. It acts parallel to the surface in contact.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797848154211.6821,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br>A block with an initial speed of 10 m/s slides on a horizontal surface and comes to rest after traveling a distance of 25 m. What is the coefficient of kinetic friction between the block and the surface? (Take g = 9.8 m/s<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup>)",
+      "options": [
+        "0.1",
+        "0.3",
+        "0.2",
+        "0.5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Using v<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> = u<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 2as:<br>0 = 10<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>2</sup> + 2a(25)<br>0 = 100 + 50a<br>a = &minus;2 ms<sup style='font-size:0.65em !important; vertical-align:super !important; line-height:1 !important;'>&minus;2</sup><br><br>The deceleration is caused by kinetic friction:<br>&mu;<sub>k</sub> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>|a|</span><span style='display:block;padding:0 .35em;'>g</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>9.8</span></span> &asymp; <b>0.2</b>.",
       "difficulty": "easy",
       "points": 1
     }
