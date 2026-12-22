@@ -3,16 +3,654 @@
   "title": "UTME CHEMISTRY - CHEMISTRY AND INDUSTRY, INTRODUCTION TO CHEMISTRY, NATURE OF MATTER",
   "subject": "Chemistry",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 45,
+  "defaultTimePerQuestion": 30,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 30
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1797925424181.7358,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1978</div><br><p>The normal boiling point of a liquid is defined as?</p>",
+      "options": [
+        "the temperature at which its vapour pressure equals the atmospheric pressure",
+        "the temperature at which bubbles begin to form",
+        "the temperature at which the vapour pressure equals 1 temperature",
+        "the temperature at which the rate of condensation of vapour equals the rate of vaporisation of the liquid",
+        "the temperature at which the space above the liquid is saturated"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>The boiling point of a substance is the temperature at which the vapour pressure of a liquid equals the pressure surrounding the liquid (atmospheric pressure for normal boiling point) and the liquid changes into a vapour. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.7466,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1980</div><br><p>The boiling point of water is higher than that of methanol because?</p>",
+      "options": [
+        "water is oxide while methanol is an alcohol",
+        "inter molecular forces in water are stronger than those in methanol",
+        "water is an inorganic compound while methanol is organic",
+        "water is an ionic compound while methanol is a covalent compound",
+        "water is more reactive than methanol"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Water molecules form more extensive hydrogen bonding (two O&ndash;H bonds per molecule) than methanol, leading to stronger intermolecular forces that require more energy to overcome during boiling. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.903,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1981</div><br><p>The following compounds are given with their corresponding boiling points.<br>Compound &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Boiling Point <br>i.......................................14&deg;C <br>ii......................................24&deg;C <br>iii......................................0&deg;C <br>iv....................................120&deg;C <br>V......................................-2&deg;C <br>From the above information, indicate which of the following is correct?</p>",
+      "options": [
+        "All the compounds are gaseous at 20 &deg;C",
+        "One of the compounds is gaseous at 20 &deg;C",
+        "Two of the compounds are gaseous at 20 &deg;C",
+        "Three of the compounds are gaseous at 20 &deg;C",
+        "None of the compounds is gaseous at 20 &deg;C"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>A substance is gaseous at 20&deg;C if its boiling point is below 20&deg;C. Compounds i (14&deg;C), iii (0&deg;C), and V (-2&deg;C) are below 20&deg;C. Thus, three of the compounds are gaseous at 20&deg;C. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.5425,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1982</div><br><p>When a pressure cooker is half filled with water, and heated to boiling point, then the pressure inside the cooker will?</p>",
+      "options": [
+        "decrease, since only a fraction of the water molecules has changed to vapour",
+        "remain constant, because the total number of water molecules has not changed",
+        "increase, because the water molecules can now reach every part of the sealed tube",
+        "decrease, since water boils under reduced pressure",
+        "increase, because the water vapour molecules now strike the walls of the tube more frequently because of their increased velocity"
+      ],
+      "correctAnswer": 4,
+      "explanation": "<p>In a sealed pressure cooker, water vapour is trapped above the boiling water. As heating continues, more vapour forms and its temperature rises, increasing the frequency and force of collisions of vapour molecules with the walls, thereby increasing the pressure inside. Correct option: <b>E</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.0981,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1982</div><br><p>Which of the following processes does NOT lead to a chemical change?</p>",
+      "options": [
+        "Stirring iron in sulphur (IV) acid",
+        "Stirring sodium carbonate in water",
+        "Stirring glucose in concentrated sulphur (IV) acid",
+        "Mixing sulphur (IV) acid with potassium carbonate",
+        "Titrating an acid against base"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Stirring Na<sub>2</sub>CO<sub>3</sub> in water merely dissolves the salt (hydration/dissolution), which is a physical change. The other processes involve chemical reactions forming new substances. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.5564,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1985</div><br><p>The boiling point of water, ethanol, toluene and butan-2-ol are 373.0K, 351.3K, 383.6K and 372.5K respectively. Which liquid has the highest vapour pressure at 323.0K?</p>",
+      "options": [
+        "water",
+        "toluene",
+        "ethanol",
+        "butan-2-ol",
+        "none"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>At a given temperature, the liquid with the lowest boiling point is the most volatile and has the highest vapour pressure. Ethanol has the lowest boiling point (351.3 K), so it has the highest vapour pressure at 323.0 K. Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.3274,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1988</div><br><p>Which of the following compounds has the highest boiling point?</p>",
+      "options": [
+        "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>HO",
+        "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CHO",
+        "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>",
+        "CH<sub>3</sub>CH<sub>2</sub>OCH<sub>2</sub>CH<sub>3</sub>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Butan-1-ol (CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH) forms strong intermolecular hydrogen bonds through its &ndash;OH group, giving it a much higher boiling point than the aldehyde, alkane, or ether of comparable molecular mass. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.382,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1989</div><br><p>The bond which joins two ethanoic acid molecules in the liquid state is</p>",
+      "options": [
+        "a covalent bond",
+        "an ionic bond",
+        "a dative covalent bond",
+        "a hydrogen bond"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>In the liquid state, two ethanoic acid molecules associate via <b>hydrogen bonds</b> between the &ndash;COOH groups, forming a cyclic dimer. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.1934,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1989</div><br><div style='max-width:340px;color:currentColor;margin:10px auto;'><svg viewBox='0 0 340 220' width='100%' style='display:block;overflow:visible;'><line x1='50' y1='180' x2='300' y2='180' stroke='currentColor' stroke-width='2'/><line x1='50' y1='180' x2='50' y2='30' stroke='currentColor' stroke-width='2'/><line x1='50' y1='90' x2='280' y2='90' stroke='currentColor' stroke-width='1.2' stroke-dasharray='4,4'/><path d='M 60 170 Q 140 165 240 90' fill='none' stroke='currentColor' stroke-width='2.4'/><path d='M 60 160 Q 155 140 265 90' fill='none' stroke='currentColor' stroke-width='2.4'/><path d='M 60 150 Q 170 110 280 90' fill='none' stroke='currentColor' stroke-width='2.4'/><text x='35' y='45' font-family='Georgia,serif' font-size='14' fill='currentColor'>P</text><text x='308' y='185' font-family='Georgia,serif' font-size='14' fill='currentColor'>T</text><text x='248' y='82' font-family='Georgia,serif' font-size='13' font-weight='bold' fill='currentColor'>I</text><text x='272' y='82' font-family='Georgia,serif' font-size='13' font-weight='bold' fill='currentColor'>II</text><text x='292' y='82' font-family='Georgia,serif' font-size='13' font-weight='bold' fill='currentColor'>III</text></svg></div><p>It can be deduced from the vapour pressure curves above that</p>",
+      "options": [
+        "liquid I has the highest boiling point",
+        "liquid II has the highest boiling point",
+        "liquid III has the highest boiling point",
+        "liquid III has the lowest boiling point"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>A liquid boils when its vapour pressure equals the external (atmospheric) pressure. Along a horizontal line corresponding to the same vapour pressure, curve III reaches that pressure at the highest temperature. Therefore liquid III has the highest boiling point. Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.4456,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1990</div><br><p>Which of the following is a physical change?</p>",
+      "options": [
+        "The bubbling of chlorine into water",
+        "The bubbling of chlorine into a jar containing hydrogen",
+        "The dissolution of sodium chloride in water",
+        "The passing of steam over heated iron"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>Dissolving sodium chloride in water is a physical change because the ions simply disperse in water and the salt can be recovered unchanged by evaporation. The other options involve chemical reactions. Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.4158,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1991</div><br><p>A property of a colloidal dispersion which a solution does not have is?</p>",
+      "options": [
+        "the Tyndall effect",
+        "homogeneity",
+        "osmotic pressure",
+        "surface polarity"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Colloidal particles are large enough to scatter light, producing the <b>Tyndall effect</b>. True solutions have particles too small to scatter light and do not exhibit the Tyndall effect. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.6091,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1992</div><br><p>There is a large temperature interval between the melting point and the boiling point of a metal because?</p>",
+      "options": [
+        "metals have very high melting points",
+        "metals conduct heat very rapidly",
+        "melting does not break the metallic bond but boiling does",
+        "the crystal lattice of metals is easily broken"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>Melting only loosens the regular arrangement of metal atoms while metallic bonding remains largely intact; boiling requires completely overcoming/breaking the strong metallic bonds to separate atoms into the vapour phase, hence a large temperature interval. Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.6401,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1992</div><br><p>An emulsion paint consists of?</p>",
+      "options": [
+        "gas or liquid particles dispersed in liquid",
+        "liquid particles dispersed in liquid",
+        "solid particles dispersed in liquid",
+        "solid particles dispersed in solid"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>An emulsion is a colloid in which a liquid is dispersed in another immiscible liquid. Emulsion paint consists of liquid droplets dispersed in a liquid medium. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.9092,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1993</div><br><p>Water has a rather high boiling point despite its low molecular mass because of the presence of?</p>",
+      "options": [
+        "hydrogen bonding",
+        "covalent bonding",
+        "ionic bonding",
+        "metallic bonding"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Water molecules form strong intermolecular <b>hydrogen bonds</b>, which require considerable energy to overcome, giving water a high boiling point (100&deg;C) despite its low molar mass. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.9797,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1993</div><br><p>10g of a solid is in equilibrium with its own vapour.<br>When 1 g of a small amount of solid is added, the vapour pressure?</p>",
+      "options": [
+        "remains the same",
+        "drops",
+        "increases by 1%",
+        "increases by 99%"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>For a solid in equilibrium with its vapour at a given temperature, the vapour pressure is constant (saturated vapour pressure) and depends only on temperature, not on the amount of solid present. Adding more solid does not change the vapour pressure. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.29,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1993</div><br><p>The dissolution of common salt in water is a physical change because</p>",
+      "options": [
+        "the salt can be obtained by crystallization",
+        "the salt can be recovered by the evaporation of water",
+        "heat is not generated during mixing",
+        "the solution will not boil at 100<sup>o</sup>C"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Dissolving common salt in water is a physical change because no new substance is formed and the salt can be recovered unchanged by evaporating the water. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.9048,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1995</div><br><p>Which of the following is an example of a chemical change?</p>",
+      "options": [
+        "Dissolution of salt in water",
+        "Rusting of iron",
+        "Melting of ice",
+        "Separating a mixture by distillation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Rusting of iron is a chemical change because iron reacts with oxygen and moisture to form a new substance (hydrated iron(III) oxide). The others are physical changes. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.293,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1995</div><br><p>The difference between colloids and suspensions is brought out clearly by the fact that while colloids?</p>",
+      "options": [
+        "do not scatter light, suspensions do",
+        "can be separated by filtration, suspension cannot be so separated",
+        "can be separated by a membrane, suspensions cannot",
+        "do not settle out on standing, suspensions do"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Colloidal particles do not settle out on standing because they are small enough to remain dispersed (Brownian motion/repulsion), whereas suspension particles are large and settle under gravity. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.0132,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1995</div><br><p>Sulphur exists in six forms in the solid state. This property is known as?</p>",
+      "options": [
+        "isomerism",
+        "allotropy",
+        "isotopy",
+        "isomorphism"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>The existence of an element in two or more different physical/structural forms in the same physical state is called <b>allotropy</b>. Sulphur's different crystalline and amorphous forms are allotropes. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.4414,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1995</div><br><p>The relatively high boiling points of alkanols are due to?</p>",
+      "options": [
+        "ionic bonding",
+        "aromatic character",
+        "covalent bonding",
+        "hydrogen bonding"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Alkanols contain the &ndash;OH group, which enables them to form intermolecular <b>hydrogen bonds</b>. These strong intermolecular attractions raise their boiling points compared to alkanes of similar mass. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.784,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1998</div><br><p>Soap lather is an example of a colloid in which a?</p>",
+      "options": [
+        "liquid is dispersed in gas",
+        "solid is dispersed in liquid",
+        "gas is dispersed in liquid",
+        "liquid is dispersed in liquid"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>Soap lather (foam) consists of a gas (air) dispersed in a liquid (soap solution). Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.4346,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2000</div><br><p>The fundamental difference between the three states of matter is the</p>",
+      "options": [
+        "shape of their particles",
+        "number of particles in each state",
+        "shape of the container they occupy",
+        "degree of movement of their particles"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>The fundamental difference between solids, liquids, and gases lies in the energy and <b>degree of movement</b> of their particles (and the strength of intermolecular forces between them). Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.1443,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2002</div><br><p>A little quantity of trichloromethane (b.pt 60<sup>o</sup>C) was added to a large quantity of ethanol (b.pt 78<sup>o</sup>C). The most probable boiling point of the resultant mixture is from</p>",
+      "options": [
+        "69 <sup>o</sup>C - 70 <sup>o</sup>C",
+        "70 <sup>o</sup>C – 74 <sup>o</sup>C",
+        "82 <sup>o</sup>C – 84 <sup>o</sup>C",
+        "60 <sup>o</sup>C – 78 <sup>o</sup>C"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>Trichloromethane is present in small quantity as an impurity in the large quantity of ethanol. Impurities generally elevate the boiling point of a liquid (and form an azeotrope/raise bp above that of pure ethanol), so the mixture boils above 78&deg;C. The only range above 78&deg;C is 82&ndash;84&deg;C. Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.455,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2003</div><br><p>Which of the following is a physical change?</p>",
+      "options": [
+        "Burning kerosene",
+        "Freezing ice cream",
+        "Exposing white phosphorus",
+        "Dissolving calcium in water"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Freezing ice cream is a reversible change of state (liquid to solid) with no new substance formed, hence a physical change. Burning, exposing white phosphorus to air, and dissolving calcium in water are chemical changes. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.3972,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2006</div><br><p>An emulsion may be produced by shaking a detergent solution with</p>",
+      "options": [
+        "palm wine",
+        "ethanoic acid",
+        "palm oil",
+        "water"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>An emulsion is a mixture of two immiscible liquids. Palm oil is non-polar and immiscible with water, while the detergent acts as an emulsifying agent to stabilize the oil-in-water emulsion when shaken. Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.013,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2006</div><br><p>A difference between chemical and physical change is that in a chemical change</p>",
+      "options": [
+        "oxygen is consumed",
+        "heat is supplied",
+        "a reversible process occurs",
+        "a new substance is formed"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>The defining characteristic of a chemical change is the formation of one or more <b>new substances</b> with different chemical properties/composition, whereas physical changes only alter state or appearance. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.8994,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2007</div><br><p>Which of the following alkanes has the highest boiling point?</p>",
+      "options": [
+        "Pentane",
+        "Ethane",
+        "Propane",
+        "Methane"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>In alkanes, boiling point increases with chain length/molecular mass due to stronger London dispersion forces. Pentane (C<sub>5</sub>H<sub>12</sub>) is the largest and has the highest boiling point. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.1843,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2010</div><br><p>The correct order of increasing boiling points of the following compounds C<sub>3</sub>H<sub>7</sub>OH, C<sub>7</sub>H<sub>16</sub> and C<sub>4</sub>H<sub>10</sub> is?</p>",
+      "options": [
+        "C<sub>3</sub>H<sub>7</sub>OH &rarr; C<sub>4</sub>H<sub>10</sub> &rarr; C<sub>7</sub>H<sub>10</sub>",
+        "C<sub>4</sub>H<sub>10</sub> &rarr; C<sub>7</sub>H<sub>16</sub> &rarr; C<sub>3</sub>H<sub>7</sub>OH",
+        "C<sub>7</sub>H<sub>16</sub> &rarr; C<sub>3</sub>H<sub>7</sub>OH &rarr; C<sub>4</sub>H<sub>10</sub>",
+        "C<sub>4</sub>H<sub>10</sub> &rarr; C<sub>3</sub>H<sub>7</sub>OH &rarr; C<sub>7</sub>H<sub>16</sub>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Butane (C<sub>4</sub>H<sub>10</sub>, b.p. &asymp; -1&deg;C) < Propanol (C<sub>3</sub>H<sub>7</sub>OH, b.p. &asymp; 97&deg;C, hydrogen bonding) < Heptane (C<sub>7</sub>H<sub>16</sub>, b.p. &asymp; 98.4&deg;C, larger molar mass). Increasing order: C<sub>4</sub>H<sub>10</sub> &rarr; C<sub>3</sub>H<sub>7</sub>OH &rarr; C<sub>7</sub>H<sub>16</sub>. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.186,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2013</div><br><p>The presence of an impurity in a substance will cause the melting point to</p>",
+      "options": [
+        "be zero",
+        "reduce",
+        "increase",
+        "be stable"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Impurities disrupt the orderly crystal lattice of a solid, weakening the forces holding the particles together, so less energy is needed to melt it. This lowers (depresses) the melting point. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.008,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2016</div><br><p>An example of a solid emulsion is</p>",
+      "options": [
+        "Butter",
+        "Hair cream",
+        "Milk",
+        "Cod-liver oil"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>A solid emulsion is a colloid in which a liquid is dispersed in a solid medium. Butter consists of tiny droplets of liquid water/fat dispersed in a solid fat matrix. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.791,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2019</div><br><p>Sulphur exists in six forms in the solid state. This property is known as</p>",
+      "options": [
+        "Isomerism",
+        "Allotropy",
+        "Isotopy",
+        "Isomorphism"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>The existence of an element in different structural forms in the same physical state is called <b>allotropy</b>. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.7363,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2021</div><br><p>Which of the following are chemical changes?</p><p>I. cooking of food<br>II. digestion of food<br>III. freezing of water<br>IV. water is heated up</p>",
+      "options": [
+        "I and II",
+        "I, II, and III",
+        "III and IV",
+        "all of the above"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Cooking and digestion of food involve chemical reactions that form new substances (chemical changes). Freezing and heating water are physical changes of state. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.925,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br><p>What is the state of matter in which particles are widely spaced and move freely with high kinetic energy?</p>",
+      "options": [
+        "Liquid",
+        "Solid",
+        "Plasma",
+        "Gas"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>In a <b>gas</b>, particles are widely spaced, have weak intermolecular forces, and move freely at high speed/kinetic energy. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.2886,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br><p>At room temperature and standard pressure, chlorine gas is in which state of matter?</p>",
+      "options": [
+        "Plasma",
+        "Solid",
+        "Liquid",
+        "Gas"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>At room temperature and standard pressure, chlorine exists as a diatomic <b>gas</b> (Cl<sub>2</sub>). Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.5012,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br><p>Which of the following mixtures is an example of a colloid?</p>",
+      "options": [
+        "Milk",
+        "Orange juice",
+        "Saltwater",
+        "Sugar dissolved in water"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Milk is a colloid (an emulsion) where fat globules and proteins are dispersed in water. Saltwater and sugar solution are true solutions, and orange juice is a suspension. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.737,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br><p>Which of the following statements is true regarding the melting and boiling points of pure substances?</p>",
+      "options": [
+        "The boiling point is always higher than the melting point",
+        "The melting point is always higher than the boiling point",
+        "The melting and boiling points are always the same for all substances",
+        "The melting and boiling points can vary depending on the substance"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Melting and boiling points are characteristic physical properties that vary from substance to substance depending on intermolecular forces and molecular structure. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.997,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br><p>Fog is a colloid in which</p>",
+      "options": [
+        "liquid particles is dispersed in a gas medium",
+        "gas particles dispersed in a liquid medium",
+        "solid particles dispersed in a gas medium",
+        "gas particles dispersed in a solid medium"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Fog is an aerosol consisting of tiny liquid water droplets (dispersed phase) suspended in air (gas dispersion medium). Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.9534,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br><p>What accounts for the low melting and boiling points of covalent molecules?</p>",
+      "options": [
+        "They have weak intermolecular forces.",
+        "They are three-dimensional structures.",
+        "They have definite shapes.",
+        "They possess shared electron pairs"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Simple covalent (molecular) substances have low melting and boiling points because the forces <b>between</b> molecules (van der Waals, dipole-dipole) are weak, so little energy is needed to separate them; the strong covalent bonds inside molecules remain intact. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.9485,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br><p>The sublimation of solid to gas involves</p>",
+      "options": [
+        "energy absorption",
+        "vapourization",
+        "melting",
+        "osmotic diffusion"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Sublimation is a direct solid-to-gas phase transition. It is endothermic, meaning it requires <b>energy absorption</b> (heat) to overcome intermolecular forces in the solid lattice. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.8486,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br><p>Alkanoic acids have higher boiling points than alkanols because</p>",
+      "options": [
+        "alkanoic acids are more volatile than alkanols",
+        "alkanols are more polar than alkanoic acids",
+        "alkanoic acids are larger molecules",
+        "alkanoic acids form stronger hydrogen bonds"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Alkanoic acids form cyclic dimers through two strong intermolecular hydrogen bonds per pair of molecules, whereas alkanols form only one hydrogen bond per molecule. The stronger, more extensive hydrogen bonding requires more energy to overcome, giving alkanoic acids higher boiling points. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.5862,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br><p>What accounts for the low melting and boiling points of covalent molecules?</p>",
+      "options": [
+        "They have weak intermolecular forces",
+        "They have definite shapes",
+        "They are three dimensional structures",
+        "They possess shared electron pairs"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Molecular covalent substances melt and boil at low temperatures because only weak intermolecular forces between separate molecules need to be overcome, not the strong intramolecular covalent bonds. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.4124,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br><p>Which of the following has the highest boiling point?</p>",
+      "options": [
+        "CH<sub>3</sub>CH<sub>2</sub>OH",
+        "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>Cl",
+        "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>",
+        "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Propan-1-ol (CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH, b.p. &asymp; 97&deg;C) has both a longer carbon chain than ethanol (b.p. &asymp; 78&deg;C) and strong intermolecular hydrogen bonding, which outweighs the dispersion forces of hexane (b.p. &asymp; 69&deg;C) and dipole-dipole/polarity of 1-chloropropane (b.p. &asymp; 46&deg;C). Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.2686,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br><p>An example of a physical change is</p>",
+      "options": [
+        "addition of water to calcium oxide",
+        "corrosion of iron",
+        "dissolving sodium chloride in water",
+        "burning of charcoal"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>Dissolving sodium chloride in water is a physical change: the ions disperse physically and the salt can be recovered by evaporation without forming a new substance. The others are chemical reactions. Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.5608,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br><p>The liquid state of water at room temperature is as a result of</p>",
+      "options": [
+        "electrovalent bond",
+        "covalent bond",
+        "van der waals forces",
+        "hydrogen bond"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Water exists as a liquid at room temperature mainly because of strong intermolecular <b>hydrogen bonds</b> between water molecules, which resist separation into the gas phase. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1797925424181.0115,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br><p>Commercial deodorant is an example of a colloid called</p>",
+      "options": [
+        "aerosol",
+        "sol",
+        "foam",
+        "emulsion"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>A spray deodorant is an <b>aerosol</b>: liquid particles dispersed in a gas (air/propellant). Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
