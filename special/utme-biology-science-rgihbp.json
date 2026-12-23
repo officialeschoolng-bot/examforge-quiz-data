@@ -3,16 +3,727 @@
   "title": "UTME BIOLOGY - SCIENCE OF LIVING THINGS, RECOGNIZING LIVING THINGS, CLASSIFICATION OF LIVING THINGS",
   "subject": "Biology",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 30,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 30
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1798015181809.7134,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1979</div><br><p>All living organisms</p>",
+      "options": [
+        "Photosynthesize",
+        "Respire",
+        "Move",
+        "Feed",
+        "Transpire"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>All living organisms carry out cellular respiration to release energy (ATP) from food. Photosynthesis is restricted to autotrophs, movement is not universal (e.g., plants/fungi), feeding does not apply to autotrophs, and transpiration is specific to plants. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.213,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1981</div><br><p>One common feature of the fungi, algae, mosses and ferns is that they?</p>",
+      "options": [
+        "are photosynthetic",
+        "show alternation of generation",
+        "reproduce by means of conjugation",
+        "can survive dry conditions",
+        "have no seeds"
+      ],
+      "correctAnswer": 4,
+      "explanation": "<p>Fungi, algae, mosses, and ferns reproduce by spores and do not produce seeds. Fungi are also non-photosynthetic, so option E is the universal feature. Correct option: <b>E</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.7832,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1982</div><br><p>Flatworms and roundworms are said to be invertebrates because</p>",
+      "options": [
+        "they are small animals",
+        "they can live inside the vertebrates",
+        "some of them are unicellular",
+        "they have no backbones",
+        "they are parasitic"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Invertebrates are animals that lack a vertebral column (backbone). Flatworms and roundworms have no backbone, so they are classified as invertebrates. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.9734,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1983</div><br><p>The kidneys of all vertebrates act as osmoregulators. This means that they</p>",
+      "options": [
+        "keep the composition of the plasma constant",
+        "regulate osmotic processes",
+        "control the volume of blood entering the kidneys",
+        "decrease the osmotic pressure of the blood",
+        "increase the osmotic pressure of blood"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Osmoregulation is the regulation of water and solute balance (osmotic pressure) in body fluids. The kidneys maintain this balance by regulating water and salt excretion. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.348,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1983</div><br><p>Starting from the skull end, the vertebrae are arranged in the following order</p>",
+      "options": [
+        "axis, atlas, cervical, thoracic and lumbar",
+        "atlas, cervical, axis, thoracic and lumbar",
+        "atlas, axis, thoracic, cervical and lumbar",
+        "atlas, axis, cervical, thoracic and lumbar",
+        "atlas, thoracic, cervical, axis and lumbar"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>From the skull end downwards, the first two cervical vertebrae are the atlas (C1) and axis (C2), followed by the remaining cervical vertebrae, then thoracic, and finally lumbar vertebrae. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.7002,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1984</div><br><p>Which of the following invertebrates does NOT possess antennae?</p>",
+      "options": [
+        "Centipede",
+        "Crustacean",
+        "Millipede",
+        "Insect",
+        "Spider"
+      ],
+      "correctAnswer": 4,
+      "explanation": "<p>Spiders belong to class Arachnida. Arachnids have eight legs and chelicerae but do not possess antennae, unlike insects, crustaceans, centipedes, and millipedes. Correct option: <b>E</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.3347,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1984</div><br><p>The character-producing factors in living organisms are</p>",
+      "options": [
+        "Chromomeres",
+        "Alleles",
+        "Chromatids",
+        "Chromosomes",
+        "Genes"
+      ],
+      "correctAnswer": 4,
+      "explanation": "<p>Genes are the hereditary units (character-producing factors) located on chromosomes that determine the traits of an organism. Correct option: <b>E</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.5913,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1985</div><br><p>Identify which of the following are characteristics of the vertebrate respiratory surface:<br>1. Moist<br>2. Vascularized<br>3. Semipermeable<br>4. Freely permeable<br>5. Dry</p>",
+      "options": [
+        "1, 2, 3",
+        "1, 2, 5",
+        "2, 3, 5",
+        "2, 4, 5",
+        "1, 3, 5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>An efficient vertebrate respiratory surface must be <b>moist</b> (to dissolve gases), <b>vascularized</b> (rich blood supply for transport), and <b>semipermeable</b>/thin (for diffusion of gases). It must not be dry or freely permeable to large molecules. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.2368,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1985</div><br><p>A relationship between living organisms which is of mutual benefit is</p>",
+      "options": [
+        "parasitism",
+        "saprophytism",
+        "ecosystem",
+        "symbiosis",
+        "commensalism"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Symbiosis (specifically mutualism) is a close association between two organisms in which both benefit. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.3025,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1986</div><br><p>In a community, bacteria and fungi are referred to as</p>",
+      "options": [
+        "producers",
+        "decomposers",
+        "scavengers",
+        "consumers"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Bacteria and fungi break down dead organic matter and return nutrients to the soil, so they are referred to as <b>decomposers</b>. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.6987,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1987</div><br><p>An organism found on a bare rock surface has features of algae and fungi. The organism is</p>",
+      "options": [
+        "an epiphyte",
+        "a lichen",
+        "a bryophyte",
+        "a fern"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>A lichen is a symbiotic association between an alga (which photosynthesizes) and a fungus (which provides shelter/anchorage and absorbs water/minerals). Lichens commonly colonize bare rock surfaces. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.4878,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1988</div><br><p>Dead plants and animals are decomposed by bacteria and fungi into</p>",
+      "options": [
+        "nitrate",
+        "nitrites",
+        "amino acids",
+        "ammonium"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>When plants or animals die, bacteria and fungi convert organic nitrogen within the remains into ammonium (NH<sub>4</sub><sup>+</sup>) during ammonification. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.9204,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1989</div><br><p>A characteristic of the phylum coelenterata is that</p>",
+      "options": [
+        "most of them are marine",
+        "they possess a gut with a single opening",
+        "they possess numerous pores on their body",
+        "they are bilaterally symmetrical"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Coelenterates (Cnidarians) have a blind-sac digestive cavity (coelenteron) with only one opening serving as both mouth and anus, and they exhibit radial symmetry. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.6057,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1990</div><br><p>Viruses are considered to be living organisms because they</p>",
+      "options": [
+        "possess transmittable characters",
+        "move from one place to another",
+        "respond to stimulation",
+        "ingest food materials"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Viruses are regarded as living because they possess genetic material (DNA or RNA) with transmittable hereditary characters and can reproduce inside living host cells. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.0483,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1990</div><br><p>Which of the following groups of invertebrates reproduces by budding?</p>",
+      "options": [
+        "Arthropoda",
+        "Annelides",
+        "Mollusces",
+        "Coelenterata"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Coelenterates such as <i>Hydra</i> reproduce asexually by budding, in which a small outgrowth develops into a new individual. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.9314,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1992</div><br><div style='max-width:320px;color:currentColor;margin:10px auto;'><svg viewBox='0 0 320 180' width='100%' style='display:block;overflow:visible;'><path d='M 35 95 C 35 45 130 30 225 55 C 280 70 295 105 250 135 C 185 170 65 150 35 95 Z' fill='rgba(128,128,128,0.18)' stroke='currentColor' stroke-width='2.4'/><path d='M 150 92 C 170 115 190 125 210 118' fill='none' stroke='currentColor' stroke-width='2.2'/><text x='175' y='102' font-family='Georgia,serif' font-size='15' font-weight='bold' fill='currentColor'>X</text></svg></div><p>The structure labelled X is used by the organism in the same way as man uses his?</p>",
+      "options": [
+        "oesophagus",
+        "trachea",
+        "stomach",
+        "intestine"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>The structure labelled X is the oral groove of <i>Paramecium</i>. It sweeps food particles into the cell, functioning like the human <b>oesophagus</b> in conveying food into the digestive tract. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.9915,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1992</div><br><p>Fungi are heterotrophic because they</p>",
+      "options": [
+        "have no leaves",
+        "lack roots",
+        "are filamentous",
+        "lack chlorophyll"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Fungi lack chlorophyll and cannot manufacture their own food by photosynthesis, so they are heterotrophic and absorb nutrients from organic matter. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.0537,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1993</div><br><p>Members of the phylum protozoa use the contractile vacuole</p>",
+      "options": [
+        "to remove excess food",
+        "for movement",
+        "for digestion",
+        "to remove excess water"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>The contractile vacuole in protozoans such as <i>Amoeba</i> and <i>Paramecium</i> collects and expels excess water, functioning in osmoregulation. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.9666,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1994</div><br><p>The smallest living organism which share the characteristics of both living and non-living matter are</p>",
+      "options": [
+        "bacteria",
+        "fungi",
+        "viruses",
+        "protozoa"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>Viruses are acellular particles that show characteristics of non-living matter when outside a host cell, but behave as living organisms when reproducing inside a living host cell. Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.1575,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1994</div><br><p>Green plants are distinguished from other living organisms by their ability to</p>",
+      "options": [
+        "make use of water",
+        "make use of oxygen",
+        "respond to sunlight",
+        "manufacture their own food"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Green plants possess chlorophyll and can photosynthesize, manufacturing their own food (autotrophic nutrition), which distinguishes them from animals and fungi. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.0356,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1994</div><br><p>The differences and similarities among living things account for</p>",
+      "options": [
+        "diversity",
+        "stability",
+        "competition",
+        "evolution"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Variations (differences and similarities) among living organisms over generations, acted upon by natural selection, account for <b>evolution</b>. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.34,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1995</div><br><p>One common characteristic of fungi, algae, mosses and ferns is that they</p>",
+      "options": [
+        "show alternation of generations",
+        "reproduce sexually by conjugation",
+        "produce spores that are dispersed",
+        "possess chlorophyll in their tissues"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>Fungi, algae, mosses, and ferns all reproduce and disperse by means of spores. Fungi lack chlorophyll, so D is not universal. Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.2622,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1995</div><br><p>Which of the following vertebrates does the skin function as a respiratory surface?</p>",
+      "options": [
+        "Rat",
+        "Lizard",
+        "Fish",
+        "Frog"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Frogs (amphibians) have a moist, highly vascularized skin that enables cutaneous respiration in addition to lung and buccopharyngeal respiration. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.2246,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1997</div><br><p>In which of the following groups of vertebrates would the largest amount of yolk be found in the egg?</p>",
+      "options": [
+        "Mammals",
+        "Fish",
+        "Amphibians",
+        "Reptiles"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Reptiles lay shelled, land-adapted eggs (amniotic eggs) that contain a large amount of yolk to nourish the developing embryo on land. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.1135,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2000</div><br><p>A characteristic of vertebrates that is unique to mammals is</p>",
+      "options": [
+        "the presence of pentadactyl limbs",
+        "parental care",
+        "the possession of scrotum",
+        "pulmonary circulation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>A scrotum (scrotal sac holding the testes outside the body) is a unique characteristic of male mammals; pentadactyl limbs and pulmonary circulation occur in other vertebrates too. Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.7139,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2001</div><br><p>Water fleas, wood lice and barnacles belong to the group?</p>",
+      "options": [
+        "arachnida",
+        "crustacea",
+        "insecta",
+        "chilopoda"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Water fleas (<i>Daphnia</i>), wood lice, barnacles, crabs, and prawns are all aquatic/terrestrial members of the class <b>Crustacea</b>. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.3489,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2002</div><br><p>In a population of living things, the parameters of size, height, weight and colour are examples of</p>",
+      "options": [
+        "discontinuous variation",
+        "continuous variation",
+        "physiological variation",
+        "non-heritable variation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Size, height, weight, and colour show gradual gradation from one extreme to another without sharp breaks, and are influenced by multiple genes and environment; this is <b>continuous variation</b>. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181809.671,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2003</div><br><p>Mycorrhiza is an association between fungi and</p>",
+      "options": [
+        "protozoans",
+        "roots of higher plants",
+        "bacteria",
+        "filamentous algae"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Mycorrhiza is a mutualistic association between fungal hyphae and the roots of higher plants, aiding in absorption of water and mineral salts. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.1597,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2004</div><br><p>Insects are considered the most successful among the invertebrates because they?</p>",
+      "options": [
+        "possess exoskeletons",
+        "survive in various environmental conditions",
+        "have wings for flight",
+        "possess the ability to change their forms"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Insects are the most successful invertebrates because of their remarkable adaptability and ability to survive in diverse environmental conditions across the globe, aided by small size, exoskeleton, flight, and high reproductive rate. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.384,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2004</div><br><p>An evidence of the relationship between living organisms and their extinct relatives can best be obtained from</p>",
+      "options": [
+        "embryology",
+        "comparative anatomy",
+        "comparative physiology",
+        "palaeontology"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Palaeontology studies fossils, which provide direct physical records and the best evidence of relationships between modern living organisms and their extinct relatives. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.212,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2005</div><br><p>The hyphal wall of fungi is rigid owing to the</p>",
+      "options": [
+        "cell wall",
+        "lignin",
+        "cellulose",
+        "chitin"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Fungal hyphal walls are rigid due to the presence of <b>chitin</b>, a tough nitrogen-containing polysaccharide that provides structural strength. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.0115,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2005</div><br><p>I. <i>Rattus rattus</i> II. <i>Agama agama</i> III. <i>Bufo regularis</i> IV. <i>Tilapia zillii</i><br>The order of evolutionary advancement of the above vertebrates is</p>",
+      "options": [
+        "I, II, III, IV",
+        "I, IV, III, II",
+        "II, III, IV, I",
+        "IV, III, II, I"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Vertebrate evolutionary sequence: Pisces (fish: <i>Tilapia zillii</i>, IV) &rarr; Amphibia (toad: <i>Bufo regularis</i>, III) &rarr; Reptilia (lizard: <i>Agama agama</i>, II) &rarr; Mammalia (rat: <i>Rattus rattus</i>, I). Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.8096,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2006</div><br><p>Which of the following vertebrates has the most simple structured heart?</p>",
+      "options": [
+        "reptile",
+        "fish",
+        "mammal",
+        "amphibian"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Fishes have a two-chambered heart (one atrium and one ventricle), which is the simplest heart structure among vertebrates. Reptiles and amphibians have three chambers, while mammals have four. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.586,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2006</div><br><p>A characteristic that best exemplifies the evolutionary advancement of mammals over other vertebrates is the</p>",
+      "options": [
+        "viviparous mode of reproduction",
+        "possession of paired limbs",
+        "terrestrial mode of life",
+        "possession of a heart"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Viviparity (giving birth to live young and nourishing them internally via a placenta) is a major evolutionary advancement unique to most mammals that supports greater parental care and survival. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.6687,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2006</div><br><div style='max-width:320px;color:currentColor;margin:10px auto;'><svg viewBox='0 0 320 190' width='100%' style='display:block;overflow:visible;'><ellipse cx='155' cy='105' rx='65' ry='40' fill='rgba(128,128,128,0.18)' stroke='currentColor' stroke-width='2.4'/><circle cx='230' cy='70' r='22' fill='rgba(128,128,128,0.18)' stroke='currentColor' stroke-width='2.4'/><polygon points='250,65 275,72 250,80' fill='currentColor'/><path d='M 225 48 Q 230 34 238 48 Q 245 34 252 48' fill='none' stroke='currentColor' stroke-width='2.2'/><line x1='140' y1='140' x2='140' y2='172' stroke='currentColor' stroke-width='2.4'/><line x1='165' y1='140' x2='165' y2='172' stroke='currentColor' stroke-width='2.4'/><path d='M 90 100 Q 60 115 75 130' fill='none' stroke='currentColor' stroke-width='2.2'/></svg></div><p>In the diagram, a unique characteristic that distinguishes the class of vertebrates represented from other vertebrates is the presence of</p>",
+      "options": [
+        "two pair of limbs",
+        "scales on the lower legs",
+        "a pair of wings",
+        "a covering of feathers"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>The organism shown is a bird (class Aves). The unique distinguishing feature of birds among vertebrates is the presence of a <b>covering of feathers</b> on the body/wings. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.5435,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2007</div><br><p>The chromosomes of members of the kingdom Monera are within the</p>",
+      "options": [
+        "nucleoplasm",
+        "cytoplasm",
+        "nucleus",
+        "nucleolus"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Monerans (prokaryotes) lack a true membrane-bound nucleus. Their circular DNA/chromosomes lie directly in the <b>cytoplasm</b> in a region called the nucleoid. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.7097,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2008</div><br><p>A characteristic that can possibly be shared by both living and non living organisms is</p>",
+      "options": [
+        "locomotion",
+        "irritability",
+        "increase in biomass",
+        "increase in size"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Both living and non-living things can <b>increase in size</b> (e.g., crystals or heated metals expand, just as organisms grow). Locomotion, irritability, and biomass increase are characteristic of living things. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.2285,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2008</div><br><p>The most abundant group of organisms in the animal kingdom is</p>",
+      "options": [
+        "mammalia",
+        "aves",
+        "annelida",
+        "insecta"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Insects (class Insecta within Arthropoda) form the largest and most abundant group of organisms in the animal kingdom, accounting for over 70% of known animal species. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.655,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br><p>What is the level of organization of an onion bulb?</p>",
+      "options": [
+        "tissue",
+        "organ",
+        "systemic",
+        "organismal"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>An onion bulb is made of several tissues (fleshy scale leaves, stem, protective epidermis) working together for storage and vegetative reproduction, so it is an <b>organ</b>. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.4346,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br><p>A characteristic exhibited by all living organisms is?</p>",
+      "options": [
+        "sexual reproduction",
+        "aerobic respiration",
+        "the ability to move from one place to another",
+        "the ability to remove unwanted substances"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>All living organisms carry out excretion/removal of metabolic waste products (unwanted substances) to maintain internal balance. Not all reproduce sexually, respire aerobically, or move from place to place. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.267,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br><p>Alternation of asexual and sexual modes of reproduction is found in?</p>",
+      "options": [
+        "blue-green algae",
+        "euglena",
+        "fern",
+        "maize"
+      ],
+      "correctAnswer": 2,
+      "explanation": "<p>Ferns exhibit a clear alternation of generations between the diploid sporophyte (asexual spore-producing phase) and the haploid gametophyte/prothallus (sexual phase). Correct option: <b>C</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.3157,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br><p>The first terrestrial vertebrates evolved from</p>",
+      "options": [
+        "pisces",
+        "reptilia",
+        "amphibia",
+        "mammalia"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Amphibians were the first tetrapod vertebrates to live on land, and they evolved from lobe-finned fish (Pisces). Thus the first terrestrial vertebrates evolved from Pisces. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.5757,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br><p>A blue-green algae is not a protophyte because?</p>",
+      "options": [
+        "it is aquatic",
+        "its cells are prokaryotic",
+        "it cannot move",
+        "it is not a green plant"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Blue-green algae (cyanobacteria) have prokaryotic cells (lacking a true nucleus and membrane-bound organelles), whereas protophytes are eukaryotic plant-like protists. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.7969,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br><p>Which of the following animals is most adapted for water conservation?</p>",
+      "options": [
+        "earthworms",
+        "mammals",
+        "flatworms",
+        "insects"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Insects have a waxy chitinous exoskeleton that prevents water loss and Malpighian tubules that conserve water by excreting uric acid, enabling them to thrive in very dry environments. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.917,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2010</div><br><p>The dominant phase in the life cycle of a fern is the?</p>",
+      "options": [
+        "prothallus",
+        "sporophyte",
+        "antheridium",
+        "gametophyte"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>In ferns, the conspicuous leafy plant is the diploid <b>sporophyte</b>, which is the dominant phase; the gametophyte is a small prothallus. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.831,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2010</div><br><p>Which of the following groups of cells is devoid of true nuclei?</p>",
+      "options": [
+        "algae",
+        "monera",
+        "fungi",
+        "viruses"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Members of kingdom Monera (bacteria and cyanobacteria) are prokaryotes and lack a membrane-bound true nucleus. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.3726,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2010</div><br><p>Which of the following is true of the transverse section of a dicot stem?</p>",
+      "options": [
+        "the xylem is more interiorly located than the phloem",
+        "the cambium lies between the cortex and the vascular bundles",
+        "the vascular bundles are randomly scattered within the cortex",
+        "the epidermis is completely encircled by the cortex"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>In a dicot stem, vascular bundles are arranged in a ring, with xylem located toward the interior (centre) and phloem toward the exterior, separated by cambium. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.8308,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2011</div><br><p>In which of the following groups of vertebrates is parental care mostly exhibited?</p>",
+      "options": [
+        "Reptilia",
+        "Amphibia",
+        "Aves",
+        "Mammalia"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Mammals exhibit the most extensive parental care, including gestation, nursing the young with milk, and prolonged protection. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.7124,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2011</div><br><p>The ability of a living organism to detect and respond to changes in the environment is referred to as</p>",
+      "options": [
+        "locomotion",
+        "irritability",
+        "growth",
+        "taxis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Irritability (sensitivity) is the ability of living organisms to detect and respond to environmental stimuli/changes. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798015181810.7144,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2012</div><br><p>The fungi are a distinct group of eukaryotes mainly because they have</p>",
+      "options": [
+        "spores",
+        "no chlorophyll",
+        "many fruiting bodies",
+        "asexual and sexual reproduction"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<p>Fungi are eukaryotic heterotrophs that lack chlorophyll, distinguishing them from photosynthetic plants and algae; they absorb organic nutrients from their environment. Correct option: <b>B</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
