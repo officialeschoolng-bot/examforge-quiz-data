@@ -3,7 +3,7 @@
   "title": "MTH 101: SURDS 2",
   "subject": "MTH 101",
   "description": "",
-  "totalQuestions": 0,
+  "totalQuestions": 25,
   "defaultTimePerQuestion": 75,
   "settings": {
     "canChangeTime": false,
@@ -15,5 +15,356 @@
     "shuffleOptions": false,
     "defaultTimePerQuestion": 75
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1798045691445.4226,
+      "question": "<p>Simplify: &radic;18 + &radic;8</p>",
+      "options": [
+        "5&radic;2",
+        "6&radic;2",
+        "13&radic;2",
+        "&radic;26"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>&radic;18 = &radic;(9 &times; 2) = 3&radic;2<br>&radic;8 = &radic;(4 &times; 2) = 2&radic;2<br>Sum = 3&radic;2 + 2&radic;2 = <b>5&radic;2</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691445.714,
+      "question": "<p>Simplify: &radic;50 &minus; &radic;32</p>",
+      "options": [
+        "&radic;2",
+        "3&radic;2",
+        "9&radic;2",
+        "&radic;18"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>&radic;50 = &radic;(25 &times; 2) = 5&radic;2<br>&radic;32 = &radic;(16 &times; 2) = 4&radic;2<br>Difference = 5&radic;2 &minus; 4&radic;2 = <b>&radic;2</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691445.8943,
+      "question": "<p>Simplify: &radic;12 &times; &radic;3</p>",
+      "options": [
+        "6",
+        "3&radic;2",
+        "6&radic;2",
+        "36"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>&radic;12 &times; &radic;3 = &radic;(12 &times; 3) = &radic;36 = <b>6</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.8481,
+      "question": "<p>Simplify: (&radic;5)<sup>2</sup> + (&radic;3)<sup>2</sup></p>",
+      "options": [
+        "8",
+        "15",
+        "2",
+        "&radic;8"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>(&radic;5)<sup>2</sup> = 5 and (&radic;3)<sup>2</sup> = 3.<br>Sum = 5 + 3 = <b>8</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.2786,
+      "question": "<p>Rationalize: <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>&radic;7</span></span></p>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&radic;7</span><span style='display:block;padding:0 .35em;'>7</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>7</span><span style='display:block;padding:0 .35em;'>&radic;7</span></span>",
+        "&radic;7",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>7</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Multiply numerator and denominator by &radic;7:<br><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>&radic;7</span></span> &times; <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&radic;7</span><span style='display:block;padding:0 .35em;'>&radic;7</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&radic;7</span><span style='display:block;padding:0 .35em;'>7</span></span>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.3823,
+      "question": "<p>Rationalize: <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>&radic;3 + 1</span></span></p>",
+      "options": [
+        "&radic;3 &minus; 1",
+        "&radic;3 + 1",
+        "1 &minus; &radic;3",
+        "2&radic;3 &minus; 2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Multiply numerator and denominator by the conjugate (&radic;3 &minus; 1):<br><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2(&radic;3 &minus; 1)</span><span style='display:block;padding:0 .35em;'>(&radic;3 + 1)(&radic;3 &minus; 1)</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2(&radic;3 &minus; 1)</span><span style='display:block;padding:0 .35em;'>3 &minus; 1</span></span> = <b>&radic;3 &minus; 1</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.2175,
+      "question": "<p>Simplify: (&radic;8 + &radic;2)<sup>2</sup></p>",
+      "options": [
+        "18",
+        "10",
+        "12",
+        "8"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>&radic;8 = 2&radic;2, so &radic;8 + &radic;2 = 3&radic;2.<br>(3&radic;2)<sup>2</sup> = 9 &times; 2 = <b>18</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.2563,
+      "question": "<p>If &radic;x = 5&radic;2, find x.</p>",
+      "options": [
+        "50",
+        "25",
+        "100",
+        "10"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Square both sides:<br>x = (5&radic;2)<sup>2</sup> = 25 &times; 2 = <b>50</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.071,
+      "question": "<p>Simplify: <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&radic;72</span><span style='display:block;padding:0 .35em;'>&radic;2</span></span></p>",
+      "options": [
+        "6",
+        "36",
+        "6&radic;2",
+        "2&radic;6"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&radic;72</span><span style='display:block;padding:0 .35em;'>&radic;2</span></span> = &radic;(72/2) = &radic;36 = <b>6</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.1477,
+      "question": "<p>Which of the following is the greatest?</p>",
+      "options": [
+        "&radic;5",
+        "&radic;7",
+        "2&radic;2",
+        "&radic;10"
+      ],
+      "correctAnswer": 3,
+      "explanation": "<p>Compare squares: 5, 7, (2&radic;2)<sup>2</sup> = 8, and 10.<br>The largest is 10, so <b>&radic;10</b> is greatest. Correct option: <b>D</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.7246,
+      "question": "<p>Simplify: &radic;27 + &radic;48</p>",
+      "options": [
+        "7&radic;3",
+        "5&radic;3",
+        "9&radic;3",
+        "12&radic;3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>&radic;27 = 3&radic;3 and &radic;48 = 4&radic;3.<br>Sum = 3&radic;3 + 4&radic;3 = <b>7&radic;3</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.6536,
+      "question": "<p>Simplify: <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&radic;45</span><span style='display:block;padding:0 .35em;'>&radic;5</span></span></p>",
+      "options": [
+        "3",
+        "9",
+        "3&radic;5",
+        "&radic;5"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&radic;45</span><span style='display:block;padding:0 .35em;'>&radic;5</span></span> = &radic;(45/5) = &radic;9 = <b>3</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.23,
+      "question": "<p>Rationalize: <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>&radic;5</span></span></p>",
+      "options": [
+        "&radic;5",
+        "5&radic;5",
+        "1",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&radic;5</span><span style='display:block;padding:0 .35em;'>5</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Multiply numerator and denominator by &radic;5:<br><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5&radic;5</span><span style='display:block;padding:0 .35em;'>5</span></span> = <b>&radic;5</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.0737,
+      "question": "<p>Simplify: (&radic;3 + &radic;2)(&radic;3 &minus; &radic;2)</p>",
+      "options": [
+        "1",
+        "5",
+        "&radic;6",
+        "3 + 2&radic;6"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Use (a + b)(a &minus; b) = a<sup>2</sup> &minus; b<sup>2</sup>:<br>(&radic;3)<sup>2</sup> &minus; (&radic;2)<sup>2</sup> = 3 &minus; 2 = <b>1</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.955,
+      "question": "<p>Solve: &radic;(x + 1) = 3</p>",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Square both sides:<br>x + 1 = 9<br>x = 9 &minus; 1 = <b>8</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.1658,
+      "question": "<p>Simplify: <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span> square root + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>9</span></span> square root</p>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>6</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>13</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>6</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>12</span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>&radic;(1/4) = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span> and &radic;(1/9) = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>.<br>Sum = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3 + 2</span><span style='display:block;padding:0 .35em;'>6</span></span> = <b>5/6</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.859,
+      "question": "<p>Simplify: (&radic;2 + 1)(&radic;2 &minus; 1)</p>",
+      "options": [
+        "1",
+        "3",
+        "2&radic;2",
+        "&minus;1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>(&radic;2)<sup>2</sup> &minus; 1<sup>2</sup> = 2 &minus; 1 = <b>1</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.7878,
+      "question": "<p>If 2&radic;3 = &radic;k, find k.</p>",
+      "options": [
+        "12",
+        "6",
+        "9",
+        "36"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Square both sides:<br>k = (2&radic;3)<sup>2</sup> = 4 &times; 3 = <b>12</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.3938,
+      "question": "<p>Simplify: &radic;(32/2)</p>",
+      "options": [
+        "4",
+        "8",
+        "2&radic;2",
+        "16"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>&radic;(32/2) = &radic;16 = <b>4</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.972,
+      "question": "<p>Rationalize: <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>&radic;2 + 1</span></span></p>",
+      "options": [
+        "3&radic;2 &minus; 3",
+        "3&radic;2 + 3",
+        "&radic;2 &minus; 1",
+        "3 &minus; 3&radic;2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Multiply by conjugate (&radic;2 &minus; 1):<br><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3(&radic;2 &minus; 1)</span><span style='display:block;padding:0 .35em;'>(&radic;2 + 1)(&radic;2 &minus; 1)</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3(&radic;2 &minus; 1)</span><span style='display:block;padding:0 .35em;'>2 &minus; 1</span></span> = <b>3&radic;2 &minus; 3</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.4048,
+      "question": "<p>Simplify: &radic;2(&radic;8 + &radic;2)</p>",
+      "options": [
+        "6",
+        "4&radic;2",
+        "8",
+        "4"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>&radic;2(&radic;8 + &radic;2) = &radic;2(2&radic;2 + &radic;2) = &radic;2(3&radic;2) = 3 &times; 2 = <b>6</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.338,
+      "question": "<p>Which of the following is equal to &radic;12?</p>",
+      "options": [
+        "2&radic;3",
+        "3&radic;2",
+        "4&radic;3",
+        "&radic;6"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>&radic;12 = &radic;(4 &times; 3) = <b>2&radic;3</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.9067,
+      "question": "<p>Simplify: <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&radic;6</span><span style='display:block;padding:0 .35em;'>&radic;2</span></span> + &radic;3</p>",
+      "options": [
+        "2&radic;3",
+        "&radic;3",
+        "3&radic;2",
+        "6"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p><span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&radic;6</span><span style='display:block;padding:0 .35em;'>&radic;2</span></span> = &radic;3.<br>Then &radic;3 + &radic;3 = <b>2&radic;3</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.2424,
+      "question": "<p>Solve: &radic;(2x) = 4</p>",
+      "options": [
+        "8",
+        "4",
+        "16",
+        "2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Square both sides:<br>2x = 16<br>x = <b>8</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798045691446.2056,
+      "question": "<p>Simplify: &radic;(3 + 2&radic;2)</p>",
+      "options": [
+        "&radic;2 + 1",
+        "&radic;2 &minus; 1",
+        "2 + &radic;2",
+        "3 + &radic;2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "<p>Notice that (&radic;2 + 1)<sup>2</sup> = 2 + 2&radic;2 + 1 = 3 + 2&radic;2.<br>Therefore &radic;(3 + 2&radic;2) = <b>&radic;2 + 1</b>. Correct option: <b>A</b>.</p>",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
