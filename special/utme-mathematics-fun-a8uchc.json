@@ -3,16 +3,467 @@
   "title": "UTME MATHEMATICS - FUNCTIONS AND RELATIONS, POLYNOMIALS, ALGEBRAIC PROCESSES, MODULAR ARITHMETIC",
   "subject": "Mathematics",
   "description": "",
-  "totalQuestions": 0,
+  "totalQuestions": 32,
   "defaultTimePerQuestion": 60,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
     "canRetake": true,
     "passMark": 50,
     "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleOptions": false,
+    "defaultTimePerQuestion": 60
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1798386328615.729,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1987</div><br>Simplify <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x<sup>2</sup> &minus; y<sup>2</sup></span><span style='display:block;padding:0 .35em;'>2x<sup>2</sup> + xy &minus; y<sup>2</sup></span></span>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x + y</span><span style='display:block;padding:0 .35em;'>2x + y</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x + y</span><span style='display:block;padding:0 .35em;'>2x &minus; y</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x &minus; y</span><span style='display:block;padding:0 .35em;'>2x &minus; y</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x &minus; y</span><span style='display:block;padding:0 .35em;'>2x + y</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Numerator: x<sup>2</sup> &minus; y<sup>2</sup> = (x + y)(x &minus; y)<br>Denominator: 2x<sup>2</sup> + xy &minus; y<sup>2</sup> = (x + y)(2x &minus; y)<br>Cancel (x + y): (x &minus; y)/(2x &minus; y). Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328620.946,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2008</div><br>A book seller sells Mathematics and English books. If 30 customers buy Mathematics books, 20 customers buy English books and 10 customers buy the two books. How many customers has he altogether?",
+      "options": [
+        "30",
+        "40",
+        "50",
+        "60"
+      ],
+      "correctAnswer": 1,
+      "explanation": "n(M &cup; E) = n(M) + n(E) &minus; n(M &cap; E)<br>= 30 + 20 &minus; 10 = 40. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328620.0444,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2008</div><br>Make Q the subject of formula when L = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>3</span></span>M&radic;(PQ)",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>9L<sup>2</sup></span><span style='display:block;padding:0 .35em;'>16M<sup>2</sup>P</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3L</span><span style='display:block;padding:0 .35em;'>4M&radic;P</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&radic;(3L)</span><span style='display:block;padding:0 .35em;'>4MP</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3L<sup>2</sup>P</span><span style='display:block;padding:0 .35em;'>16M<sup>2</sup></span></span>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "L = (4/3)M&radic;(PQ)<br>&rArr; &radic;(PQ) = 3L/(4M)<br>Squaring both sides: PQ = 9L<sup>2</sup>/(16M<sup>2</sup>)<br>&rArr; Q = 9L<sup>2</sup>/(16M<sup>2</sup>P). Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328620.4075,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2008</div><br>If 2x<sup>2</sup> &minus; kx &minus; 12 is divisible by x &minus; 4, find the value of k.",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correctAnswer": 1,
+      "explanation": "If x &minus; 4 is a factor, then f(4) = 0:<br>2(4)<sup>2</sup> &minus; k(4) &minus; 12 = 0<br>32 &minus; 4k &minus; 12 = 0 &rArr; 20 &minus; 4k = 0 &rArr; k = 5. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328620.548,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2008</div><br>Factorize completely: (4x + 3y)<sup>2</sup> &minus; (3x &minus; 2y)<sup>2</sup>",
+      "options": [
+        "(x + 5y)(7x + y)",
+        "(x + 5y)(7x &minus; y)",
+        "(x &minus; 5y)(7x + y)",
+        "(x &minus; 5y)(7x &minus; y)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Difference of two squares: a<sup>2</sup> &minus; b<sup>2</sup> = (a + b)(a &minus; b)<br>a = 4x + 3y, b = 3x &minus; 2y<br>a + b = 7x + y<br>a &minus; b = x + 5y<br>Product = (x + 5y)(7x + y). Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328620.2148,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2010</div><br>Make Q the subject of formula if p = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>M</span><span style='display:block;padding:0 .35em;'>5</span></span>(X + Q) + 1",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5P &minus; MX + 5</span><span style='display:block;padding:0 .35em;'>M</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5P &minus; MX &minus; 5</span><span style='display:block;padding:0 .35em;'>M</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5P + MX + 5</span><span style='display:block;padding:0 .35em;'>M</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5P + MX &minus; 5</span><span style='display:block;padding:0 .35em;'>M</span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "p &minus; 1 = (M/5)(X + Q)<br>&rArr; 5(p &minus; 1)/M = X + Q<br>&rArr; Q = 5(p &minus; 1)/M &minus; X = (5p &minus; 5 &minus; MX)/M = (5p &minus; MX &minus; 5)/M. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328620.757,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2021</div><br>If g(x) = x<sup>2</sup> + 3x, find g(x + 1) &minus; g(x)",
+      "options": [
+        "(x + 2)",
+        "2(x + 2)",
+        "(2x + 1)",
+        "(x<sup>2</sup> + 4)"
+      ],
+      "correctAnswer": 1,
+      "explanation": "g(x + 1) = (x + 1)<sup>2</sup> + 3(x + 1) = x<sup>2</sup> + 2x + 1 + 3x + 3 = x<sup>2</sup> + 5x + 4<br>g(x + 1) &minus; g(x) = (x<sup>2</sup> + 5x + 4) &minus; (x<sup>2</sup> + 3x) = 2x + 4 = 2(x + 2). Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328620.137,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2021</div><br>If (x + 2) and (x &minus; 1) are factors of the expression Lx + 2kx<sup>2</sup> + 24, find the values of L and k.",
+      "options": [
+        "L = &minus;12, k = &minus;6",
+        "L = &minus;2, k = 1",
+        "L = &minus;2, k = &minus;1",
+        "L = 0, k = 1"
+      ],
+      "correctAnswer": 0,
+      "explanation": "x = &minus;2: &minus;2L + 8k + 24 = 0 &rArr; &minus;2L + 8k = &minus;24 ...(i)<br>x = 1: L + 2k + 24 = 0 &rArr; L + 2k = &minus;24 ...(ii)<br>From (ii), L = &minus;24 &minus; 2k. Substitute into (i): &minus;2(&minus;24 &minus; 2k) + 8k = &minus;24<br>48 + 4k + 8k = &minus;24 &rArr; 12k = &minus;72 &rArr; k = &minus;6<br>L = &minus;24 &minus; 2(&minus;6) = &minus;12. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328620.577,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2022</div><br>Given that r = &radic;(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3v</span><span style='display:block;padding:0 .35em;'>&pi;h</span></span>), make v the subject of the formula",
+      "options": [
+        "v = 3&pi;r<sup>2</sup>h",
+        "v = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&pi;rh</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "v = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&pi;r<sup>2</sup>h</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "v = 3&pi;rh"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Square both sides: r<sup>2</sup> = 3v/(&pi;h)<br>&rArr; 3v = &pi;r<sup>2</sup>h<br>&rArr; v = &pi;r<sup>2</sup>h/3. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.3784,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2022</div><br>Three times a certain number (x), minus 2 is less than the number minus 6. Find the possible values of x.",
+      "options": [
+        "x &lt; &minus;2",
+        "x &gt; 2",
+        "x &gt; &minus;2",
+        "x &lt; 2"
+      ],
+      "correctAnswer": 0,
+      "explanation": "3x &minus; 2 &lt; x &minus; 6<br>3x &minus; x &lt; &minus;6 + 2<br>2x &lt; &minus;4 &rArr; x &lt; &minus;2. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.0596,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br>Make x the subject of the formula: y = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3x &minus; 9c</span><span style='display:block;padding:0 .35em;'>4x + 5d</span></span>",
+      "options": [
+        "x = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&minus;(9c &minus; 5dy)</span><span style='display:block;padding:0 .35em;'>4y &minus; 3</span></span>",
+        "x = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>9c + 5dy</span><span style='display:block;padding:0 .35em;'>4y &minus; 3</span></span>",
+        "x = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>9c &minus; 5dy</span><span style='display:block;padding:0 .35em;'>4y &minus; 3</span></span>",
+        "x = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&minus;(9c + 5dy)</span><span style='display:block;padding:0 .35em;'>4y &minus; 3</span></span>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "y(4x + 5d) = 3x &minus; 9c<br>4xy + 5dy = 3x &minus; 9c<br>4xy &minus; 3x = &minus;9c &minus; 5dy<br>x(4y &minus; 3) = &minus;(9c + 5dy)<br>x = &minus;(9c + 5dy)/(4y &minus; 3). Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.8262,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br>Factorize: 16x<sup>4</sup> &minus; y<sup>4</sup>",
+      "options": [
+        "(2x &minus; y)(2x + y)(4x<sup>2</sup> + y<sup>2</sup>)",
+        "(2x + y)(2x + y)(4x<sup>2</sup> + y<sup>2</sup>)",
+        "(2x &minus; y)(2x &minus; y)(4x<sup>2</sup> + y<sup>2</sup>)",
+        "(2x &minus; y)(2x + y)(4x<sup>2</sup> &minus; y<sup>2</sup>)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "16x<sup>4</sup> &minus; y<sup>4</sup> = (4x<sup>2</sup>)<sup>2</sup> &minus; (y<sup>2</sup>)<sup>2</sup><br>= (4x<sup>2</sup> &minus; y<sup>2</sup>)(4x<sup>2</sup> + y<sup>2</sup>)<br>= (2x &minus; y)(2x + y)(4x<sup>2</sup> + y<sup>2</sup>). Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.3555,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br>If &minus;2x<sup>3</sup> + 6x<sup>2</sup> + 17x &minus; 21 is divided by (x + 1), then the remainder is",
+      "options": [
+        "32",
+        "30",
+        "&minus;30",
+        "&minus;32"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Let p(x) = &minus;2x<sup>3</sup> + 6x<sup>2</sup> + 17x &minus; 21<br>For divisor x + 1, set x = &minus;1<br>p(&minus;1) = &minus;2(&minus;1)<sup>3</sup> + 6(&minus;1)<sup>2</sup> + 17(&minus;1) &minus; 21<br>= 2 + 6 &minus; 17 &minus; 21 = &minus;30. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.1626,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br>Tickets for the school play were priced at &#8358;520.00 each for adults and &#8358;250.00 each for kids. How many kids' tickets were sold if the total sales were &#8358;171,000.00 and there were 5 times as many adult tickets sold as children's tickets?",
+      "options": [
+        "20",
+        "300",
+        "50",
+        "60"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Let number of children's tickets = x<br>Number of adult tickets = 5x<br>Total sales: 250x + 520(5x) = 171,000<br>250x + 2600x = 171,000<br>2850x = 171,000 &rArr; x = 60. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.73,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br>200 tickets were sold for a show. VIP tickets cost &#8358;1,200 and &#8358;700 for regular. Total amount realised from the sale of the tickets was &#8358;180,000. Find the number of VIP tickets sold and the number of regular tickets sold.",
+      "options": [
+        "VIP = 80, Regular = 100",
+        "VIP = 60, Regular = 120",
+        "VIP = 60, Regular = 100",
+        "VIP = 80, Regular = 120"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Let x = VIP tickets and y = regular tickets.<br>x + y = 200 ...(i)<br>1200x + 700y = 180,000 ...(ii)<br>From (i): x = 200 &minus; y<br>Substitute: 1200(200 &minus; y) + 700y = 180,000<br>240,000 &minus; 1200y + 700y = 180,000<br>&minus;500y = &minus;60,000 &rArr; y = 120<br>x = 200 &minus; 120 = 80. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.4856,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>Find the roots of x<sup>3</sup> &minus; 19x &minus; 30 = 0",
+      "options": [
+        "&minus;5, 3, and 2",
+        "5, 3, and &minus;2",
+        "5, &minus;3 and &minus;2",
+        "&minus;5, &minus;3 and 2"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Test x = 5: 5<sup>3</sup> &minus; 19(5) &minus; 30 = 125 &minus; 95 &minus; 30 = 0<br>(x &minus; 5) is a factor.<br>x<sup>3</sup> &minus; 19x &minus; 30 = (x &minus; 5)(x<sup>2</sup> + 5x + 6) = (x &minus; 5)(x + 2)(x + 3)<br>Roots: x = 5, &minus;2, &minus;3. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.8096,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 1998</div><br>Given that <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>6x &minus; y</span><span style='display:block;padding:0 .35em;'>x + 2y</span></span> = 2, find the value of <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x</span><span style='display:block;padding:0 .35em;'>y</span></span>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>8</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>8</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>5</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>8</span><span style='display:block;padding:0 .35em;'>5</span></span>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "(6x &minus; y)/(x + 2y) = 2<br>6x &minus; y = 2x + 4y<br>4x = 5y &rArr; x/y = 5/4. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.4512,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2000</div><br>Given that x = &minus;1/2 and y = 4, evaluate 3x<sup>2</sup>y + xy<sup>2</sup>",
+      "options": [
+        "&minus;5",
+        "&minus;1",
+        "4",
+        "11"
+      ],
+      "correctAnswer": 0,
+      "explanation": "x = &minus;1/2, y = 4<br>3x<sup>2</sup>y + xy<sup>2</sup> = 3(&minus;1/2)<sup>2</sup>(4) + (&minus;1/2)(4)<sup>2</sup><br>= 3(1/4)(4) &minus; (1/2)(16) = 3 &minus; 8 = &minus;5. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.9324,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2000</div><br>Simplify <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>x &minus; 3</span></span> &minus; <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3(x &minus; 1)</span><span style='display:block;padding:0 .35em;'>x<sup>2</sup> &minus; 9</span></span>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x &minus; 1</span><span style='display:block;padding:0 .35em;'>x &minus; 3</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&minus;2</span><span style='display:block;padding:0 .35em;'>x + 3</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x &minus; 1</span><span style='display:block;padding:0 .35em;'>x + 3</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4x</span><span style='display:block;padding:0 .35em;'>x<sup>2</sup> &minus; 9</span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "1/(x &minus; 3) &minus; 3(x &minus; 1)/[(x &minus; 3)(x + 3)]<br>= [x + 3 &minus; 3x + 3]/[(x &minus; 3)(x + 3)]<br>= (&minus;2x + 6)/[(x &minus; 3)(x + 3)] = &minus;2(x &minus; 3)/[(x &minus; 3)(x + 3)] = &minus;2/(x + 3). Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.9724,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2000</div><br>Make t the subject of formula k = m&radic;(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>t &minus; p</span><span style='display:block;padding:0 .35em;'>r</span></span>)",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>rk<sup>2</sup> + p</span><span style='display:block;padding:0 .35em;'>m<sup>2</sup></span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>rk<sup>2</sup> + pm<sup>2</sup></span><span style='display:block;padding:0 .35em;'>m<sup>2</sup></span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>rk<sup>2</sup> &minus; p</span><span style='display:block;padding:0 .35em;'>m<sup>2</sup></span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>rk<sup>2</sup> &minus; p<sup>2</sup></span><span style='display:block;padding:0 .35em;'>m<sup>2</sup></span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "k/m = &radic;((t &minus; p)/r)<br>Square: k<sup>2</sup>/m<sup>2</sup> = (t &minus; p)/r<br>rk<sup>2</sup>/m<sup>2</sup> = t &minus; p<br>t = p + rk<sup>2</sup>/m<sup>2</sup> = (pm<sup>2</sup> + rk<sup>2</sup>)/m<sup>2</sup>. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.8662,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2000</div><br>Find the value of x such that the expression <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>x</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>3x</span></span> &minus; <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>6x</span></span> + 1 equals zero",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>6</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&minus;3</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&minus;7</span><span style='display:block;padding:0 .35em;'>6</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "LCM = 6x<br>(6 + 8 &minus; 5 + 6x)/(6x) = 0<br>(9 + 6x)/(6x) = 0 &rArr; 9 + 6x = 0<br>6x = &minus;9 &rArr; x = &minus;3/2. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.9084,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2003</div><br>Simplify <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>a &minus; 3</span></span> &minus; <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>a + 2</span></span>",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3a + 11</span><span style='display:block;padding:0 .35em;'>(a &minus; 3)(a &minus; 2)</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3a + 11</span><span style='display:block;padding:0 .35em;'>(a + 3)(a &minus; 2)</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3a + 11</span><span style='display:block;padding:0 .35em;'>(a + 3)(a + 2)</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3a + 11</span><span style='display:block;padding:0 .35em;'>(a &minus; 3)(a + 2)</span></span>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "4/(a &minus; 3) &minus; 1/(a + 2)<br>= [4(a + 2) &minus; (a &minus; 3)]/[(a &minus; 3)(a + 2)]<br>= (4a + 8 &minus; a + 3)/[(a &minus; 3)(a + 2)]<br>= (3a + 11)/[(a &minus; 3)(a + 2)]. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.8057,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2013</div><br>When a number is subtracted from 2, the result equals 4 less than one-fifth of the number. Find the number.",
+      "options": [
+        "11",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>15</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "5",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>2</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Let the number be y.<br>2 &minus; y = y/5 &minus; 4<br>6 = y/5 + y = 6y/5<br>30 = 6y &rArr; y = 5. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.629,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2021</div><br>What number should be subtracted from the sum of 2 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>6</span></span> and 2 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>7</span><span style='display:block;padding:0 .35em;'>12</span></span> to give 3 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>?",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>3</span></span>",
+        "1 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "1 <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>6</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>2</span></span>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Sum = 2 1/6 + 2 7/12 = 13/6 + 31/12 = (26 + 31)/12 = 57/12<br>Required number = 57/12 &minus; 3 1/4 = 57/12 &minus; 13/4 = 57/12 &minus; 39/12 = 18/12 = 3/2 = 1 1/2. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.3064,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2021</div><br>Mensah is 5 years old and Joyce is thrice as old as Mensah. In how many years will Joyce be twice as old as Mensah?",
+      "options": [
+        "3 years",
+        "10 years",
+        "5 years",
+        "15 years"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Mensah = 5; Joyce = 15.<br>Let x be number of years: 15 + x = 2(5 + x)<br>15 + x = 10 + 2x<br>x = 5. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.6384,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2021</div><br>Make u the subject in x = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2u &minus; 3</span><span style='display:block;padding:0 .35em;'>3u + 2</span></span>",
+      "options": [
+        "u = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2x + 3</span><span style='display:block;padding:0 .35em;'>3x &minus; 2</span></span>",
+        "u = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2x &minus; 3</span><span style='display:block;padding:0 .35em;'>3x &minus; 2</span></span>",
+        "u = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2x + 3</span><span style='display:block;padding:0 .35em;'>2 &minus; 3x</span></span>",
+        "u = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2x + 3</span><span style='display:block;padding:0 .35em;'>3x + 2</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "x(3u + 2) = 2u &minus; 3<br>3ux + 2x = 2u &minus; 3<br>2x + 3 = 2u &minus; 3ux = u(2 &minus; 3x)<br>u = (2x + 3)/(2 &minus; 3x). Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.157,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2021</div><br>If <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>2</span><span style='display:block;padding:0 .35em;'>x &minus; 3</span></span> &minus; <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3</span><span style='display:block;padding:0 .35em;'>x &minus; 2</span></span> = <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>p</span><span style='display:block;padding:0 .35em;'>(x &minus; 3)(x &minus; 2)</span></span>, find p.",
+      "options": [
+        "5 &minus; x",
+        "&minus;(x + 5)",
+        "13 &minus; x",
+        "&minus;(5x &minus; 13)"
+      ],
+      "correctAnswer": 0,
+      "explanation": "[2(x &minus; 2) &minus; 3(x &minus; 3)]/[(x &minus; 3)(x &minus; 2)]<br>= (2x &minus; 4 &minus; 3x + 9)/[(x &minus; 3)(x &minus; 2)]<br>= (5 &minus; x)/[(x &minus; 3)(x &minus; 2)]<br>p = 5 &minus; x. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.747,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2021</div><br>For what value of x is <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4 &minus; 2x</span><span style='display:block;padding:0 .35em;'>x + 1</span></span> undefined?",
+      "options": [
+        "2",
+        "&minus;1",
+        "1",
+        "&minus;2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A rational expression is undefined when the denominator is zero.<br>x + 1 = 0 &rArr; x = &minus;1. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.8206,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2022</div><br>Evaluate 23 &times; 54 (mod 7)",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "correctAnswer": 1,
+      "explanation": "23 &times; 54 = 1242<br>1242 &divide; 7 = 177 remainder 3<br>1242 &equiv; 3 (mod 7). Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.9507,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2022</div><br>If a = 3 and b = &minus;7, find the value of <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5b + (a + b)<sup>2</sup></span><span style='display:block;padding:0 .35em;'>(a &minus; b)<sup>2</sup></span></span>",
+      "options": [
+        "0.51",
+        "0.91",
+        "&minus;0.19",
+        "&minus;0.51"
+      ],
+      "correctAnswer": 2,
+      "explanation": "a = 3, b = &minus;7<br>Numerator: 5(&minus;7) + (3 &minus; 7)<sup>2</sup> = &minus;35 + 16 = &minus;19<br>Denominator: (3 &minus; (&minus;7))<sup>2</sup> = 10<sup>2</sup> = 100<br>Value = &minus;19/100 = &minus;0.19. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.516,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2022</div><br>Mary has $3.00 more than Ben but $5.00 less than Jane. If Mary has $x, how much do Jane and Ben have altogether?",
+      "options": [
+        "$(2x &minus; 8)",
+        "$(2x + 8)",
+        "$(2x &minus; 2)",
+        "$(2x + 2)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Mary = x<br>Ben = x &minus; 3<br>Jane = x + 5<br>Jane + Ben = (x + 5) + (x &minus; 3) = 2x + 2. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798386328621.5444,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2022</div><br>Find the value of x such that <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>x</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>3x</span></span> &minus; <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>6x</span></span> + 1 = 0",
+      "options": [
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>6</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>4</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&minus;3</span><span style='display:block;padding:0 .35em;'>2</span></span>",
+        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&minus;7</span><span style='display:block;padding:0 .35em;'>6</span></span>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "LCM = 6x<br>(6 + 8 &minus; 5 + 6x)/(6x) = 0<br>(9 + 6x)/(6x) = 0 &rArr; 9 + 6x = 0<br>6x = &minus;9 &rArr; x = &minus;3/2. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
