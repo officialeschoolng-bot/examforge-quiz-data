@@ -3,7 +3,7 @@
   "title": "UTME MATHEMATICS - FUNCTIONS AND RELATIONS, POLYNOMIALS, ALGEBRAIC PROCESSES, MODULAR ARITHMETIC",
   "subject": "Mathematics",
   "description": "",
-  "totalQuestions": 32,
+  "totalQuestions": 40,
   "defaultTimePerQuestion": 60,
   "settings": {
     "canChangeTime": false,
@@ -270,34 +270,6 @@
       "points": 1
     },
     {
-      "id": 1798386328621.9324,
-      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2000</div><br>Simplify <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>x &minus; 3</span></span> &minus; <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>3(x &minus; 1)</span><span style='display:block;padding:0 .35em;'>x<sup>2</sup> &minus; 9</span></span>",
-      "options": [
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x &minus; 1</span><span style='display:block;padding:0 .35em;'>x &minus; 3</span></span>",
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>&minus;2</span><span style='display:block;padding:0 .35em;'>x + 3</span></span>",
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x &minus; 1</span><span style='display:block;padding:0 .35em;'>x + 3</span></span>",
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4x</span><span style='display:block;padding:0 .35em;'>x<sup>2</sup> &minus; 9</span></span>"
-      ],
-      "correctAnswer": 1,
-      "explanation": "1/(x &minus; 3) &minus; 3(x &minus; 1)/[(x &minus; 3)(x + 3)]<br>= [x + 3 &minus; 3x + 3]/[(x &minus; 3)(x + 3)]<br>= (&minus;2x + 6)/[(x &minus; 3)(x + 3)] = &minus;2(x &minus; 3)/[(x &minus; 3)(x + 3)] = &minus;2/(x + 3). Correct option: <b>B</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
-      "id": 1798386328621.9724,
-      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2000</div><br>Make t the subject of formula k = m&radic;(<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>t &minus; p</span><span style='display:block;padding:0 .35em;'>r</span></span>)",
-      "options": [
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>rk<sup>2</sup> + p</span><span style='display:block;padding:0 .35em;'>m<sup>2</sup></span></span>",
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>rk<sup>2</sup> + pm<sup>2</sup></span><span style='display:block;padding:0 .35em;'>m<sup>2</sup></span></span>",
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>rk<sup>2</sup> &minus; p</span><span style='display:block;padding:0 .35em;'>m<sup>2</sup></span></span>",
-        "<span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>rk<sup>2</sup> &minus; p<sup>2</sup></span><span style='display:block;padding:0 .35em;'>m<sup>2</sup></span></span>"
-      ],
-      "correctAnswer": 1,
-      "explanation": "k/m = &radic;((t &minus; p)/r)<br>Square: k<sup>2</sup>/m<sup>2</sup> = (t &minus; p)/r<br>rk<sup>2</sup>/m<sup>2</sup> = t &minus; p<br>t = p + rk<sup>2</sup>/m<sup>2</sup> = (pm<sup>2</sup> + rk<sup>2</sup>)/m<sup>2</sup>. Correct option: <b>B</b>.",
-      "difficulty": "easy",
-      "points": 1
-    },
-    {
       "id": 1798386328621.8662,
       "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>WAEC 2000</div><br>Find the value of x such that the expression <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>1</span><span style='display:block;padding:0 .35em;'>x</span></span> + <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>4</span><span style='display:block;padding:0 .35em;'>3x</span></span> &minus; <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>5</span><span style='display:block;padding:0 .35em;'>6x</span></span> + 1 equals zero",
       "options": [
@@ -462,6 +434,146 @@
       ],
       "correctAnswer": 2,
       "explanation": "LCM = 6x<br>(6 + 8 &minus; 5 + 6x)/(6x) = 0<br>(9 + 6x)/(6x) = 0 &rArr; 9 + 6x = 0<br>6x = &minus;9 &rArr; x = &minus;3/2. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798387057243.5713,
+      "question": "Evaluate 7 + 5 (mod 3)",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "7 + 5 = 12. 12 &divide; 3 = 4 remainder 0. Therefore 7 + 5 &equiv; <b>0 (mod 3)</b>. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798387057243.8853,
+      "question": "Find the remainder when 29 is divided by 6",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctAnswer": 2,
+      "explanation": "29 = 6 &times; 4 + 5. The remainder is <b>5</b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798387057243.321,
+      "question": "Solve 2x &equiv; 4 (mod 5) for x in {0, 1, 2, 3, 4}",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Test x = 2: 2 &times; 2 = 4 &equiv; 4 (mod 5). So <b>x = 2</b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798387057243.3416,
+      "question": "Evaluate 3 &times; 4 (mod 5)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "3 &times; 4 = 12. 12 &divide; 5 = 2 remainder 2. So 3 &times; 4 &equiv; <b>2 (mod 5)</b>. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798387057243.855,
+      "question": "What is 10 mod 4?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctAnswer": 2,
+      "explanation": "10 &divide; 4 = 2 remainder 2. Therefore 10 mod 4 = <b>2</b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798387057243.1738,
+      "question": "Solve 3x + 5 = 20",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctAnswer": 2,
+      "explanation": "3x = 20 &minus; 5 = 15<br>x = 15 &divide; 3 = <b>5</b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798387057243.3152,
+      "question": "Solve 2x &minus; 7 = 11",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correctAnswer": 2,
+      "explanation": "2x = 11 + 7 = 18<br>x = 18 &divide; 2 = <b>9</b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798387057243.9312,
+      "question": "Solve <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>x</span><span style='display:block;padding:0 .35em;'>4</span></span> = 6",
+      "options": [
+        "18",
+        "20",
+        "24",
+        "28"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Multiply both sides by 4:<br>x = 6 &times; 4 = <b>24</b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798387057243.9614,
+      "question": "Solve 5x = 45",
+      "options": [
+        "5",
+        "7",
+        "8",
+        "9"
+      ],
+      "correctAnswer": 3,
+      "explanation": "x = 45 &divide; 5 = <b>9</b>. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798387057243.3154,
+      "question": "Solve 2(x + 3) = 14",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Divide both sides by 2: x + 3 = 7<br>x = 7 &minus; 3 = <b>4</b>. Correct option: <b>C</b>.",
       "difficulty": "easy",
       "points": 1
     }
