@@ -3,16 +3,802 @@
   "title": "UTME PHYSICS - PARTICLE NATURE OF MATTER, ELASTICITY, FLUIDS AT REST AND IN MOTION, HARVESTING OF SOLAR ENERGY 2",
   "subject": "Physics",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 56,
+  "defaultTimePerQuestion": 45,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
     "canRetake": true,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": false,
+    "defaultTimePerQuestion": 45
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1798448785489.2515,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2008</div><br>A spring of force constant 500 Nm<sup>-1</sup> is compressed such that its length shortens by 5cm. The energy stored in the spring is?",
+      "options": [
+        "0.625 J",
+        "6.250 J",
+        "62.500 J",
+        "625.000 J"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Energy stored in a spring = 1/2 K e<sup>2</sup> = 1/2 &times; 500 &times; (0.05)<sup>2</sup> = <b>0.625 J</b>. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.4316,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2008</div><br>In the hare's apparatus, water rises to a height of 26.5 cm in one limb. If a liquid rises to a height of 20.4 cm in the other limb, what is the relative density of the liquid?",
+      "options": [
+        "0.8",
+        "1.1",
+        "1.2",
+        "1.3"
+      ],
+      "correctAnswer": 3,
+      "explanation": "h<sub>l</sub>&rho;<sub>l</sub> = h<sub>w</sub>&rho;<sub>w</sub><br>&rho;<sub>l</sub>/&rho;<sub>w</sub> = h<sub>w</sub>/h<sub>l</sub> = 26.5/20.4 &asymp; 1.299 &asymp; <b>1.3</b>. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.3794,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2008</div><br>An empty density bottle weighs 2 N. If it weighs 5 N when filled with water and 4 N when filled with olive oil, the relative density of olive oil is?",
+      "options": [
+        "1/3",
+        "2/3",
+        "1/5",
+        "2/5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Relative density = weight of oil / weight of equal volume of water = (4 &minus; 2)/(5 &minus; 2) = <b>2/3</b>. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.2402,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2008</div><br>I. Total internal reflection of light.<br>II. Conservation of light energy.<br>III. Relative motion of the earth, sun and moon.<br>IV. Rectilinear propagation of light.<br>Which of the above is a phenomenon of total solar eclipse?",
+      "options": [
+        "I and IV only",
+        "II and IV only",
+        "I and III only",
+        "III and IV only"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A solar eclipse occurs due to the rectilinear propagation of light and the relative motion of the earth, sun and moon. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.084,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br>I. Density of the liquid.<br>II. Acceleration due to gravity.<br>III. Type of container of the liquid.<br>IV. The constituents of the liquid.<br>Which of the above conditions will NOT affect the pressure of fluid?",
+      "options": [
+        "I and III only",
+        "II and III only",
+        "III and IV only",
+        "I and II only"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Pressure in a fluid is given by P = h&rho;g. It depends on height, density and acceleration due to gravity. It is independent of the type of container and the constituents of the liquid. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.6074,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br>If a load of 10N stretched a cord by 1.2cm, what is the total work done?",
+      "options": [
+        "6.0 &times; 10<sup>-2</sup> J",
+        "7.6 &times; 10<sup>-2</sup> J",
+        "1.8 &times; 10<sup>-2</sup> J",
+        "6.6 &times; 10<sup>-2</sup> J"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Work done on a stretched cord = average force &times; extension = 1/2 &times; 10 &times; 0.012 = <b>6.0 &times; 10<sup>-2</sup> J</b>. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.1052,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br>At 4&deg;C, the volume of a fixed mass of water is?",
+      "options": [
+        "constant",
+        "minimum",
+        "maximum",
+        "zero"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Due to anomalous expansion, water contracts when heated from 0&deg;C to 4&deg;C. Thus its volume is least at 4&deg;C. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.7842,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br>It is observed that water will wet a clean glass because the?",
+      "options": [
+        "cohesion of water to glass is stronger than the cohesion of water molecules",
+        "adhesion of water molecules is weaker than the cohesion of water to glass",
+        "cohesion of water to glass is weaker than the cohesion of water molecules",
+        "adhesion of water molecules is stronger than the cohesion of water molecules"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Water wets clean glass when the adhesion between water molecules and glass is greater than the cohesion between water molecules. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.1895,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br>The terminal velocity of a ball-bearing falling through a viscous fluid is reached when the?",
+      "options": [
+        "upthrust is equal to the weight of the ball",
+        "ball accelerates uniformly",
+        "upthrust is equal to the velocity of the ball",
+        "velocity is uniform"
+      ],
+      "correctAnswer": 3,
+      "explanation": "At terminal velocity, acceleration is zero, so the velocity is uniform. Weight is balanced by upthrust plus viscous drag. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.9893,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br><div style='max-width:320px;color:currentColor;margin:10px auto;'><svg viewBox='0 0 320 220' width='100%' style='display:block;overflow:visible;'><line x1='40' y1='180' x2='280' y2='180' stroke='currentColor' stroke-width='2'/><line x1='40' y1='180' x2='40' y2='30' stroke='currentColor' stroke-width='2'/><line x1='40' y1='180' x2='240' y2='60' stroke='currentColor' stroke-width='2.5'/><text x='20' y='45' font-family='Georgia,serif' font-size='13' fill='currentColor'>F</text><text x='285' y='185' font-family='Georgia,serif' font-size='13' fill='currentColor'>X</text><text x='235' y='55' font-family='Georgia,serif' font-size='12' fill='currentColor'>80</text><text x='245' y='195' font-family='Georgia,serif' font-size='12' fill='currentColor'>4</text></svg></div>The diagram above represents the graph of the force F applied in stretching a spiral spring against the corresponding extension X. The force constant of the spring is?",
+      "options": [
+        "20 Nm<sup>-1</sup>",
+        "40 Nm<sup>-1</sup>",
+        "30 Nm<sup>-1</sup>",
+        "10 Nm<sup>-1</sup>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "F = Ke (Hooke's law). K = F/e = 80/4 = <b>20 Nm<sup>-1</sup></b>. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.1458,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2010</div><br>If a wire 30 cm long is extended to 30.5 cm by a force of 300 N, find the strain energy of the wire.",
+      "options": [
+        "0.75 J",
+        "7.50 J",
+        "75.00 J",
+        "750.00 J"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Strain energy = average force &times; extension = 1/2 &times; 300 &times; (30.5 &minus; 30.0) &times; 10<sup>-2</sup> = <b>0.75 J</b>. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.6047,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2010</div><br>In a hydraulic press, the pump piston exerts a pressure of 100 Pa on the liquid. What force is exerted in the second piston of cross-sectional area 3 m<sup>2</sup>?",
+      "options": [
+        "300 N",
+        "200 N",
+        "150 N",
+        "100 N"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Thrust = pressure &times; area = 100 &times; 3 = <b>300 N</b>. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.4795,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2010</div><br>The accurate measurement of the relative density of a substance in its powdered form is done with a beam balance and?",
+      "options": [
+        "a density bottle",
+        "an eureka can",
+        "a pipette",
+        "a burette"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A density bottle is used to determine the mass of the substance and the mass of an equal volume of water, with a beam balance. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.8928,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2010</div><br>A hydrometer is an instrument used in measuring?",
+      "options": [
+        "vapour pressure of a fluid",
+        "density of liquid",
+        "relative humidity of a liquid",
+        "relative density of a liquid"
+      ],
+      "correctAnswer": 3,
+      "explanation": "A hydrometer is used to measure the relative density of a liquid. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.693,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2010</div><br>The density of a certain oil on frying becomes 0.4 kgm<sup>-3</sup> with the volume of 20m<sup>3</sup>. What will be its initial volume when its initial density is 0.8 kgm<sup>-3</sup> assuming no loss of oil due to spillage?",
+      "options": [
+        "12m<sup>3</sup>",
+        "10m<sup>3</sup>",
+        "8m<sup>3</sup>",
+        "5m<sup>3</sup>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Mass = density &times; volume = 0.4 &times; 20 = 8 kg.<br>Initial volume = mass / initial density = 8/0.8 = <b>10m<sup>3</sup></b>. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.0645,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2011</div><br>An object weighs 22 kg in water and 30kg in air. What is the upthrust exerted by the liquid on the object? [g = 10 ms<sup>-2</sup>]",
+      "options": [
+        "50 N",
+        "520 N",
+        "220 N",
+        "80 N"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Upthrust = weight in air &minus; weight in liquid = 30 &times; 10 &minus; 22 &times; 10 = 300 &minus; 220 = <b>80 N</b>. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.7988,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2012</div><br>A balloon whose volume is 300m<sup>3</sup> is filled with hydrogen. If the density of air is 1.3 kgm<sup>-3</sup>, find the upthrust on the balloon. [g = 10ms<sup>-2</sup>]",
+      "options": [
+        "3000N",
+        "3800N",
+        "3900N",
+        "4200N"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Upthrust = &rho;Vg = 1.3 &times; 300 &times; 10 = <b>3900 N</b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.6475,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2012</div><br>I. It is a rapid, constant and irregular motion of tiny particles.<br>II. It gives evidence that tiny particles of matter called molecules exist.<br>III. It takes place only in gases.<br>IV. It gives evidence that molecules are in a constant state of random motion.<br>Which of the combinations above is correct about Brownian motion?",
+      "options": [
+        "I, II and III only",
+        "II, III and IV only",
+        "I, III and IV only",
+        "I, II and IV only"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Brownian motion occurs in both liquids and gases, so III is incorrect. Statements I, II and IV are correct. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.511,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2013</div><br>The particle nature of light is demonstrated by the",
+      "options": [
+        "photoelectric effect",
+        "speed of light",
+        "colours of light",
+        "diffraction of light"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The photoelectric effect demonstrates the particle nature of light. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.1082,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2015</div><br>In an elastic collision<br>I. Energy is conserved<br>II. Energy is decreased<br>III. Energy is increased<br>IV. Linear momentum conserved",
+      "options": [
+        "I only",
+        "I and IV only",
+        "II only",
+        "III only"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In an elastic collision, both kinetic energy and linear momentum are conserved. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.2246,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2015</div><br>A body floats in fluid when it …………",
+      "options": [
+        "displaces its own volume of the liquid",
+        "displaces its own weight of the fluid",
+        "displaces its own density of the fluid",
+        "is no longer subjected to gravity"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The principle of floatation states that a floating body displaces its own weight of the fluid in which it floats. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.4065,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2015</div><br>What is the S.I unit of relative density?",
+      "options": [
+        "kg m<sup>-2</sup>",
+        "kg m<sup>2</sup>",
+        "kg cm<sup>3</sup>",
+        "has no S.I unit"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Relative density is a ratio of two densities and therefore has no S.I unit. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.3445,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2015</div><br>In an inelastic collision<br>I. Energy is conserved<br>II. Energy is decreased<br>III. Energy is increased<br>IV. Linear momentum conserved",
+      "options": [
+        "I only",
+        "II and IV only",
+        "II only",
+        "III only"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In an inelastic collision, linear momentum is conserved but kinetic energy decreases. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.6636,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2016</div><br>The relative density of a liquid is the ratio of the",
+      "options": [
+        "mass of water to the mass of an equal volume of liquid",
+        "upthrust in the liquid to the upthrust in water",
+        "density of water to the density of the liquid",
+        "upthrust in water to the upthrust in the liquid"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Relative density of a liquid = upthrust in the liquid / upthrust in water for the same volume. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.6216,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2016</div><br>A body which weighs 50N in air displaces 3.7kg of water when partially immersed in water. Calculate the upthrust on the body?",
+      "options": [
+        "8.7N",
+        "37.0N",
+        "87.0N",
+        "13.0N"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Upthrust = weight of water displaced = 3.7 &times; 10 = <b>37 N</b>. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.8352,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2017</div><br>Calculate the upthrust on an object of volume 50cm<sup>3</sup> which is immersed in a liquid of density 10<sup>3</sup> kgm<sup>-3</sup>. [g = 10ms<sup>-2</sup>]",
+      "options": [
+        "0.8N",
+        "2.5N",
+        "0.5N",
+        "1.0N"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Volume = 50 &times; 10<sup>-6</sup> m<sup>3</sup>. Mass of liquid displaced = 10<sup>3</sup> &times; 50 &times; 10<sup>-6</sup> = 0.05 kg. Upthrust = mg = 0.05 &times; 10 = <b>0.5 N</b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.8984,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2017</div><br>The instrument to measure the relative density of liquid is",
+      "options": [
+        "thermometer",
+        "hydrometer",
+        "spring balance",
+        "beaker"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A hydrometer is used to measure the relative density of a liquid. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.0684,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2018</div><br>A solid cube of side 50cm and mass 75kg floats in a liquid with 1/3 of its height above the liquid surface. The relative density of the liquid is?",
+      "options": [
+        "0.33",
+        "0.50",
+        "0.67",
+        "0.90"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Volume of liquid displaced = 2/3 &times; (0.5)<sup>3</sup> = 0.0833 m<sup>3</sup>. Density of liquid = mass/volume = 75/0.0833 = 900 kgm<sup>-3</sup>. Relative density = 900/1000 = <b>0.9</b>. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.3486,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2018</div><br>An object weighs 30N in air and 21N in water. The weight of the object when completely immersed in a liquid of relative density 1.4 is",
+      "options": [
+        "25.2N",
+        "17.4N",
+        "12.6N",
+        "9.0N"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Upthrust in water = 30 &minus; 21 = 9N. Upthrust in liquid = 1.4 &times; 9 = 12.6N. Apparent weight = 30 &minus; 12.6 = <b>17.4 N</b>. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.3154,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2018</div><br>A solid weighs 45N and 15N respectively in air and water. Determine the relative density of the solid.",
+      "options": [
+        "0.33",
+        "0.50",
+        "1.50",
+        "3.00"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Relative density = weight in air / (weight in air &minus; weight in water) = 45/(45 &minus; 15) = 45/30 = <b>1.50</b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.92,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2019</div><br>In sunlight, a blue flower looks blue because we see the flower by the light it",
+      "options": [
+        "receives from our eyes",
+        "disperses",
+        "absorbed",
+        "reflect"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The colour of an object is the colour of light it reflects. A blue flower reflects blue light. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.6055,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2021</div><br>If the stress on a wire is 10<sup>7</sup> Nm<sup>-2</sup> and the wire is stretched from its original length of 10.00m to 10.05m, the Young's modulus of the wire is?",
+      "options": [
+        "5.0 &times; 10<sup>-4</sup> Nm<sup>-2</sup>",
+        "5.0 &times; 10<sup>-5</sup> Nm<sup>-2</sup>",
+        "2.0 &times; 10<sup>-8</sup> Nm<sup>-2</sup>",
+        "2.0 &times; 10<sup>9</sup> Nm<sup>-2</sup>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Strain = e/L = (10.05 &minus; 10.00)/10.00 = 0.005. Young's modulus = stress/strain = 10<sup>7</sup>/0.005 = <b>2.0 &times; 10<sup>9</sup> Nm<sup>-2</sup></b>. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.0974,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2021</div><br>A solid weighs 10.00N in air, 6N when fully immersed in water, and 7.0N when fully immersed in a liquid X. Calculate the relative density of liquid X.",
+      "options": [
+        "5/3",
+        "4/3",
+        "3/4",
+        "7/10"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Relative density = (weight in air &minus; weight in liquid X)/(weight in air &minus; weight in water) = (10 &minus; 7)/(10 &minus; 6) = 3/4. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.0266,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2021</div><br>When the temperature of a liquid increases, its surface tension",
+      "options": [
+        "decreases",
+        "increases",
+        "remains constant",
+        "increases then decreases"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Surface tension decreases with increasing temperature. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.6675,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2022</div><br>The potential energy in an elastic string of force constant k, which has an extension X is?",
+      "options": [
+        "kX",
+        "KX<sup>2</sup>",
+        "&frac12;KX<sup>2</sup>",
+        "&frac12;K"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Elastic potential energy = 1/2 kx<sup>2</sup>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.9683,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br>A wire of radius 0.2 mm is extended by 0.5% of its length when supported by a load of 1.5 kg. Determine the Young's modulus for the material of the wire. [Take g = 10 ms<sup>-2</sup>]",
+      "options": [
+        "2.4 &times; 10<sup>10</sup> Nm<sup>-2</sup>",
+        "1.5 &times; 10<sup>10</sup> Nm<sup>-2</sup>",
+        "2.4 &times; 10<sup>9</sup> Nm<sup>-2</sup>",
+        "1.3 &times; 10<sup>10</sup> Nm<sup>-2</sup>"
+      ],
+      "correctAnswer": 0,
+      "explanation": "r = 0.2 mm = 2 &times; 10<sup>-4</sup> m. A = &pi;r<sup>2</sup> &asymp; 1.26 &times; 10<sup>-7</sup> m<sup>2</sup>. Strain = 0.005. F = mg = 15N. Y = F/(A &times; strain) &asymp; <b>2.4 &times; 10<sup>10</sup> Nm<sup>-2</sup></b>. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.0159,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br>A relative density bottle has a mass of 19 g when empty. When it is completely filled with water, its mass is 66 g. What will be its mass if completely filled with alcohol of relative density 0.8?",
+      "options": [
+        "47 g",
+        "52.8 g",
+        "37.6 g",
+        "56.6 g"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Mass of water = 66 &minus; 19 = 47g. Mass of alcohol = 0.8 &times; 47 = 37.6g. Total mass = 19 + 37.6 = <b>56.6 g</b>. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.5403,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br>Which of the following liquids has the highest surface tension?",
+      "options": [
+        "Soapy water",
+        "Water",
+        "Mercury",
+        "Oil"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Mercury has the highest surface tension among the options due to strong cohesive forces between its atoms. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.1465,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2023</div><br>When a water droplet is placed on a freshly cut piece of wood, it spreads out to form a thin layer because the wood is",
+      "options": [
+        "not at equilibrium with the water",
+        "cohesive to water",
+        "at equilibrium with the water",
+        "adhesive to water"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The wood is adhesive to water. Adhesive forces between water and wood are stronger than cohesive forces between water molecules, so the droplet spreads. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.3975,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>The stress experienced by a wire of diameter <span style='display:inline-block;text-align:center;vertical-align:middle;'><span style='display:block;border-bottom:1.5px solid currentColor;padding:0 .35em;'>y</span><span style='display:block;padding:0 .35em;'>&pi;</span></span> m loaded by a weight y<sup>2</sup> N is",
+      "options": [
+        "&pi; Nm<sup>-2</sup>",
+        "2&pi; Nm<sup>-2</sup>",
+        "4&pi; Nm<sup>-2</sup>",
+        "8&pi; Nm<sup>-2</sup>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Stress = force/area. Diameter = y/&pi;, so r = y/(2&pi;). Area = &pi;r<sup>2</sup> = y<sup>2</sup>/(4&pi;). Stress = y<sup>2</sup> &divide; [y<sup>2</sup>/(4&pi;)] = <b>4&pi; Nm<sup>-2</sup></b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.6577,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>Rainbow is formed when sunlight undergoes",
+      "options": [
+        "reflection",
+        "refraction",
+        "dispersion",
+        "diffraction"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A rainbow is formed by the dispersion of sunlight by spherical raindrops. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.4702,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>A solid cube of aluminum is 1.5cm on each edge. The density of aluminum is 2700kgm<sup>-3</sup>. Find the mass of the cube.",
+      "options": [
+        "7.5g",
+        "9.1g",
+        "12.0g",
+        "15.0g"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Volume = 1.5<sup>3</sup> = 3.375 cm<sup>3</sup>. Density = 2700 kgm<sup>-3</sup> = 2.7 gcm<sup>-3</sup>. Mass = 2.7 &times; 3.375 = 9.1125g &asymp; <b>9.1 g</b>. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.1272,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>In a solar panel, solar beam is concentrated by using",
+      "options": [
+        "Concave mirror",
+        "Convex mirror",
+        "Plane mirror",
+        "Triangular mirror"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Concave mirrors focus sunlight onto a specific area, increasing intensity. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.793,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>The dimension of Young's modulus, E is given by",
+      "options": [
+        "MLT<sup>-1</sup>",
+        "MT<sup>-2</sup>",
+        "ML<sup>-1</sup>T<sup>-2</sup>",
+        "M<sup>-1</sup>T"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Young's modulus = stress/strain. Stress = force/area = MLT<sup>-2</sup>/L<sup>2</sup> = ML<sup>-1</sup>T<sup>-2</sup>. Strain is dimensionless. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.5095,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>The property by which a material returns to its original shape after the removal of force is called",
+      "options": [
+        "Elasticity",
+        "Ductility",
+        "Malleability",
+        "Plasticity"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Elasticity is the ability of a material to regain its original shape and size after the distorting force is removed. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.5598,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>A hydrometer of mass y kg and volume 2y &times; 10<sup>-5</sup>m<sup>3</sup> floats in a fluid with 20% of its volume above the fluid. What is the density of the fluid?",
+      "options": [
+        "6.22 &times; 10<sup>4</sup> kgm<sup>-3</sup>",
+        "6.23 &times; 10<sup>4</sup> kgm<sup>-3</sup>",
+        "6.24 &times; 10<sup>4</sup> kgm<sup>-3</sup>",
+        "6.25 &times; 10<sup>4</sup> kgm<sup>-3</sup>"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Submerged volume = 80% of total = 0.8 &times; 2y &times; 10<sup>-5</sup> = 1.6y &times; 10<sup>-5</sup>. Density = mass/submerged volume = y/(1.6y &times; 10<sup>-5</sup>) = <b>6.25 &times; 10<sup>4</sup> kgm<sup>-3</sup></b>. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.9631,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>In a Hare's apparatus, the height of water and a liquid X are 0.3m and 0.5m respectively. The relative density of X is?",
+      "options": [
+        "0.4",
+        "0.6",
+        "1.7",
+        "2.0"
+      ],
+      "correctAnswer": 1,
+      "explanation": "For Hare's apparatus, relative density = height of water / height of liquid = 0.3/0.5 = <b>0.6</b>. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.414,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>Calculate the upthrust on a spherical ball of volume 4.2 &times; 10<sup>-4</sup>m<sup>3</sup> when totally immersed in a liquid of density 1028kgm<sup>-3</sup>",
+      "options": [
+        "5.2N",
+        "4.3N",
+        "3.0N",
+        "2.4N"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Upthrust = &rho;Vg = 1028 &times; 4.2 &times; 10<sup>-4</sup> &times; 10 &asymp; <b>4.3 N</b>. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.6982,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br><div style='max-width:300px;color:currentColor;margin:10px auto;'><svg viewBox='0 0 300 200' width='100%' style='display:block;overflow:visible;'><path d='M 60 160 L 60 60 L 100 60 L 100 160' fill='none' stroke='currentColor' stroke-width='2.4'/><path d='M 200 160 L 200 30 L 240 30 L 240 160' fill='none' stroke='currentColor' stroke-width='2.4'/><path d='M 60 160 Q 150 190 240 160' fill='none' stroke='currentColor' stroke-width='2.4'/><text x='45' y='55' font-family='Georgia,serif' font-size='12' fill='currentColor'>7.1</text><text x='248' y='28' font-family='Georgia,serif' font-size='12' fill='currentColor'>14.2</text><text x='55' y='180' font-family='Georgia,serif' font-size='12' fill='currentColor'>Methanol</text><text x='205' y='180' font-family='Georgia,serif' font-size='12' fill='currentColor'>X</text></svg></div>Using the diagram above, calculate the relative density of X, if the density of methanol is 800kgm<sup>-3</sup>",
+      "options": [
+        "0.8",
+        "0.5",
+        "1.5",
+        "2.5"
+      ],
+      "correctAnswer": 1,
+      "explanation": "At equilibrium, &rho;<sub>m</sub>h<sub>m</sub> = &rho;<sub>x</sub>h<sub>x</sub>. &rho;<sub>x</sub> = 800 &times; 7.1/14.2 = 400 kgm<sup>-3</sup>. Relative density of X with respect to methanol = 400/800 = <b>0.5</b>. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.6958,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>The force of attraction between molecules of the same substance is",
+      "options": [
+        "cohesion",
+        "capillarity",
+        "adhesion",
+        "surface tension"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The force of attraction between molecules of the same substance is cohesion. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.8716,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2024</div><br>A force of 10N extends a spring of natural length 1m by 0.02m. Calculate the length of the spring when the applied force is 40N.",
+      "options": [
+        "0.08m",
+        "0.09m",
+        "1.08m",
+        "1.80m"
+      ],
+      "correctAnswer": 2,
+      "explanation": "F<sub>1</sub>/e<sub>1</sub> = F<sub>2</sub>/e<sub>2</sub><br>10/0.02 = 40/e<sub>2</sub> &rArr; e<sub>2</sub> = 0.08m.<br>New length = 1 + 0.08 = <b>1.08 m</b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.3528,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br>A hydraulic press consists of two cylinders of cross-sectional radius r<sub>1</sub> and r<sub>2</sub>. If a force of 200N applied to the smaller piston (r<sub>1</sub>) causes a force of 3200N to be transmitted onto the larger piston (r<sub>2</sub>), the ratio r<sub>1</sub>:r<sub>2</sub> is?",
+      "options": [
+        "1:4",
+        "1:2",
+        "1:8",
+        "1:16"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Pressure is equal: F<sub>1</sub>/r<sub>1</sub><sup>2</sup> = F<sub>2</sub>/r<sub>2</sub><sup>2</sup>.<br>(r<sub>2</sub>/r<sub>1</sub>)<sup>2</sup> = 3200/200 = 16 &rArr; r<sub>2</sub>/r<sub>1</sub> = 4.<br>Thus r<sub>1</sub>:r<sub>2</sub> = <b>1:4</b>. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.349,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br>A wooden block of relative density 0.4 floats in a liquid of density 1600 kg m<sup>-3</sup>. What fraction of its volume is immersed?",
+      "options": [
+        "0.15",
+        "0.10",
+        "0.25",
+        "0.20"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Density of block = 0.4 &times; 1000 = 400 kgm<sup>-3</sup>.<br>Fraction immersed = density of block / density of liquid = 400/1600 = <b>0.25</b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.2556,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br>The operation of a photovoltaic cell is possible by the action of",
+      "options": [
+        "Semi-conductor",
+        "Conductors",
+        "Chemical",
+        "Insulators"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Photovoltaic cells use semiconductor materials such as silicon to convert sunlight into electricity. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.8088,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br><div style='max-width:320px;color:currentColor;margin:10px auto;'><svg viewBox='0 0 320 200' width='100%' style='display:block;overflow:visible;'><rect x='120' y='70' width='80' height='50' fill='rgba(128,128,128,0.2)' stroke='currentColor' stroke-width='2'/><text x='160' y='100' text-anchor='middle' font-family='Georgia,serif' font-size='13' font-weight='bold' fill='currentColor'>10 kg</text><line x1='160' y1='125' x2='160' y2='180' stroke='currentColor' stroke-width='2'/><polygon points='154,170 160,185 166,170' fill='currentColor'/><text x='170' y='175' font-family='Georgia,serif' font-size='12' fill='currentColor'>W = 100 N</text><line x1='160' y1='65' x2='160' y2='20' stroke='currentColor' stroke-width='2'/><polygon points='154,30 160,15 166,30' fill='currentColor'/><text x='170' y='25' font-family='Georgia,serif' font-size='12' fill='currentColor'>U = 10 N</text><text x='230' y='105' font-family='Georgia,serif' font-size='12' fill='currentColor'>drag = 15 N</text></svg></div>The acceleration of the body given above (upthrust = 10N) is?",
+      "options": [
+        "10.0 m/s<sup>2</sup>",
+        "20.0 m/s<sup>2</sup>",
+        "7.5 m/s<sup>2</sup>",
+        "6.8 m/s<sup>2</sup>"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Net force = weight &minus; upthrust &minus; viscous drag = 100 &minus; 10 &minus; 15 = 75 N.<br>Acceleration = F<sub>net</sub>/m = 75/10 = <b>7.5 m/s<sup>2</sup></b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798448785489.1646,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2025</div><br>When a spiral spring is compressed by an external force of 200 N, it stores 0.16 J of energy. What amount of energy will it store when compressed by an external force of 700 N?",
+      "options": [
+        "1.12J",
+        "0.48J",
+        "1.96J",
+        "0.84J"
+      ],
+      "correctAnswer": 2,
+      "explanation": "For the same spring, E &prop; F<sup>2</sup>.<br>E<sub>2</sub> = 0.16 &times; (700/200)<sup>2</sup> = 0.16 &times; 12.25 = <b>1.96 J</b>. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
