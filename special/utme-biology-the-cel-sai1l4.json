@@ -3,16 +3,729 @@
   "title": "UTME BIOLOGY - THE CELL, THE CELL AND ITS ENVIRONMENT",
   "subject": "Biology",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 50,
+  "defaultTimePerQuestion": 30,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
     "canRetake": true,
     "passMark": 50,
-    "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleQuestions": true,
+    "shuffleOptions": false,
+    "defaultTimePerQuestion": 30
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1798634191078.114,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1978</div><br>The following events take place during conjugation in <i>Spirogyra</i>:<br>1. The protoplasm of each conjugating cell separates from the cell wall to form a gamete; the gamete of one filament passes through the conjugation tube to meet the gamete of the other filament.<br>2. The zygote soon becomes surrounded by a thick brown wall to become a zygospore which bursts after a short rest and germinates to produce a new filament.<br>3. The nuclei of the gametes fuse to form a zygote.<br>4. The protuberances meet and where they touch the cell wall disappears so that a conjugation tube joining the two cells is formed.<br>5. Protuberances appear on the wall of the cells of two filaments of <i>Spirogyra</i> lying side by side opposite one another.<br>What is the correct sequence in which the above events occur?",
+      "options": [
+        "1,2,3,4,5",
+        "1,2,4,5,3",
+        "3,4,5,2,1",
+        "5,4,1,3,2",
+        "5,4,3,1,2"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The correct sequence is:<br>5. Protuberances appear on opposite cells.<br>4. They meet and form a conjugation tube.<br>1. Protoplasm forms gametes and one passes through the tube.<br>3. Nuclei fuse to form a zygote.<br>2. Thick-walled zygospore forms, rests and germinates.<br>Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.2615,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1978</div><br>Which of the following is a characteristic of an animal cell?",
+      "options": [
+        "Presence of chloroplast",
+        "Possession of cellulose cell wall",
+        "Absence of large vacuoles",
+        "Presence of large vacuoles",
+        "Presence of chromosome"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Animal cells generally lack chloroplasts and cellulose cell walls. They possess vacuoles, but these are usually small and numerous rather than one large central vacuole as in plant cells. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.154,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1979</div><br>The region of cell division in a root is",
+      "options": [
+        "Root cap",
+        "Endodermis",
+        "Xylem",
+        "Piliferous layer",
+        "Meristem"
+      ],
+      "correctAnswer": 4,
+      "explanation": "The region of active cell division in a root is the meristematic zone (apical meristem), located just behind the root cap. Correct option: <b>E</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.1333,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1979</div><br>The major function of the contractile vacuole in <i>Amoeba</i> is?",
+      "options": [
+        "to secrete enzymes to digest food particles",
+        "to store excess food materials",
+        "to excrete nitrogenous waste",
+        "to absorb water from the surrounding",
+        "to collect and expel water in the cytoplasm"
+      ],
+      "correctAnswer": 4,
+      "explanation": "The contractile vacuole is an osmoregulatory organelle. It collects excess water from the cytoplasm and expels it out of the cell, preventing the cell from bursting in hypotonic surroundings. Correct option: <b>E</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.3413,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1980</div><br>The vacuole of a plant cell is",
+      "options": [
+        "a large empty space",
+        "smaller than that of an animal cell",
+        "filled with air",
+        "an ordinary vacuum",
+        "surrounded by a membrane"
+      ],
+      "correctAnswer": 4,
+      "explanation": "A mature plant cell has a large central vacuole filled with cell sap and bounded by a membrane called the tonoplast. Correct option: <b>E</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.1045,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1981</div><br>What is the function of the contractile vacuole in <i>Paramecium</i>?",
+      "options": [
+        "Produces enzymes",
+        "Gets rid of excreta",
+        "Stores and digests food",
+        "Gets rid of excess water",
+        "Controls movement"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The contractile vacuole in <i>Paramecium</i> collects and expels excess water, helping in osmoregulation. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.1467,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1982</div><br>Which of these combinations is common to plant and animal cells?",
+      "options": [
+        "Centriole, middle lamella, golgi bodies, mitochondrion",
+        "Cytoplasm, sap, vacuole, starch grains, leucoplasts",
+        "Plasma membranes, chromosomes, mitochondria, lysosomes",
+        "Nucleus, nucleolus, cellulose cell wall, endoplasmic reticulum",
+        "Cytoplasm, centriole, cellulose cell wall, nucleolus"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Plasma membranes, chromosomes, mitochondria, and lysosomes are found in both plant and animal cells. Cell wall, chloroplast, and large central vacuole are plant features. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.3318,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1983</div><br>When a <i>Spirogyra</i> cell is immersed in a salt solution more concentrated than its cell sap, it",
+      "options": [
+        "Remains unchanged",
+        "Takes up water and bursts",
+        "Absorbs a little water",
+        "Loses water and shrivels",
+        "Becomes turgid"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The external salt solution is hypertonic to the cell sap. Water leaves the cell by osmosis, causing the cell to lose water and shrink/plasmolyse. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.6829,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1983</div><br>If an isolated living cell is left in distilled water for two hours, it is likely to",
+      "options": [
+        "lose some of its water to the surrounding water",
+        "lose all of its water to the surrounding water",
+        "reproduce by binary fission",
+        "become more turgid",
+        "die due to excess water"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Distilled water is hypotonic to the cell sap. Water enters the cell by osmosis, making it more turgid. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.0562,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1983</div><br>Which of the following will not allow osmosis to take place?",
+      "options": [
+        "Pig's bladder",
+        "Cellophane",
+        "Parchment paper",
+        "Transparent polythene",
+        "Cow's bladder"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Osmosis requires a semi-permeable membrane. Transparent polythene is impermeable to water and solutes, so it will not allow osmosis. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.951,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1984</div><br>Osmosis can be defined as the movement of",
+      "options": [
+        "Molecules from a solution of higher concentration to low concentration",
+        "Molecules from a solution of low concentration to high concentration",
+        "Water from a solution of high concentration to low concentration",
+        "Water across a semi-permeable membrane from a solution of low concentration to high concentration",
+        "Water across a semi-permeable membrane from a solution of high concentration to low concentration"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Osmosis is the movement of water molecules across a semi-permeable membrane from a region of higher water potential (lower solute concentration) to a region of lower water potential (higher solute concentration). Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.1936,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1987</div><br>The function of the endoplasmic reticulum is",
+      "options": [
+        "protein synthesis",
+        "intracellular transport of materials",
+        "digestion and destruction of foreign bodies",
+        "production of energy from glucose"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The endoplasmic reticulum provides a network of membranes for the synthesis and intracellular transport of materials, especially proteins and lipids. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.7395,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1988</div><br>The function of ribosomes in a cell is",
+      "options": [
+        "protein synthesis",
+        "starch synthesis",
+        "transport of materials",
+        "lipid storage"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Ribosomes are the sites of protein synthesis in the cell. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.0432,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1989</div><br>The irreversible life process by which new protoplasm is added to increase the size and weight of an organism can be termed",
+      "options": [
+        "anabolism",
+        "catabolism",
+        "growth",
+        "development"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Growth is an irreversible increase in size, weight, and amount of protoplasm in an organism. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.713,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1990</div><br><div style='max-width:320px;color:currentColor;margin:8px auto;'><svg viewBox='0 0 320 200' width='100%' style='display:block;overflow:visible;'><ellipse cx='160' cy='100' rx='115' ry='70' fill='none' stroke='currentColor' stroke-width='2.4'/><line x1='60' y1='100' x2='260' y2='100' stroke='currentColor' stroke-width='1.2' stroke-dasharray='4,4'/><path d='M 95 100 L 80 80 M 95 100 L 80 120' fill='none' stroke='currentColor' stroke-width='2.4'/><path d='M 225 100 L 240 80 M 225 100 L 240 120' fill='none' stroke='currentColor' stroke-width='2.4'/><circle cx='75' cy='78' r='4' fill='currentColor'/><circle cx='75' cy='122' r='4' fill='currentColor'/><circle cx='245' cy='78' r='4' fill='currentColor'/><circle cx='245' cy='122' r='4' fill='currentColor'/><text x='50' y='55' font-family='Georgia,serif' font-size='12' fill='currentColor'>pole</text><text x='250' y='55' font-family='Georgia,serif' font-size='12' fill='currentColor'>pole</text></svg></div>What stage during cell division is represented in the figure above?",
+      "options": [
+        "Prophase",
+        "Metaphase",
+        "Anaphase",
+        "Telophase"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The figure shows sister chromatids separating and moving toward opposite poles. This is anaphase. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.7568,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1991</div><br><div style='max-width:360px;color:currentColor;margin:8px auto;'><svg viewBox='0 0 360 220' width='100%' style='display:block;overflow:visible;'><ellipse cx='180' cy='110' rx='140' ry='85' fill='rgba(128,128,128,0.12)' stroke='currentColor' stroke-width='2.2'/><circle cx='180' cy='105' r='32' fill='rgba(128,128,128,0.18)' stroke='currentColor' stroke-width='2'/><text x='176' y='110' font-family='Georgia,serif' font-size='14' font-weight='bold' fill='currentColor'>1</text><path d='M 125 75 Q 150 50 180 75' fill='none' stroke='currentColor' stroke-width='2'/><text x='115' y='58' font-family='Georgia,serif' font-size='14' font-weight='bold' fill='currentColor'>2</text><path d='M 230 135 Q 260 125 275 145' fill='none' stroke='currentColor' stroke-width='2'/><text x='282' y='150' font-family='Georgia,serif' font-size='14' font-weight='bold' fill='currentColor'>3</text><ellipse cx='115' cy='145' rx='22' ry='10' fill='rgba(128,128,128,0.28)' stroke='currentColor' stroke-width='2'/><line x1='100' y1='160' x2='85' y2='178' stroke='currentColor' stroke-width='1.5'/><text x='70' y='190' font-family='Georgia,serif' font-size='14' font-weight='bold' fill='currentColor'>4</text></svg></div>Which of the following structures is associated with aerobic respiration?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Structure 4 is the mitochondrion, the organelle responsible for aerobic respiration and ATP production. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.0437,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1991</div><br>In living cells, insufficient oxygen may cause a breakdown of glucose into?",
+      "options": [
+        "fatty acids",
+        "lactic acids",
+        "glycogen",
+        "carbon dioxide"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In the absence of sufficient oxygen, glucose is broken down anaerobically in animal muscle cells to lactic acid. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.6248,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1991</div><br><div style='max-width:340px;color:currentColor;margin:8px auto;'><svg viewBox='0 0 340 170' width='100%' style='display:block;overflow:visible;'><rect x='35' y='35' width='105' height='100' fill='rgba(128,128,128,0.12)' stroke='currentColor' stroke-width='2.2'/><rect x='200' y='35' width='105' height='100' fill='rgba(128,128,128,0.22)' stroke='currentColor' stroke-width='2.2'/><line x1='170' y1='35' x2='170' y2='135' stroke='currentColor' stroke-width='2.6' stroke-dasharray='6,4'/><path d='M 145 85 L 195 85' stroke='currentColor' stroke-width='2.4'/><polygon points='188,79 200,85 188,91' fill='currentColor'/><text x='80' y='85' text-anchor='middle' font-family='Georgia,serif' font-size='15' font-weight='bold' fill='currentColor'>X</text><text x='252' y='85' text-anchor='middle' font-family='Georgia,serif' font-size='15' font-weight='bold' fill='currentColor'>Y</text><text x='170' y='152' text-anchor='middle' font-family='Georgia,serif' font-size='11' fill='currentColor'>semi-permeable membrane</text><text x='72' y='128' text-anchor='middle' font-family='Georgia,serif' font-size='11' fill='currentColor'>water</text><text x='250' y='128' text-anchor='middle' font-family='Georgia,serif' font-size='11' fill='currentColor'>solution</text></svg></div>The process by which water moves from X to Y through the semi-permeable membrane is called",
+      "options": [
+        "diffusion",
+        "osmosis",
+        "active diffusion",
+        "osmoregulation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The movement of water across a semi-permeable membrane from X to Y is osmosis. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.8115,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1992</div><br>The organelle involved in tissue respiration is the",
+      "options": [
+        "endoplasmic reticulum",
+        "ribosome",
+        "golgi body",
+        "mitochondrion"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The mitochondrion is the site of aerobic respiration and ATP production in the cell. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.1267,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1992</div><br><div style='max-width:360px;color:currentColor;margin:8px auto;'><svg viewBox='0 0 360 180' width='100%' style='display:block;overflow:visible;'><path d='M 35 95 C 35 45 125 28 225 52 C 285 68 305 105 252 135 C 185 170 65 152 35 95 Z' fill='rgba(128,128,128,0.15)' stroke='currentColor' stroke-width='2.4'/><path d='M 150 90 C 170 115 192 128 215 120' fill='none' stroke='currentColor' stroke-width='2.6'/><text x='165' y='102' font-family='Georgia,serif' font-size='15' font-weight='bold' fill='currentColor'>X</text><text x='55' y='45' font-family='Georgia,serif' font-size='12' fill='currentColor'>cilia</text></svg></div>The structure labelled X is used by the organism in the same way as man uses his?",
+      "options": [
+        "oesophagus",
+        "trachea",
+        "stomach",
+        "intestine"
+      ],
+      "correctAnswer": 0,
+      "explanation": "X is the oral groove of <i>Paramecium</i>. It sweeps food into the cell, serving a function similar to the human oesophagus in conveying food inward. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.4019,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1993</div><br>Members of the phylum Protozoa use the contractile vacuole",
+      "options": [
+        "to remove excess food",
+        "for movement",
+        "for digestion",
+        "to remove excess water"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The contractile vacuole in protozoans collects and expels excess water, functioning in osmoregulation. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.1577,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1994</div><br>The membrane surrounding the vacuole in a plant cell is called the",
+      "options": [
+        "plasmalemma",
+        "tonoplast",
+        "nuclear membrane",
+        "endoplasmic reticulum"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The tonoplast is the membrane that surrounds the plant cell vacuole. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.6536,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1994</div><br>In animals, meiosis comes",
+      "options": [
+        "after fertilization",
+        "after every mitotic division",
+        "before fertilization",
+        "before every mitotic division"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Meiosis occurs during gamete formation, which is before fertilization, reducing the chromosome number in gametes. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.0273,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1995</div><br>Which of the following organelles are likely to be present in cells that are actively respiring and photosynthesizing?",
+      "options": [
+        "Nucleolus and centrioles",
+        "Mitochondria and chloroplast",
+        "Lysosomes and ribosomes",
+        "Golgi apparatus and endoplasmic reticulum"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Actively respiring cells need many mitochondria for ATP, while photosynthesizing cells need chloroplasts for photosynthesis. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.976,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1997</div><br>During binary fission in lower organisms, the nucleus is known to undergo",
+      "options": [
+        "mitosis",
+        "meiosis",
+        "fragmentation",
+        "mutation"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Binary fission involves nuclear division by mitosis followed by division of the cytoplasm. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.2212,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1998</div><br>The nucleus is considered the central organelle of a cell because it",
+      "options": [
+        "contains the genetic material",
+        "contains the nuclear sap",
+        "is bounded by the nuclear membrane",
+        "is located at the center of the cell"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The nucleus is central because it contains the genetic material (DNA) that controls the cell's activities and heredity. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191078.3423,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1998</div><br>Unicellular organisms transport essential nutrients directly to all parts of their bodies by the process of diffusion because they have",
+      "options": [
+        "a large volume to surface area ratio",
+        "a large surface area to volume ratio",
+        "their bodies immersed in the nutrients",
+        "their outer membrane made of cellulose"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Unicellular organisms have a large surface area to volume ratio, so diffusion alone is sufficient for exchange of nutrients and gases. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.1267,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1999</div><br>The structure that is most commonly identified in all living cells under the light microscope is the",
+      "options": [
+        "mitochondrion",
+        "chloroplast",
+        "nucleus",
+        "ribosome"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The nucleus is usually the most conspicuous organelle visible in living cells under a light microscope. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.8289,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 1999</div><br>In plant cells, the chloroplasts are located",
+      "options": [
+        "inside the cell wall",
+        "outside the protoplasm",
+        "within the vacuole",
+        "within the cytoplasm"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Chloroplasts are located in the cytoplasm of plant cells. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.6494,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2001</div><br>Which of the following organisms does not exist as a single free-living cell?",
+      "options": [
+        "Paramecium",
+        "Mold",
+        "Amoeba",
+        "Chlamydomonas"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Mold is a multicellular fungus that grows as a network of hyphae called a mycelium. Paramecium, Amoeba, and Chlamydomonas are unicellular. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.095,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2001</div><br>The most important adaptation of xerophytes is the ability of the protoplasm to",
+      "options": [
+        "resist being damaged by loss of water",
+        "store sugar and minerals in the vacuoles",
+        "absorb water and swell",
+        "shrink from the cell wall"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Xerophytes are adapted to survive in dry environments. Their most important adaptation is the ability of the protoplasm to resist damage from loss of water (desiccation). Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.3562,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2002</div><br>The structures found only in plant cells are",
+      "options": [
+        "cell membrane and cytoplasm",
+        "chromatin and nucleolus",
+        "cell wall and chloroplast",
+        "cell membrane and lysosome"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Cell wall and chloroplast are plant-specific structures. Animal cells lack cellulose cell walls and chloroplasts. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.9526,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2003</div><br><div style='max-width:340px;color:currentColor;margin:8px auto;'><svg viewBox='0 0 340 220' width='100%' style='display:block;overflow:visible;'><rect x='55' y='30' width='230' height='150' rx='18' fill='rgba(128,128,128,0.1)' stroke='currentColor' stroke-width='2.4'/><ellipse cx='170' cy='105' rx='42' ry='30' fill='rgba(128,128,128,0.18)' stroke='currentColor' stroke-width='2.2'/><circle cx='170' cy='105' r='12' fill='none' stroke='currentColor' stroke-width='2'/><text x='165' y='110' font-family='Georgia,serif' font-size='13' font-weight='bold' fill='currentColor'>II</text><ellipse cx='250' cy='70' rx='28' ry='20' fill='rgba(128,128,128,0.14)' stroke='currentColor' stroke-width='2'/><text x='245' y='75' font-family='Georgia,serif' font-size='13' font-weight='bold' fill='currentColor'>I</text><ellipse cx='95' cy='140' rx='20' ry='10' fill='rgba(128,128,128,0.25)' stroke='currentColor' stroke-width='2'/><text x='88' y='145' font-family='Georgia,serif' font-size='13' font-weight='bold' fill='currentColor'>III</text><ellipse cx='250' cy='140' rx='22' ry='11' fill='rgba(128,128,128,0.25)' stroke='currentColor' stroke-width='2'/><text x='244' y='145' font-family='Georgia,serif' font-size='13' font-weight='bold' fill='currentColor'>IV</text></svg></div>The structures that are common to both plant and animal cells are labelled",
+      "options": [
+        "IV and I",
+        "II and IV",
+        "II and III",
+        "I and II"
+      ],
+      "correctAnswer": 2,
+      "explanation": "II is the nucleus and III is the mitochondrion. Both are common to plant and animal cells. I is a large vacuole and IV is a chloroplast, which are typically plant features. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.265,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2003</div><br>The cell component that is present in a prokaryotic cell is the",
+      "options": [
+        "Chloroplast",
+        "Ribosome",
+        "Mitochondrion",
+        "Nuclear envelope"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Prokaryotic cells lack membrane-bound organelles such as chloroplasts, mitochondria, and a nuclear envelope, but they possess ribosomes for protein synthesis. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.4783,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2004</div><br><div style='max-width:360px;color:currentColor;margin:8px auto;'><svg viewBox='0 0 360 230' width='100%' style='display:block;overflow:visible;'><rect x='50' y='30' width='260' height='170' rx='14' fill='rgba(128,128,128,0.1)' stroke='currentColor' stroke-width='2.4'/><ellipse cx='180' cy='115' rx='55' ry='40' fill='rgba(128,128,128,0.18)' stroke='currentColor' stroke-width='2.2'/><circle cx='180' cy='115' r='13' fill='none' stroke='currentColor' stroke-width='2'/><path d='M 100 60 Q 140 85 125 120' fill='none' stroke='currentColor' stroke-width='2' stroke-dasharray='4,3'/><path d='M 235 65 Q 260 95 245 135' fill='none' stroke='currentColor' stroke-width='2' stroke-dasharray='4,3'/><text x='130' y='48' font-family='Georgia,serif' font-size='13' font-weight='bold' fill='currentColor'>I</text><text x='180' y='120' font-family='Georgia,serif' font-size='13' font-weight='bold' fill='currentColor'>II</text><text x='85' y='140' font-family='Georgia,serif' font-size='13' font-weight='bold' fill='currentColor'>III</text><text x='255' y='60' font-family='Georgia,serif' font-size='13' font-weight='bold' fill='currentColor'>IV</text></svg></div>The endoplasmic reticulum is represented by the part labelled",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Part IV points to the endoplasmic reticulum network around the nucleus. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.6843,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2004</div><br>All living cells require water because it",
+      "options": [
+        "is a medium for all metabolic reactions",
+        "is a medium that neutralizes the acids in cells",
+        "is the main source of energy for the cell",
+        "prevents the development of diseases in cells"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Water is the universal solvent and the medium in which most metabolic and biochemical reactions in cells take place. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.168,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2005</div><br>The structure common to both plant and animal cells is the",
+      "options": [
+        "plasmalemma",
+        "cell wall",
+        "chloroplast",
+        "centriole"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The plasmalemma (cell membrane) is present in both plant and animal cells. Cell wall and chloroplast are plant features, while centrioles are typically absent in higher plant cells. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.4768,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2005</div><br>Which of the following is likely to have a higher concentration of mitochondria?",
+      "options": [
+        "Sperm cell",
+        "White blood cell",
+        "Egg cell",
+        "Red blood cell"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Sperm cells require a large amount of energy for swimming, so their middle piece contains a high concentration of mitochondria. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.0825,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2006</div><br>The role of the Golgi complex in a eukaryotic cell is to",
+      "options": [
+        "conduct ions in and out of the cells",
+        "transport genetic materials out of the cell",
+        "provide attachment for ribosomal granules",
+        "transport organic materials in and out of the cells"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The Golgi complex modifies, sorts, packages, and transports proteins and lipids (organic materials) to destinations inside and outside the cell. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.754,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2007</div><br><div style='max-width:360px;color:currentColor;margin:8px auto;'><svg viewBox='0 0 360 180' width='100%' style='display:block;overflow:visible;'><path d='M 35 95 C 35 45 125 28 225 52 C 285 68 305 105 252 135 C 185 170 65 152 35 95 Z' fill='rgba(128,128,128,0.15)' stroke='currentColor' stroke-width='2.4'/><ellipse cx='150' cy='95' rx='28' ry='18' fill='rgba(128,128,128,0.25)' stroke='currentColor' stroke-width='2'/><circle cx='170' cy='105' r='6' fill='currentColor'/><text x='135' y='100' font-family='Georgia,serif' font-size='12' font-weight='bold' fill='currentColor'>II</text><text x='178' y='112' font-family='Georgia,serif' font-size='12' font-weight='bold' fill='currentColor'>III</text><circle cx='95' cy='70' r='9' fill='none' stroke='currentColor' stroke-width='2'/><text x='88' y='74' font-family='Georgia,serif' font-size='12' font-weight='bold' fill='currentColor'>I</text><path d='M 220 120 Q 250 110 265 125' fill='none' stroke='currentColor' stroke-width='2'/><text x='270' y='130' font-family='Georgia,serif' font-size='12' font-weight='bold' fill='currentColor'>IV</text></svg></div>Use the diagram above to answer this question. The organelle responsible for sexual reproduction is",
+      "options": [
+        "II",
+        "I",
+        "IV",
+        "III"
+      ],
+      "correctAnswer": 3,
+      "explanation": "In <i>Paramecium</i>, the micronucleus is involved in sexual reproduction (conjugation). In the diagram, it is part III. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.051,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2009</div><br>A marine protozoan is likely to have no contractile vacuole mainly because the cytoplasm is",
+      "options": [
+        "isotonic to sea water",
+        "hypotonic to sea water",
+        "hypertonic to sea water",
+        "impervious to sea water"
+      ],
+      "correctAnswer": 0,
+      "explanation": "If the cytoplasm is isotonic to sea water, there is no net osmotic gain of water, so a contractile vacuole is unnecessary. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.4263,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2010</div><br>Which of the following is NOT a function of the nucleus of a cell?",
+      "options": [
+        "it translates genetic information for the manufacture of proteins",
+        "it stores and carries hereditary information",
+        "it is a reservoir of energy for the cell",
+        "it controls the life processes of the cell"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The nucleus stores hereditary information and controls cell activities, but it is not the energy reservoir of the cell; mitochondria produce ATP. Correct option: <b>C</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.9219,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2010</div><br>Which of the following stimuli is likely to elicit a nastic response in an organism?",
+      "options": [
+        "Wound lesion",
+        "Light intensity",
+        "Chemical substances",
+        "Gravity"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Nastic movements are non-directional responses to stimuli such as light intensity, temperature, or humidity. Light intensity can elicit nastic responses in plants. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.9666,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2011</div><br>Which of the following can cause shrinkage of living cells?",
+      "options": [
+        "Hypotonic solution",
+        "Isotonic solution",
+        "Deionized water",
+        "Hypertonic solution"
+      ],
+      "correctAnswer": 3,
+      "explanation": "In a hypertonic solution, water leaves the cell by osmosis, causing the cell to shrink. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.0208,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2012</div><br>The fungi are a distinct group of eukaryotes mainly because they have",
+      "options": [
+        "spores",
+        "no chlorophyll",
+        "many fruiting bodies",
+        "asexual and sexual reproduction"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Fungi are eukaryotic heterotrophs that lack chlorophyll; they absorb organic nutrients rather than photosynthesize. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.3997,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2013</div><br>The organelles present in cells that are actively respiring and photosynthesizing are",
+      "options": [
+        "lysosomes and ribosomes",
+        "Golgi apparatus and endoplasmic reticulum",
+        "nucleus and centrioles",
+        "mitochondria and chloroplast"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Mitochondria are needed for active respiration, and chloroplasts are needed for photosynthesis. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.5532,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2014</div><br>Which of the following organisms is multicellular?",
+      "options": [
+        "Chlamydomonas",
+        "Spirogyra",
+        "Amoeba",
+        "Euglena"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<i>Spirogyra</i> is a filamentous multicellular green alga, while Chlamydomonas, Amoeba, and Euglena are unicellular. Correct option: <b>B</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.114,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2015</div><br>In eukaryotic cells, cellular respiration takes place in the",
+      "options": [
+        "nucleus",
+        "cytoplasm",
+        "centrioles",
+        "mitochondrion"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Aerobic cellular respiration takes place mainly in the mitochondria of eukaryotic cells. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.6006,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2015</div><br>One of these is present in both plant and animal cells?",
+      "options": [
+        "Cell membrane",
+        "Cell wall",
+        "Chloroplast",
+        "Large cell vacuole"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The cell membrane (plasma membrane) is present in both plant and animal cells. Correct option: <b>A</b>.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798634191079.9194,
+      "question": "<div style='display:inline-block; font-size:9px !important; font-weight:700; line-height:1 !important; letter-spacing:0.3px; border:1px solid currentColor; padding:1px 4px; border-radius:3px; margin-bottom:6px;'>JAMB 2016</div><br>Which of the following can cause shrinkage of living cells?",
+      "options": [
+        "Deionized water",
+        "Hypotonic solution",
+        "Isotonic solution",
+        "Hypertonic solution"
+      ],
+      "correctAnswer": 3,
+      "explanation": "In a hypertonic solution, water leaves the cell by osmosis, causing shrinkage. Correct option: <b>D</b>.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
