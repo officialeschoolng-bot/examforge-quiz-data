@@ -3,16 +3,438 @@
   "title": "ANA 201 : Elbow Joint",
   "subject": "ANA 201",
   "description": "",
-  "totalQuestions": 0,
-  "defaultTimePerQuestion": 60,
+  "totalQuestions": 30,
+  "defaultTimePerQuestion": 40,
   "settings": {
-    "canChangeTime": true,
-    "canPracticeMode": true,
+    "canChangeTime": false,
+    "canPracticeMode": false,
     "canSeeCorrection": true,
-    "canRetake": true,
+    "canRetake": false,
     "passMark": 50,
     "shuffleQuestions": false,
-    "shuffleOptions": false
+    "shuffleOptions": true,
+    "defaultTimePerQuestion": 40
   },
-  "questions": []
+  "questions": [
+    {
+      "id": 1798733299759.9734,
+      "question": "The elbow joint is formed between the lower end of the humerus and the upper ends of which bones?",
+      "options": [
+        "Radius and ulna",
+        "Scapula and clavicle",
+        "Carpals and metacarpals",
+        "Femur and tibia"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The elbow joint is formed between the lower end of the humerus and upper ends of the radius and ulna.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299759.1929,
+      "question": "Which articulation exists between the trochlea of the humerus and the trochlear notch of the ulna?",
+      "options": [
+        "Humero-radial articulation",
+        "Superior radio-ulnar articulation",
+        "Humero-ulnar articulation",
+        "Inferior radio-ulnar articulation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The humero-ulnar articulation is between the trochlea of humerus and trochlear notch of ulna.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299759.7625,
+      "question": "The humero-radial articulation is formed between the capitulum of the humerus and which structure?",
+      "options": [
+        "Head of radius",
+        "Coronoid process",
+        "Olecranon process",
+        "Radial notch"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The humero-radial articulation is between the capitulum of humerus and head of radius.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.0234,
+      "question": "The joint line of the elbow lies about how far below the line joining the two epicondyles of the humerus?",
+      "options": [
+        "0.5 cm",
+        "1 cm",
+        "2 cm",
+        "4 cm"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The joint line of the elbow lies about 2 cm below the line joining the two epicondyles of humerus.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.476,
+      "question": "What type of synovial joint is the elbow joint?",
+      "options": [
+        "Ball-and-socket",
+        "Pivot",
+        "Hinge",
+        "Saddle"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The elbow joint is a hinge type of synovial joint.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.358,
+      "question": "Which structure receives the olecranon during extension of the elbow?",
+      "options": [
+        "Radial fossa",
+        "Coronoid fossa",
+        "Olecranon fossa",
+        "Trochlear notch"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The olecranon fossa receives the olecranon during extension.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.5322,
+      "question": "Which fossa receives the coronoid process during flexion?",
+      "options": [
+        "Olecranon fossa",
+        "Radial fossa",
+        "Coronoid fossa",
+        "Supinator fossa"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The coronoid fossa receives the coronoid process during flexion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.2817,
+      "question": "Which non-articular fossa receives the head of the radius during flexion?",
+      "options": [
+        "Radial fossa",
+        "Olecranon fossa",
+        "Coronoid fossa",
+        "Trochlear notch"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The radial fossa receives the head of radius during flexion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.9993,
+      "question": "The capsular ligament of the elbow joint is not attached to which structure?",
+      "options": [
+        "Humerus",
+        "Ulna",
+        "Radius",
+        "Annular ligament"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The capsule is not attached to the radius.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.7297,
+      "question": "Which part of the elbow joint capsule is thinner to facilitate flexion and extension?",
+      "options": [
+        "Medial and lateral parts",
+        "Anterior and posterior parts",
+        "Superior and inferior parts",
+        "Inner and outer parts"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The anterior and posterior parts of the capsule are thinner to facilitate flexion and extension.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.4004,
+      "question": "Which ligament provides medial stability to the elbow joint?",
+      "options": [
+        "Radial collateral ligament",
+        "Ulnar collateral ligament",
+        "Annular ligament",
+        "Transverse ligament"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The medial ligament (ulnar collateral ligament) provides medial stability.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.092,
+      "question": "Which ligament provides lateral stability to the elbow joint?",
+      "options": [
+        "Radial collateral ligament",
+        "Ulnar collateral ligament",
+        "Annular ligament",
+        "Quadrate ligament"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The lateral ligament (radial collateral ligament) provides lateral stability.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.42,
+      "question": "Which structure is an anterior relation of the elbow joint?",
+      "options": [
+        "Anconeus",
+        "Brachialis",
+        "Supinator",
+        "Flexor carpi ulnaris"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Brachialis, tendon of biceps brachii, brachial artery, and median nerve are anterior relations.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.5132,
+      "question": "Which nerve lies posteromedially in relation to the elbow joint?",
+      "options": [
+        "Median nerve",
+        "Radial nerve",
+        "Ulnar nerve",
+        "Musculocutaneous nerve"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The ulnar nerve lies posteromedially.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.0723,
+      "question": "Which bursa lies between the triceps tendon and upper surface of the olecranon?",
+      "options": [
+        "Subcutaneous olecranon bursa",
+        "Subtendinous olecranon bursa",
+        "Bicipitoradial bursa",
+        "Bursa between biceps tendon and oblique cord"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The subtendinous olecranon bursa lies between the triceps tendon and upper surface of olecranon.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.4082,
+      "question": "Which bursa lies between the skin and subcutaneous triangular area on the posterior surface of the olecranon?",
+      "options": [
+        "Subtendinous olecranon bursa",
+        "Subcutaneous olecranon bursa",
+        "Bicipitoradial bursa",
+        "Bursa between biceps tendon and oblique cord"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The subcutaneous olecranon bursa lies between skin and subcutaneous triangular area on posterior surface of olecranon.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.8801,
+      "question": "Which bursa separates the biceps tendon from the smooth anterior part of the radial tuberosity?",
+      "options": [
+        "Subcutaneous olecranon bursa",
+        "Subtendinous olecranon bursa",
+        "Bicipitoradial bursa",
+        "Bursa between biceps tendon and oblique cord"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The bicipitoradial bursa separates biceps tendon from the smooth anterior part of radial tuberosity.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.8335,
+      "question": "The stability of the elbow joint depends on the pulley-shaped trochlea fitting into which structure?",
+      "options": [
+        "Radial notch",
+        "Jaw-like trochlear notch",
+        "Coronoid fossa",
+        "Radial fossa"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The pulley-shaped trochlea of humerus fits into the jaw-like trochlear notch of ulna.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.469,
+      "question": "The nerve supply of the elbow joint includes all of the following EXCEPT?",
+      "options": [
+        "Radial nerve",
+        "Musculocutaneous nerve",
+        "Ulnar nerve",
+        "Phrenic nerve"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Articular branches are from radial, musculocutaneous, ulnar, and median nerves.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.8052,
+      "question": "What movements are possible at the elbow joint?",
+      "options": [
+        "Flexion and extension",
+        "Abduction and adduction",
+        "Medial and lateral rotation",
+        "Pronation and supination only"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The elbow joint permits flexion and extension.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.881,
+      "question": "The carrying angle of the elbow is due to the medial flange of the trochlea projecting about how much lower than the lateral flange?",
+      "options": [
+        "2 mm",
+        "4 mm",
+        "6 mm",
+        "8 mm"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The carrying angle is due to the medial flange of trochlea projecting about 6 mm lower than the lateral flange.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.9688,
+      "question": "The carrying angle of the elbow varies from which range?",
+      "options": [
+        "1° to 5°",
+        "5° to 15°",
+        "15° to 25°",
+        "25° to 35°"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The carrying angle varies from 5° to 15° and is more pronounced in females.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.6006,
+      "question": "The carrying angle disappears during which movement?",
+      "options": [
+        "Extension and supination",
+        "Pronation and full flexion",
+        "Abduction and lateral rotation",
+        "Flexion and supination"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The carrying angle disappears during pronation and full flexion.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.6753,
+      "question": "Elbow effusion occurs posteriorly because the capsule and covering fascia are thin in which location?",
+      "options": [
+        "Anteriorly",
+        "Posteriorly",
+        "Medially",
+        "Laterally"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Elbow effusion occurs posteriorly because the capsule and covering fascia are thin there.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.1838,
+      "question": "Aspiration of elbow effusion is done posterolaterally above the head of the radius with the elbow in which position?",
+      "options": [
+        "Fully flexed",
+        "Right angle",
+        "Fully extended",
+        "Pronated only"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Aspiration is done posterolaterally above the head of radius with the elbow at a right angle.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.9092,
+      "question": "Which type of elbow dislocation is common and may be associated with fracture of the coronoid process?",
+      "options": [
+        "Anterior dislocation",
+        "Posterior dislocation",
+        "Medial dislocation",
+        "Lateral dislocation"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Posterior dislocation is common and may be associated with fracture of the coronoid process.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.6008,
+      "question": "In a normal flexed elbow, the olecranon and two epicondyles form which shape?",
+      "options": [
+        "Square",
+        "Equilateral triangle",
+        "Circle",
+        "Straight line"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In a normal flexed elbow, these three bony points form an equilateral triangle.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.323,
+      "question": "Nursemaid's elbow involves subluxation of the head of radius in children of which age group?",
+      "options": [
+        "1 to 3 years",
+        "5 to 7 years",
+        "8 to 10 years",
+        "11 to 13 years"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Nursemaid's elbow usually occurs in children 1–3 years old.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.7598,
+      "question": "Tennis elbow is also known as which condition?",
+      "options": [
+        "Medial epicondylitis",
+        "Lateral epicondylitis",
+        "Olecranon bursitis",
+        "Cubital tunnel syndrome"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Tennis elbow is lateral epicondylitis.",
+      "difficulty": "easy",
+      "points": 1
+    },
+    {
+      "id": 1798733299760.1467,
+      "question": "Student's elbow is caused by inflammation of which bursa?",
+      "options": [
+        "Bicipitoradial bursa",
+        "Subtendinous olecranon bursa",
+        "Subcutaneous olecranon bursa",
+        "Bursa between biceps tendon and oblique cord"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Student's elbow is caused by inflammation of the subcutaneous olecranon bursa.",
+      "difficulty": "easy",
+      "points": 1
+    }
+  ]
 }
